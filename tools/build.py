@@ -24,8 +24,11 @@ def main():
     check_rom.check()
     data = build(ROM.read_bytes())
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_bytes(data)
-    print(f"built {OUT.relative_to(ROOT).as_posix()} ({len(data)} bytes)")
+    # Rewriting the same 64 MB makes the next emulator boot about 15 s slower (measured), so only write a changed image.
+    same = OUT.is_file() and OUT.read_bytes() == data
+    if not same:
+        OUT.write_bytes(data)
+    print(f"built {OUT.relative_to(ROOT).as_posix()} ({len(data)} bytes{', unchanged' if same else ''})")
     return 0
 
 
