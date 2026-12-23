@@ -1,0 +1,88 @@
+{
+ "entries": [
+  {
+   "id": "eve_magu_a21:0",
+   "kind": "title",
+   "jp": "ナニたべてるの？",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:1",
+   "speaker": "maguro",
+   "jp": "まぐろうです",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:2",
+   "speaker": "maguro",
+   "jp": "そちらは　トラを[n]しいくされているそうですね",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:3",
+   "speaker": "maguro",
+   "jp": "トラの食事って[n]ナニをあたえるんでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:4",
+   "speaker": "maguro",
+   "jp": "やっぱり　肉のかたまりですか？",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:5",
+   "speaker": "maguro",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:6",
+   "speaker": "maguro",
+   "jp": "ええ！？[n]マジで肉なんですか！？",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:7",
+   "speaker": "maguro",
+   "jp": "ほえー",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:8",
+   "speaker": "maguro",
+   "jp": "ぼくよりも[n]いい物食べてますね～",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:9",
+   "speaker": "maguro",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:10",
+   "speaker": "maguro",
+   "jp": "はぁ～",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:11",
+   "speaker": "maguro",
+   "jp": "落ちこむなぁ…",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:12",
+   "speaker": "maguro",
+   "jp": "くまたんも[n]いいもの食ってるんでしょうね～",
+   "en": ""
+  },
+  {
+   "id": "eve_magu_a21:13",
+   "speaker": "maguro",
+   "jp": "うらやましいなぁ～",
+   "en": ""
+  }
+ ]
+}

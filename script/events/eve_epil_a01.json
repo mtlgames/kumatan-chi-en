@@ -1,0 +1,1259 @@
+{
+ "entries": [
+  {
+   "id": "eve_epil_a01:0",
+   "kind": "title",
+   "jp": "おわかれの日",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:1",
+   "speaker": "encho",
+   "jp": "くまたんや…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:2",
+   "speaker": "encho",
+   "jp": "きょうが　なんの日か[n]おぼえておるかの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:3",
+   "speaker": "kumatan",
+   "jp": "おぼえているよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:4",
+   "speaker": "kumatan",
+   "jp": "おんぼろどうぶつえんに[n]かえるひだよね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:5",
+   "speaker": "encho",
+   "jp": "うむ　そうじゃよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:6",
+   "speaker": "encho",
+   "jp": "昨日　まぐろうくんから[n]カイソウが終わったという",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:7",
+   "speaker": "encho",
+   "jp": "レンラクがあってのぅ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:8",
+   "speaker": "encho",
+   "jp": "むかえの車がきておるのじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:9",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:10",
+   "speaker": "encho",
+   "jp": "準備はできておるのかいの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:11",
+   "speaker": "kumatan",
+   "jp": "…うん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:12",
+   "speaker": "encho",
+   "jp": "そうか…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:13",
+   "speaker": "encho",
+   "jp": "じゃあ　みんなにお別れを[n]言ってくるがええよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:14",
+   "speaker": "kumatan",
+   "jp": "そうするくま…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:15",
+   "speaker": "kumatan",
+   "jp": "らびたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:16",
+   "speaker": "rabitan",
+   "jp": "あら　くまたん[n]どうなさったの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:17",
+   "speaker": "kumatan",
+   "jp": "じつは…[n]きょうでおわかれなんだくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:18",
+   "speaker": "rabitan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:19",
+   "speaker": "rabitan",
+   "jp": "お…[n]おほほほほ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:20",
+   "speaker": "rabitan",
+   "jp": "そうですの…[n]あれから二週間ですのね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:21",
+   "speaker": "kumatan",
+   "jp": "らびたん[n]いままでホントウに…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:22",
+   "speaker": "rabitan",
+   "jp": "・・・・・・[n]おいきなさい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:23",
+   "speaker": "kumatan",
+   "jp": "くま？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:24",
+   "speaker": "rabitan",
+   "jp": "お礼なんていりませんわ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:25",
+   "speaker": "kumatan",
+   "jp": "らびたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:26",
+   "speaker": "rabitan",
+   "jp": "さようならは　いいませんわよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:27",
+   "speaker": "rabitan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:28",
+   "speaker": "rabitan",
+   "jp": "いってらっしゃいですわ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:29",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:30",
+   "speaker": "kumatan",
+   "jp": "…そうだね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:31",
+   "speaker": "kumatan",
+   "jp": "いってくるくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:32",
+   "speaker": "rabitan",
+   "jp": "…くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:33",
+   "speaker": "kumatan",
+   "jp": "おねえさん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:34",
+   "speaker": "tora",
+   "jp": "くまたん…聞いたで！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:35",
+   "speaker": "kumatan",
+   "jp": "くま…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:36",
+   "speaker": "tora",
+   "jp": "よかったな～くまたん！！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:37",
+   "speaker": "kumatan",
+   "jp": "くま？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:38",
+   "speaker": "tora",
+   "jp": "帰るばしょがあるっつ～のは[n]ええこっちゃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:39",
+   "speaker": "kumatan",
+   "jp": "…そうくまね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:40",
+   "speaker": "tora",
+   "jp": "なんやなんや[n]しけた顔しとんなぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:41",
+   "speaker": "tora",
+   "jp": "あかんで　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:42",
+   "speaker": "tora",
+   "jp": "笑うかどには福きたるや！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:43",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:44",
+   "speaker": "kumatan",
+   "jp": "そうくまね！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:45",
+   "speaker": "kumatan",
+   "jp": "ありがとう　おねえさん！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:46",
+   "speaker": "kumatan",
+   "jp": "さようなら！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:47",
+   "speaker": "tora",
+   "jp": "あははは♪[n]ほなな　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:48",
+   "speaker": "tora",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:49",
+   "speaker": "tora",
+   "jp": "ぐしゅん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:50",
+   "speaker": "tora",
+   "jp": "うわ～ん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:51",
+   "speaker": "kumatan",
+   "jp": "あれ？[n]ねこくんいないや",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:52",
+   "speaker": "nekokun",
+   "kind": "narration",
+   "jp": "よんだか？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:53",
+   "speaker": "kumatan",
+   "jp": "よかった…[n]もうあえないかとおもったクマ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:54",
+   "speaker": "nekokun",
+   "jp": "あえない？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:55",
+   "speaker": "kumatan",
+   "jp": "そうくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:56",
+   "speaker": "kumatan",
+   "jp": "くまたん…[n]まえのどうぶつえんに",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:57",
+   "speaker": "kumatan",
+   "jp": "かえることになったくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:58",
+   "speaker": "nekokun",
+   "jp": "へぇ…[n]いつ？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:59",
+   "speaker": "kumatan",
+   "jp": "きょうくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:60",
+   "speaker": "nekokun",
+   "jp": "にゃるほど…[n]そいつは急だにゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:61",
+   "speaker": "kumatan",
+   "jp": "いやぁ～　さいしょから[n]きまっていたんだけど",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:62",
+   "speaker": "kumatan",
+   "jp": "みんなにいうの[n]わすれてたクマ～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:63",
+   "speaker": "nekokun",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:64",
+   "speaker": "nekokun",
+   "jp": "お前らしいにゃ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:65",
+   "speaker": "kumatan",
+   "jp": "えへへ♪",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:66",
+   "speaker": "nekokun",
+   "jp": "よし！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:67",
+   "speaker": "nekokun",
+   "jp": "さいごにオレから[n]チョーゼツいいことばを…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:68",
+   "speaker": "kumatan",
+   "jp": "あ　それはエンリョするくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:69",
+   "speaker": "nekokun",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:70",
+   "speaker": "nekokun",
+   "jp": "にゃんだとー！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:71",
+   "speaker": "kumatan",
+   "jp": "きっとクドイくま…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:72",
+   "speaker": "nekokun",
+   "jp": "しゃー！！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:73",
+   "speaker": "kumatan",
+   "jp": "あはは♪じゃあね　ねこくん[n]げんきでね～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:74",
+   "speaker": "nekokun",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:75",
+   "speaker": "nekokun",
+   "jp": "げんきでな[n]しんゆう…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:76",
+   "speaker": "kumatan",
+   "jp": "おねえさん！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:77",
+   "speaker": "ushi",
+   "jp": "あらぁ～[n]くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:78",
+   "speaker": "ushi",
+   "jp": "そんなに急いでどうしたの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:79",
+   "speaker": "kumatan",
+   "jp": "じつは…くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:80",
+   "speaker": "kumatan",
+   "jp": "おんぼろどうぶつえんに[n]きょう　かえるクマ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:81",
+   "speaker": "ushi",
+   "jp": "あらあら…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:82",
+   "speaker": "ushi",
+   "jp": "それはさみしくなるわ～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:83",
+   "speaker": "kumatan",
+   "jp": "おねえさん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:84",
+   "speaker": "kumatan",
+   "jp": "かなしんでくれるクマ？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:85",
+   "speaker": "ushi",
+   "jp": "クスン　かなしいわ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:86",
+   "speaker": "kumatan",
+   "jp": "ほんとに？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:87",
+   "speaker": "ushi",
+   "jp": "本当よ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:88",
+   "speaker": "kumatan",
+   "jp": "ホントのホントに…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:89",
+   "speaker": "ushi",
+   "jp": "本当の本当よ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:90",
+   "speaker": "kumatan",
+   "jp": "ホントのホントのホントのホ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:91",
+   "speaker": "ushi",
+   "jp": "おんどれ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:92",
+   "speaker": "ushi",
+   "jp": "わしが喜んどるっちゅーんかい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:93",
+   "speaker": "kumatan",
+   "jp": "あわわ…[n]そんなこといっていないくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:94",
+   "speaker": "kumatan",
+   "jp": "それじゃ　おせわになりました！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:95",
+   "speaker": "ushi",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:96",
+   "speaker": "ushi",
+   "jp": "くまたん…幸せにね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:97",
+   "speaker": "kumatan",
+   "jp": "さるじぃ～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:98",
+   "speaker": "saruji",
+   "jp": "おお～くまたん！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:99",
+   "speaker": "kumatan",
+   "jp": "おわかれくま…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:100",
+   "speaker": "saruji",
+   "jp": "うきっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:101",
+   "speaker": "saruji",
+   "jp": "なんでじゃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:102",
+   "speaker": "kumatan",
+   "jp": "じつは…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:103",
+   "speaker": "saruji",
+   "jp": "まつんじゃい！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:104",
+   "speaker": "saruji",
+   "jp": "う～む…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:105",
+   "speaker": "saruji",
+   "jp": "はっ[n]わかったぞい！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:106",
+   "speaker": "saruji",
+   "jp": "きのうの夜　ぎゅうしゃに近づ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:107",
+   "speaker": "kumatan",
+   "jp": "じぃ～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:108",
+   "speaker": "saruji",
+   "jp": "ち　ちがうのかの！？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:109",
+   "speaker": "saruji",
+   "jp": "う～む…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:110",
+   "speaker": "saruji",
+   "jp": "はっ[n]わかったぞい！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:111",
+   "speaker": "saruji",
+   "jp": "おとといの夜　すももさ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:112",
+   "speaker": "kumatan",
+   "jp": "じぃ～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:113",
+   "speaker": "saruji",
+   "jp": "ち　ちがうのかの！？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:114",
+   "speaker": "saruji",
+   "jp": "う～む…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:115",
+   "speaker": "saruji",
+   "jp": "はっ[n]わかったぞい！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:116",
+   "speaker": "kumatan",
+   "jp": "もういいよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:117",
+   "speaker": "kumatan",
+   "jp": "くまたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:118",
+   "speaker": "kumatan",
+   "jp": "おんぼろどうぶつえんに[n]かえるんだ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:119",
+   "speaker": "saruji",
+   "jp": "うきっ！？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:120",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:121",
+   "speaker": "saruji",
+   "jp": "そうじゃったのか[n]わしゃてっきり…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:122",
+   "speaker": "kumatan",
+   "jp": "てっきり？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:123",
+   "speaker": "saruji",
+   "jp": "ごほん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:124",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:125",
+   "speaker": "kumatan",
+   "jp": "まあ　いわなくても[n]わかるけどね…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:126",
+   "speaker": "saruji",
+   "jp": "ふぉっふぉっふぉ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:127",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:128",
+   "speaker": "saruji",
+   "jp": "さみしくなるのぅ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:129",
+   "speaker": "kumatan",
+   "jp": "そうだね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:130",
+   "speaker": "saruji",
+   "jp": "くまたんや",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:131",
+   "speaker": "kumatan",
+   "jp": "なに？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:132",
+   "speaker": "saruji",
+   "jp": "大きくなったら[n]またくるがいいぞい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:133",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:134",
+   "speaker": "kumatan",
+   "jp": "さるじぃがいったら[n]なんかスケベっぽいくま",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:135",
+   "speaker": "saruji",
+   "jp": "ななな[n]なにを言っておるんじゃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:136",
+   "speaker": "kumatan",
+   "jp": "えへ♪[n]じゃあね",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:137",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:138",
+   "speaker": "saruji",
+   "jp": "くまたんや…[n]いつでもきていいんじゃぞい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:139",
+   "speaker": "encho",
+   "jp": "おお　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:140",
+   "speaker": "encho",
+   "jp": "みんなへのお別れはすんだかの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:141",
+   "speaker": "kumatan",
+   "jp": "うん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:142",
+   "speaker": "kumatan",
+   "jp": "あとは…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:143",
+   "speaker": "encho",
+   "jp": "そうじゃな",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:144",
+   "speaker": "encho",
+   "jp": "おまえさんは　この２週間[n]しっかりお世話したようじゃの",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:145",
+   "speaker": "encho",
+   "jp": "くまたんから[n]お別れのアイサツじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:146",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:147",
+   "speaker": "kumatan",
+   "jp": "%1さん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:148",
+   "speaker": "kumatan",
+   "jp": "この　にしゅうかん[n]おせわになったクマ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:149",
+   "speaker": "kumatan",
+   "jp": "くまたんは[n]とってもたのしかったよ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:150",
+   "speaker": "kumatan",
+   "jp": "みんな　とてもよくしてくれて",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:151",
+   "speaker": "kumatan",
+   "jp": "ユメのような　マイニチでした",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:152",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:153",
+   "speaker": "kumatan",
+   "jp": "くまたん…[n]まぐろうさんにあいたいけど",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:154",
+   "speaker": "kumatan",
+   "jp": "みんなと　わかれたくない…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:155",
+   "speaker": "encho",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:156",
+   "speaker": "kumatan",
+   "jp": "くま…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:157",
+   "speaker": "kumatan",
+   "jp": "くま～～～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:158",
+   "speaker": "encho",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:159",
+   "speaker": "encho",
+   "jp": "では　くまたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:160",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:161",
+   "speaker": "encho",
+   "jp": "うちの子になるかいの？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:162",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:163",
+   "speaker": "kumatan",
+   "jp": "くま？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:164",
+   "speaker": "encho",
+   "jp": "うむ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:165",
+   "speaker": "encho",
+   "jp": "じつは　まぐろうくんから",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:166",
+   "speaker": "encho",
+   "jp": "くまたんが帰りたくなさそう[n]だったら　ココにいたらエエと",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:167",
+   "speaker": "encho",
+   "jp": "伝えてほしいと言われての…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:168",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:169",
+   "speaker": "encho",
+   "jp": "ほかの動物たちも[n]よろこぶじゃろうし",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:170",
+   "speaker": "encho",
+   "jp": "ワシとしては[n]カンゲイなんじゃけどな",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:171",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:172",
+   "speaker": "kumatan",
+   "jp": "…でも　まぐろうさんに…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:173",
+   "speaker": "kumatan",
+   "jp": "まぐろうさんに　あえないのは[n]かなしいくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:174",
+   "speaker": "encho",
+   "jp": "それは大丈夫じゃ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:175",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:176",
+   "speaker": "kumatan",
+   "jp": "そうくま？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:177",
+   "speaker": "encho",
+   "jp": "思い出すんじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:178",
+   "speaker": "encho",
+   "jp": "なんどもショーを[n]見に来ておったぞい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:179",
+   "speaker": "kumatan",
+   "jp": "まぐろうさん…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:180",
+   "speaker": "encho",
+   "jp": "まあ　うちのすもも君に[n]気があるらしいから",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:181",
+   "speaker": "encho",
+   "jp": "来ておるとのジョウホウも[n]あるがの…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:182",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:183",
+   "speaker": "kumatan",
+   "jp": "くまたん　ついでかよ…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:184",
+   "speaker": "encho",
+   "jp": "そんなことないぞい",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:185",
+   "speaker": "encho",
+   "jp": "まぐろうくんは[n]くまたんのことを",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:186",
+   "speaker": "encho",
+   "jp": "しっかり考えておるようじゃぞ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:187",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:188",
+   "speaker": "encho",
+   "jp": "どうじゃ？",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:189",
+   "speaker": "kumatan",
+   "jp": "おんぼろどうぶつえんと",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:190",
+   "speaker": "kumatan",
+   "jp": "おわかれはさみしいけど",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:191",
+   "speaker": "kumatan",
+   "jp": "まぐろうさん　たまに",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:192",
+   "speaker": "kumatan",
+   "jp": "あそびにきてくれるんだったら",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:193",
+   "speaker": "encho",
+   "jp": "きまりじゃな",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:194",
+   "speaker": "encho",
+   "jp": "まぐろうくんには[n]あとでワシから伝えておこう",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:195",
+   "speaker": "kumatan",
+   "jp": "くま！",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:196",
+   "speaker": "encho",
+   "jp": "とにかくくまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:197",
+   "speaker": "encho",
+   "jp": "あらためて…",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:198",
+   "speaker": "encho",
+   "jp": "にぎわいどうぶつえんに[n]ようこそじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:199",
+   "speaker": "kumatan",
+   "jp": "ありがとうくま～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:200",
+   "speaker": "kumatan",
+   "jp": "よろしくくま～",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:201",
+   "speaker": "encho",
+   "jp": "うむ %1くん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:202",
+   "speaker": "encho",
+   "jp": "そういうわけじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:203",
+   "speaker": "encho",
+   "jp": "これからもひきつづき",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:204",
+   "speaker": "encho",
+   "jp": "くまたんをよろしくたのむぞ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:205",
+   "speaker": "kumatan",
+   "jp": "えへへ",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:206",
+   "speaker": "kumatan",
+   "jp": "%1さん",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:207",
+   "speaker": "kumatan",
+   "jp": "またおせわになります",
+   "en": ""
+  },
+  {
+   "id": "eve_epil_a01:208",
+   "speaker": "kumatan",
+   "jp": "これからもよろしくね",
+   "en": ""
+  }
+ ]
+}

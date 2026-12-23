@@ -1,0 +1,76 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_c03:0",
+   "kind": "title",
+   "jp": "見まもるさるじい",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:1",
+   "speaker": "kumatan",
+   "jp": "もうかえって　ねようかな～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:2",
+   "speaker": "saruji",
+   "jp": "くまたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:3",
+   "speaker": "saruji",
+   "jp": "ワシでよければ[n]なやみを聞くぞい！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:4",
+   "speaker": "kumatan",
+   "jp": "べつにいいよ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:5",
+   "speaker": "saruji",
+   "jp": "ワシでは不足かの！？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:6",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:7",
+   "speaker": "kumatan",
+   "jp": "ねたら　げんきになるよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:8",
+   "speaker": "kumatan",
+   "jp": "じゃあね～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:9",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:10",
+   "speaker": "saruji",
+   "jp": "くまたんよ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c03:11",
+   "speaker": "saruji",
+   "jp": "ほんとうに　さみしい時は[n]呼ぶのじゃぞ…",
+   "en": ""
+  }
+ ]
+}

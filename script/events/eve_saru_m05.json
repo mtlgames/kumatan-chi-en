@@ -1,0 +1,286 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_m05:0",
+   "kind": "title",
+   "jp": "オトコの生きざま２",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:1",
+   "speaker": "chibi-chobi",
+   "jp": "たいさ　どのに　けいれい！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:2",
+   "speaker": "chibi-chobi",
+   "jp": "ちび！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:3",
+   "speaker": "chibi-chobi",
+   "jp": "ちょび！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:4",
+   "speaker": "chibi-chobi",
+   "jp": "いじょうありません！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:5",
+   "speaker": "saruji",
+   "jp": "うむ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:6",
+   "speaker": "saruji",
+   "jp": "楽にせい",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:7",
+   "speaker": "chibi-chobi",
+   "jp": "はっ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:8",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:9",
+   "speaker": "saruji",
+   "jp": "まえはどこまで話したかのぅ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:10",
+   "speaker": "chibi-chobi",
+   "jp": "はっ[n]ボスのなをすて　しんてんちへ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:11",
+   "speaker": "chibi-chobi",
+   "jp": "であります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:12",
+   "speaker": "saruji",
+   "jp": "おお　そうじゃったそうじゃた",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:13",
+   "speaker": "chibi-chobi",
+   "jp": "あの～[n]しつもんがあるであります",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:14",
+   "speaker": "saruji",
+   "jp": "なんじゃ？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:15",
+   "speaker": "chibi-chobi",
+   "jp": "なぜ　ボスのなをすてたので[n]ありますか？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:16",
+   "speaker": "saruji",
+   "jp": "ほほう…[n]ききたいかの？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:17",
+   "speaker": "chibi-chobi",
+   "jp": "さしつかえなければ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:18",
+   "speaker": "saruji",
+   "jp": "ふむ…[n]当時ボスザルじゃったワシは",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:19",
+   "speaker": "saruji",
+   "jp": "サルさえよければ[n]それでよいと思っておった",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:20",
+   "speaker": "chibi-chobi",
+   "jp": "うき…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:21",
+   "speaker": "saruji",
+   "jp": "しかし　動物はサルだけではない",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:22",
+   "speaker": "saruji",
+   "jp": "この　かくさがある社会を[n]世直しするため…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:23",
+   "speaker": "saruji",
+   "jp": "みなが幸せにくらせるために[n]そのコタエを求めて",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:24",
+   "speaker": "saruji",
+   "jp": "サル山からたび立ったんじゃ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:25",
+   "speaker": "saruji",
+   "jp": "ひっそりとな",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:26",
+   "speaker": "chibi-chobi",
+   "jp": "たいさ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:27",
+   "speaker": "chibi-chobi",
+   "jp": "かんむりょうであります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:28",
+   "speaker": "chibi-chobi",
+   "jp": "おとこです[n]たいさどの…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:29",
+   "speaker": "saruji",
+   "jp": "ふぉっふぉっふぉ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:30",
+   "speaker": "saruji",
+   "jp": "言えん…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:31",
+   "speaker": "saruji",
+   "jp": "とらさんの部屋へ[n]しのびこんだ時につかまり",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:32",
+   "speaker": "saruji",
+   "jp": "とらさんにスマキにされて[n]川にながされ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:33",
+   "speaker": "saruji",
+   "jp": "なんとか帰ってきたときには[n]もう　ちがうオスが",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:34",
+   "speaker": "saruji",
+   "jp": "ボスじゃったなんて！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:35",
+   "speaker": "chibi-chobi",
+   "jp": "たいさどの…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:36",
+   "speaker": "chibi-chobi",
+   "jp": "たいさどの…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:37",
+   "speaker": "saruji",
+   "jp": "おぬしら…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:38",
+   "speaker": "saruji",
+   "jp": "このことは　他言無用じゃぞ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:39",
+   "speaker": "chibi-chobi",
+   "jp": "はっ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:40",
+   "speaker": "chibi-chobi",
+   "jp": "ココロのなかに[n]とどめておくであります",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:41",
+   "speaker": "chibi-chobi",
+   "jp": "あります",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:42",
+   "speaker": "saruji",
+   "jp": "うむ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:43",
+   "speaker": "saruji",
+   "jp": "では　かいさん！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:44",
+   "speaker": "chibi-chobi",
+   "jp": "うきっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:45",
+   "speaker": "chibi-chobi",
+   "jp": "うきっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m05:46",
+   "speaker": "saruji",
+   "jp": "ウソついたってバれたら[n]また　とらさんに流されるのぅ",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "entries": [
+  {
+   "id": "eve_rabi_k03:0",
+   "kind": "title",
+   "jp": "ごきげんよう",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:1",
+   "speaker": "rabitan",
+   "jp": "ごきげんよう　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:2",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:3",
+   "speaker": "rabitan",
+   "jp": "どうしたんですの？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:4",
+   "speaker": "kumatan",
+   "jp": "ごきげんようって…",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:5",
+   "speaker": "kumatan",
+   "jp": "どんなイミ？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:6",
+   "speaker": "rabitan",
+   "jp": "ごきげんようはごきげんよう",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:7",
+   "speaker": "rabitan",
+   "jp": "あいさつですわ",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:8",
+   "speaker": "kumatan",
+   "jp": "おはようは？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:9",
+   "speaker": "rabitan",
+   "jp": "ごきげんよう",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:10",
+   "speaker": "kumatan",
+   "jp": "さようならは？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:11",
+   "speaker": "rabitan",
+   "jp": "もちろん　ごきげんようですわ",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:12",
+   "speaker": "kumatan",
+   "jp": "…なるほど",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:13",
+   "speaker": "rabitan",
+   "jp": "わかりました？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:14",
+   "speaker": "kumatan",
+   "jp": "うん　わかった！",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:15",
+   "speaker": "kumatan",
+   "jp": "らびたんはボキャブラリーが[n]すくないってことが！",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_k03:16",
+   "speaker": "rabitan",
+   "jp": "しっけいですわ！！",
+   "en": ""
+  }
+ ]
+}

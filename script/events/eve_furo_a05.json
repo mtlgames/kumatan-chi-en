@@ -1,0 +1,141 @@
+{
+ "entries": [
+  {
+   "id": "eve_furo_a05:0",
+   "kind": "title",
+   "jp": "温泉イベント",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:1",
+   "speaker": "rabitan",
+   "jp": "ふぅ…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:2",
+   "speaker": "rabitan",
+   "jp": "オフロはココロの[n]センタクですわね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:3",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:4",
+   "speaker": "rabitan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:5",
+   "speaker": "rabitan",
+   "jp": "そういえば　くまたん？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:6",
+   "speaker": "kumatan",
+   "jp": "くま？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:7",
+   "speaker": "rabitan",
+   "jp": "くまたんのやる気ですけど",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:8",
+   "speaker": "kumatan",
+   "jp": "どきどき…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:9",
+   "speaker": "kumatan",
+   "jp": "どうおもう？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:10",
+   "speaker": "rabitan",
+   "jp": "え～っと…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:11",
+   "speaker": "rabitan",
+   "kind": "variant 1",
+   "jp": "やるき十分ですわね[n]とても調子よさそうですわ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:12",
+   "speaker": "rabitan",
+   "kind": "variant 2",
+   "jp": "はりきってますわね[n]その調子ですわ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:13",
+   "speaker": "rabitan",
+   "kind": "variant 3",
+   "jp": "そうですわね～[n]まあまあってところかしら？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:14",
+   "speaker": "rabitan",
+   "kind": "variant 4",
+   "jp": "もうちょっとしっかりしないと[n]いけないですわね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:15",
+   "speaker": "rabitan",
+   "kind": "variant 5",
+   "jp": "・・・・・・[n]ぜんぜんダメですわ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:16",
+   "speaker": "kumatan",
+   "jp": "ん～[n]なるほど～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:17",
+   "speaker": "kumatan",
+   "jp": "ありがとう[n]さんこうにするくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:18",
+   "speaker": "rabitan",
+   "jp": "おほほほ…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:19",
+   "speaker": "rabitan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:20",
+   "speaker": "rabitan",
+   "jp": "そろそろあがりましょうか？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_a05:21",
+   "speaker": "kumatan",
+   "jp": "そうだね～",
+   "en": ""
+  }
+ ]
+}

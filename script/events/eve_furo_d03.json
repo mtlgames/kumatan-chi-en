@@ -1,0 +1,141 @@
+{
+ "entries": [
+  {
+   "id": "eve_furo_d03:0",
+   "kind": "title",
+   "jp": "温泉イベント",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:1",
+   "speaker": "ushi",
+   "jp": "うふ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:2",
+   "speaker": "ushi",
+   "jp": "い～キモチかモ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:3",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:4",
+   "speaker": "ushi",
+   "jp": "あら～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:5",
+   "speaker": "ushi",
+   "jp": "忘れてた♪",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:6",
+   "speaker": "kumatan",
+   "jp": "なんですか？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:7",
+   "speaker": "ushi",
+   "jp": "くまたんの[n]人気度についてなの～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:8",
+   "speaker": "kumatan",
+   "jp": "え…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:9",
+   "speaker": "kumatan",
+   "jp": "ドキドキ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:10",
+   "speaker": "ushi",
+   "jp": "え～っと～♪",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:11",
+   "speaker": "ushi",
+   "kind": "variant 1",
+   "jp": "くまたん大人気よ～[n]今のところはね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:12",
+   "speaker": "ushi",
+   "kind": "variant 2",
+   "jp": "ん～[n]ちょっとひょうばんイイわね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:13",
+   "speaker": "ushi",
+   "kind": "variant 3",
+   "jp": "だいじょうぶよ～[n]悪くはないから",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:14",
+   "speaker": "ushi",
+   "kind": "variant 4",
+   "jp": "ちょっと人気でてないわね～[n]ざんねんね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:15",
+   "speaker": "ushi",
+   "kind": "variant 5",
+   "jp": "そうねえ～[n]みはなされちゃってるわねえ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:16",
+   "speaker": "kumatan",
+   "jp": "ん～[n]なるほど～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:17",
+   "speaker": "kumatan",
+   "jp": "ありがとう[n]さんこうにするくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:18",
+   "speaker": "ushi",
+   "jp": "うふ♪[n]さんこうになった？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:19",
+   "speaker": "ushi",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:20",
+   "speaker": "ushi",
+   "jp": "そろそろ　でるわね～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_d03:21",
+   "speaker": "kumatan",
+   "jp": "くまたんも～",
+   "en": ""
+  }
+ ]
+}

@@ -2,11 +2,14 @@
 
 A string is a 4-byte aligned run in RANGE that ends with NUL, decodes as cp932, holds at least one two-byte character
 and has at least one pointer word to its start. `python -X utf8 tools/arm9text.py` lists them with their pointer count."""
+import re
 import struct
 import sys
 
 BASE = 0x02000000
 RANGE = (0x0208CFB0, 0x020B6E80)
+# One-byte codes from 80 up (half-width kana, FF) are never text here, only numbers that look like it.
+TEXT = re.compile(rb"(?:[\x20-\x7e\n]|[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+")
 
 
 class Arm9Text:
@@ -23,6 +26,9 @@ class Arm9Text:
             s = self.read(a)
             if s is None:
                 continue
+            if self.room and a < last + self.room[last]:
+                raise ValueError(f"{a:08X} points into the string at {last:08X}")
+            last = a
             self.strings[a], self.refs[a] = s, refs[a]
             # room up to the next aligned word that isn't padding, or that something points to
             end = a + (len(s) + 4 & ~3)
@@ -30,11 +36,10 @@ class Arm9Text:
         self.orig = dict(self.strings)
 
     def read(self, a):
+        """The string at a, None if it isn't text. What comes before it says nothing: some follow a table directly."""
         o = a - BASE
-        if self.arm9[o - 1]:
-            return None  # inside something else: a string follows a padding zero
         s = self.arm9[o:self.arm9.index(b"\0", o)]
-        if not any(b >= 0x80 for b in s) or any(b < 0x20 and b != 0x0A for b in s):
+        if not TEXT.fullmatch(s) or s.isascii():
             return None
         if any(self.arm9[o + len(s):o + (len(s) + 4 & ~3)]):
             return None  # not zero padded

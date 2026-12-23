@@ -1,0 +1,52 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_b01:0",
+   "speaker": "sumomo",
+   "jp": "いらっしゃいませー",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:1",
+   "speaker": "sumomo",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:2",
+   "speaker": "sumomo",
+   "jp": "え？　園長さんから[n]聞いてきた？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:3",
+   "speaker": "sumomo",
+   "jp": "あら～　あなたが[n]そうなんだ♪",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:4",
+   "speaker": "sumomo",
+   "jp": "わたしの名前は…",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:5",
+   "speaker": "sumomo",
+   "jp": "すももです♪",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:6",
+   "speaker": "sumomo",
+   "jp": "見てのとおり[n]この売店の販売員を[n]しています",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b01:7",
+   "speaker": "sumomo",
+   "jp": "これから[n]よろしくね♪",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_a34:0",
+   "speaker": "sumomo",
+   "jp": "いらっしゃいませ～",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a34:1",
+   "speaker": "sumomo",
+   "jp": "あなたの未来を[n]うらないま～す",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a34:2",
+   "speaker": "sumomo",
+   "jp": "あなたはこのあと",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a34:3",
+   "speaker": "sumomo",
+   "jp": "店の商品を[n]買いしめる[n]でしょう～",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a34:4",
+   "speaker": "sumomo",
+   "jp": "なんてね",
+   "en": ""
+  }
+ ]
+}

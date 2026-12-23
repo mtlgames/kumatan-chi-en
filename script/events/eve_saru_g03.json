@@ -1,0 +1,70 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_g03:0",
+   "kind": "title",
+   "jp": "さるじいのなやみ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:1",
+   "speaker": "saruji",
+   "jp": "くまたんや",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:2",
+   "speaker": "saruji",
+   "jp": "教えて欲しいことがあるんじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:3",
+   "speaker": "kumatan",
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:4",
+   "speaker": "kumatan",
+   "jp": "どうせ[n]たいしたなやみじゃなんでしょ？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:5",
+   "speaker": "saruji",
+   "jp": "な　何を言う！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:6",
+   "speaker": "saruji",
+   "jp": "人生最大の難問じゃ！！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:7",
+   "speaker": "kumatan",
+   "jp": "きくだけは[n]きいてあげるけど…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:8",
+   "speaker": "saruji",
+   "jp": "プリンに　ショウユ　をかけたら",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:9",
+   "speaker": "saruji",
+   "jp": "ウニの味になるって[n]本当なのかの？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g03:10",
+   "speaker": "kumatan",
+   "jp": "ジブンでためせばいいじゃん！",
+   "en": ""
+  }
+ ]
+}

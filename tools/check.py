@@ -13,7 +13,8 @@ WORKERS = min(4, max(1, (os.cpu_count() or 2) // 2))  # each test may hold a 64 
 
 
 def run(path):
-    r = subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "-p", "no:cacheprovider", str(path)],
+    # --tb=short: the long form prints each argument, which takes 15 s for a ROM object
+    r = subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "--tb=short", "-p", "no:cacheprovider", str(path)],
                        cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8")
     return path.name, r.returncode, r.stdout
 

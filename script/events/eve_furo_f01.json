@@ -1,0 +1,93 @@
+{
+ "entries": [
+  {
+   "id": "eve_furo_f01:0",
+   "kind": "title",
+   "jp": "温泉イベント",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:1",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:2",
+   "speaker": "kumatan",
+   "jp": "おんせんきもちイイ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:3",
+   "speaker": "kumatan",
+   "jp": "いやされるくま～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:4",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:5",
+   "speaker": "kumatan",
+   "jp": "そういえば　くまたん…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:6",
+   "speaker": "kumatan",
+   "kind": "variant 1",
+   "jp": "しいくいんさんに[n]たいせつにされてるクマ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:7",
+   "speaker": "kumatan",
+   "kind": "variant 2",
+   "jp": "しいくいんさんに[n]きにいられているみたい…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:8",
+   "speaker": "kumatan",
+   "kind": "variant 3",
+   "jp": "しいくいんさんとは[n]ふつうのかんけいクマね",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:9",
+   "speaker": "kumatan",
+   "kind": "variant 4",
+   "jp": "しいくいんさんは[n]ニガテくまね…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:10",
+   "speaker": "kumatan",
+   "kind": "variant 5",
+   "jp": "しいくいんさん[n]キライくま",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:11",
+   "speaker": "kumatan",
+   "jp": "ふぅ～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:12",
+   "speaker": "kumatan",
+   "jp": "まぁ　それはコレくま",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_f01:13",
+   "speaker": "kumatan",
+   "jp": "あがろうっと♪",
+   "en": ""
+  }
+ ]
+}

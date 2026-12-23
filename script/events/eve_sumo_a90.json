@@ -1,0 +1,34 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_a90:0",
+   "speaker": "sumomo",
+   "jp": "パンフレットに[n]私の写真が[n]のってるの",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a90:1",
+   "speaker": "sumomo",
+   "jp": "知ってた？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a90:2",
+   "speaker": "sumomo",
+   "jp": "園長さんは[n]おかげでお客さんが[n]ふえたって",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a90:3",
+   "speaker": "sumomo",
+   "jp": "言ってくれるけど",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a90:4",
+   "speaker": "sumomo",
+   "jp": "ちょっと[n]恥ずかしいなあ",
+   "en": ""
+  }
+ ]
+}

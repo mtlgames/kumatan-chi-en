@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_a65:0",
+   "speaker": "sumomo",
+   "jp": "いらっしゃいませ",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a65:1",
+   "speaker": "sumomo",
+   "jp": "おいしい[n]牛乳はいかが？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a65:2",
+   "speaker": "sumomo",
+   "jp": "ここの牛乳は[n]園内の牧場で[n]とれたものだから",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a65:3",
+   "speaker": "sumomo",
+   "jp": "とっても新鮮なの",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "entries": [
+  {
+   "id": "eve_furo_c06:0",
+   "kind": "title",
+   "jp": "温泉イベント",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:1",
+   "speaker": "tora",
+   "jp": "ふぅ…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:2",
+   "speaker": "tora",
+   "jp": "ねてしまいそうやなぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:3",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:4",
+   "speaker": "tora",
+   "jp": "ん…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:5",
+   "speaker": "tora",
+   "jp": "そうや　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:6",
+   "speaker": "kumatan",
+   "jp": "なんですか？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:7",
+   "speaker": "tora",
+   "jp": "いまのショーのことやけどな…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:8",
+   "speaker": "kumatan",
+   "jp": "どきどき…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:9",
+   "speaker": "kumatan",
+   "jp": "なに？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:10",
+   "speaker": "tora",
+   "jp": "ん～となぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:11",
+   "speaker": "tora",
+   "kind": "variant 1",
+   "jp": "まだまだいけるで[n]ガンガンおしていくんや！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:12",
+   "speaker": "tora",
+   "kind": "variant 2",
+   "jp": "まあ大丈夫や[n]シンパイせんでもええよ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:13",
+   "speaker": "tora",
+   "kind": "variant 3",
+   "jp": "ウケてはいるみたいやな[n]でも気ぃぬいたらあかんで",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:14",
+   "speaker": "tora",
+   "kind": "variant 4",
+   "jp": "もうちょっとはばひろく[n]やってみたらどうやろ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:15",
+   "speaker": "tora",
+   "kind": "variant 5",
+   "jp": "同じことやっとるなーっていう[n]ウワサ聞いたで",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:16",
+   "speaker": "kumatan",
+   "jp": "ん～[n]なるほど～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:17",
+   "speaker": "kumatan",
+   "jp": "ありがとう[n]さんこうにするくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:18",
+   "speaker": "tora",
+   "jp": "あはは…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:19",
+   "speaker": "tora",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:20",
+   "speaker": "tora",
+   "jp": "そろそろ　でるわ…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_c06:21",
+   "speaker": "kumatan",
+   "jp": "そうだね～",
+   "en": ""
+  }
+ ]
+}

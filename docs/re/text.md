@@ -5,6 +5,8 @@ dictionary and no other control code. `%1` is the player's name (9 uses in the s
 printf formats (`%04d/%2d/%2d`, `%d`).
 
 There are two homes: the event scripts (`.kds`) and arm9. About 12,000 strings, 127,000 characters in all.
+`tools/script.py dump` writes them all to `script/` (its docstring has the format); `tests/test_script.py` proves that
+they go back byte for byte, and searches arm9, arm7 and the other files for Japanese that has no entry.
 
 ## Event scripts: `/data/*.kds` (422 files, 7016 strings, 74,587 characters)
 
@@ -25,6 +27,10 @@ A command is `who` (u8: high nibble = side or slot, low nibble = kind), `op` (u8
   alternative line). Each takes the **next** string: there is no index or pointer, so strings can change length freely
   but never in number or order. Verified by the counts: strings = text ops + 1, string 0 being the event title;
   `eve_sumo_*` files have no title (+ 0).
+- **Who speaks:** op `06` puts actor `value` into the slot (high nibble of `who`), and a text op names the slot. Every
+  text has one. Actors: 0 Kumatan, 1 らびたん, 2 ねこくん, 3 とらのおねえさん, 4 うしのおねえさん, 5 さるじぃ, 6 まぐろう,
+  7 ちび＆ちょび, 8 園長, 9 すもも (shop), 17 Kumatan heard but not shown (prologue, her letter). Names from the arm9
+  tables, matched by reading the lines.
 - `16` appears five times in each of the 36 `eve_furo_*` files (hot spring): five versions of the comment on
   Kumatan's popularity, from very good to bad. The game shows only the one that fits it (**read**).
 - Other ops (**guesses** from values): `01` end, `04`/`05` fade, `06` actor, `07` animation, `08`/`0B` walk to x,
@@ -35,12 +41,21 @@ A command is `who` (u8: high nibble = side or slot, low nibble = kind), `op` (u8
 File families: `prol` prologue, `epil` epilogue, `neko` `rabi` `saru` `tora` `ushi` one per friend, `magu` Maguro's
 video letters, `furo` hot spring, `sumo_a` shop small talk, `sumo_b` shop events, `sumo_c` tutorials.
 
-## arm9 strings (4978 strings, 55,863 characters)
+## arm9 strings (4980 strings, 55,881 characters)
 
 Plain NUL-terminated strings, 4-byte aligned, zero padded, in 0x0208CFB0-0x020B6E80. **Verified:** each has a pointer
 word (none is reached only by offset); found by scanning every aligned string that decodes as cp932.
 `tools/arm9text.py` lists them with their pointers and writes them back in place (`tests/test_build.py`); a text that
-is too long for its slot is an error until phase 5 adds room elsewhere. It skips strings that are only ASCII.
+is too long for its slot is an error until phase 5 adds room elsewhere. The counts per row below are from phase 1; the
+eight strings that directly follow a table or a number (`データ消去`, `写真がまだありません`, ...) were found in phase 4, and
+six numbers that had looked like text were dropped.
+
+Strings of only ASCII are no entries: **verified**, each is a file or picture name, a library message, a number or date
+format (`%04d/%2d/%2d`, `%dE`, `N%d`, `L%d`, `X%d`), or a blank line (`\n\n`) of the staff roll.
+
+Lesson comments, 0x0208ABEC: 540 rows of 12 bytes (friend's line, second line, picture number). Three rows make a lesson
+(start, during, end); the second line is Kumatan's, but the friend's in the end row (**read** from the lines). 108 rows
+per friend: らびたん, とら, うし, ねこくん, さるじぃ.
 
 | Strings | Pointers | What |
 |---|---|---|
@@ -55,6 +70,10 @@ is too long for its slot is an error until phase 5 adds room elsewhere. It skips
 | 020B59B0-020B6A9C (89) | tables 0208C5C0-0208C664, 020B6B28-020B6C98 | show titles, staff roll |
 
 Traps:
+- Two texts lie outside the area and are no entries: the digits `０１２３４５６７８９` at 0x02079344 (used at 0x0202DCD8) and
+  a blank `　` at 0x0208A3D8 (0x02057F64). The entries 020941B4 and 020941E0 are digit rows too. If the code picks digits
+  from them two bytes at a time (**guess**), ASCII digits there would break numbers.
+- The news ticker (`script/arm9/ticker.json`) joins pieces around a number: `お客さんが` + n + `人来ました！`.
 - Strings share the area with file names (`gui_bg01.nscr`), printf formats and `KumaFont.NFTR`: keep those.
 - 0x02096248 has 0x1084 zero bytes that look free. They are **not**: 1056 pointers lead into them (empty strings,
   one per 4 bytes).

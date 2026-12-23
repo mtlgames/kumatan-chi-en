@@ -37,8 +37,9 @@ def build(orig, edit=lambda name, part: None):
 
 
 def main():
+    import script  # here, not on top: script.py imports this module
     check_rom.check()
-    data = build(ROM.read_bytes())
+    data = build(ROM.read_bytes(), script.editor(script.load()))
     OUT.parent.mkdir(exist_ok=True)
     # Rewriting the same 64 MB makes the next emulator boot about 15 s slower (measured), so only write a changed image.
     same = OUT.is_file() and OUT.read_bytes() == data

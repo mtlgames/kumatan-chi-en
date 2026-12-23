@@ -14,3 +14,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Identity: `assert new == orig` on a 64 MB image makes pytest spend half a minute printing the difference; compare first, then assert the bool, and test each part on its own to name the broken one.
 - pipeline.md §Identity: an identity test also passes when the build ignores its parts; add a test that edits one part of each kind and checks that only those bytes change.
 - emulator-qa.md §String viewer: overwrite a loaded script's commands with a loop of "say" and point its strings at buffers refilled from Lua; about 40 frames a string, no hooks.
+- pipeline.md §Extract: "a string follows a zero byte" is a wrong filter: 8 real labels came right after a pointer table or a number. Judge the bytes of the string itself, and refuse one-byte codes from 80 up (`FF FF FF FF` decodes as cp932).
+- pipeline.md §Extract: a good coverage test asks whether every two-byte character of a candidate has a glyph in the game's own font. It told text from numbers and code with almost no exceptions.
+- pipeline.md §Extract: C++ compilers scatter string literals, so dump in the order of the pointer tables, not of the addresses; names then sit beside their descriptions and joined pieces in reading order.
+- pipeline.md §Checks: pytest prints every fixture of a failing test, 15 s for an ndspy ROM object; run with `--tb=short`.

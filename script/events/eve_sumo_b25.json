@@ -1,0 +1,65 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_b25:0",
+   "speaker": "sumomo",
+   "jp": "いらっしゃい",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:1",
+   "speaker": "sumomo",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:2",
+   "speaker": "sumomo",
+   "jp": "え？[n]なに　その顔って？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:3",
+   "speaker": "sumomo",
+   "jp": "んも～[n]いわせないでよ…",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:4",
+   "speaker": "sumomo",
+   "kind": "narration",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:5",
+   "speaker": "sumomo",
+   "jp": "あのね…[n]あなたって…",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:6",
+   "speaker": "sumomo",
+   "jp": "さいこーの[n]お客さんね！",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:7",
+   "speaker": "sumomo",
+   "jp": "ここまでいっぱい[n]商品買ってくれる人[n]めったにいないわ",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:8",
+   "speaker": "sumomo",
+   "jp": "なに？[n]そのビミョーな表情",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_b25:9",
+   "speaker": "sumomo",
+   "jp": "せっかく[n]ほめてあげたのに♪",
+   "en": ""
+  }
+ ]
+}

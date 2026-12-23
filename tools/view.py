@@ -18,11 +18,11 @@ import ndspy.code
 import ndspy.rom
 
 import build
+from arm9text import Arm9Text
 from kds import Kds
 from skill import SKILL
 
 BASE = 0x2000000
-TEXT = (0x208CFB0, 0x20B6E80)  # arm9 strings, docs/re/text.md
 MAX_BYTES = 99  # the window's own buffer, docs/re/engine.md
 
 
@@ -43,20 +43,8 @@ class Strings:
         return self.arm9[o:self.arm9.index(b"\0", o)]
 
     def arm9_all(self):
-        """Addresses of the strings that some word points to and that hold Japanese."""
-        import struct
-        lo, hi = TEXT
-        words = struct.unpack_from(f"<{len(self.arm9) // 4}I", self.arm9)
-        out = []
-        for a in sorted({w for w in words if lo <= w < hi and w % 4 == 0}):
-            raw = self.arm9_at(a)
-            try:
-                text = raw.decode("cp932")
-            except UnicodeDecodeError:
-                continue
-            if any(ord(c) > 0x7F for c in text) and all(c == "\n" or c.isprintable() or c == "\u3000" for c in text):
-                out.append(a)
-        return out
+        """Addresses of all strings, by the original ROM: the ids of script/arm9/ on any build."""
+        return list(Arm9Text(ndspy.rom.NintendoDSRom(build.ROM.read_bytes()).arm9).strings)
 
     def resolve(self, spec):
         """[(id, bytes)] for one id, a range or a --all name."""

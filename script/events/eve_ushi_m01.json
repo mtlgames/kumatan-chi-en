@@ -1,0 +1,100 @@
+{
+ "entries": [
+  {
+   "id": "eve_ushi_m01:0",
+   "kind": "title",
+   "jp": "だみんをむさぼる",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:1",
+   "speaker": "kumatan",
+   "jp": "くま～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:2",
+   "speaker": "ushi",
+   "jp": "どうしたの～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:3",
+   "speaker": "kumatan",
+   "jp": "やるきおこらない～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:4",
+   "speaker": "ushi",
+   "jp": "あら～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:5",
+   "speaker": "ushi",
+   "jp": "じゃあ[n]いっしょにねましょうか～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:6",
+   "speaker": "kumatan",
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:7",
+   "speaker": "ushi",
+   "jp": "よっこいしょ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:8",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:9",
+   "speaker": "ushi",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:10",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:11",
+   "speaker": "ushi",
+   "jp": "ぐう…",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:12",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:13",
+   "speaker": "ushi",
+   "jp": "ぐう…",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:14",
+   "speaker": "kumatan",
+   "jp": "やっぱり…",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_m01:15",
+   "speaker": "kumatan",
+   "jp": "こうなっちゃ[n]ダメなようなきがする…",
+   "en": ""
+  }
+ ]
+}

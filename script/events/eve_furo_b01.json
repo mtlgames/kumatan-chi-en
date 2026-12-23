@@ -1,0 +1,141 @@
+{
+ "entries": [
+  {
+   "id": "eve_furo_b01:0",
+   "kind": "title",
+   "jp": "温泉イベント",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:1",
+   "speaker": "nekokun",
+   "jp": "ふぅ…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:2",
+   "speaker": "nekokun",
+   "jp": "あったまんな～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:3",
+   "speaker": "kumatan",
+   "jp": "くま～[n]ねこってフロにはいるくま？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:4",
+   "speaker": "nekokun",
+   "jp": "おいおい…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:5",
+   "speaker": "nekokun",
+   "jp": "ちいせーこと気にすんなよ[n]…あ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:6",
+   "speaker": "kumatan",
+   "jp": "なに？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:7",
+   "speaker": "nekokun",
+   "jp": "くまたんの音楽だけどさぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:8",
+   "speaker": "kumatan",
+   "jp": "どきどき…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:9",
+   "speaker": "kumatan",
+   "jp": "どうおもう？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:10",
+   "speaker": "nekokun",
+   "jp": "おれが思うに…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:11",
+   "speaker": "nekokun",
+   "kind": "variant 1",
+   "jp": "音楽のサイノウあるぜ[n]バッチリだ！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:12",
+   "speaker": "nekokun",
+   "kind": "variant 2",
+   "jp": "わるくないぜ[n]サイノウあるんじゃないか？",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:13",
+   "speaker": "nekokun",
+   "kind": "variant 3",
+   "jp": "可もなく不可もなくだにゃ[n]まあ　ガンバレよな！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:14",
+   "speaker": "nekokun",
+   "kind": "variant 4",
+   "jp": "う～ん…[n]きびしいかもしれないにゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:15",
+   "speaker": "nekokun",
+   "kind": "variant 5",
+   "jp": "くま公…あきらめな[n]サイノウないぜ！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:16",
+   "speaker": "kumatan",
+   "jp": "ん～[n]なるほど～",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:17",
+   "speaker": "kumatan",
+   "jp": "ありがとう[n]さんこうにするくま！",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:18",
+   "speaker": "nekokun",
+   "jp": "にゃはは…",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:19",
+   "speaker": "nekokun",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:20",
+   "speaker": "nekokun",
+   "jp": "そろそろいこうかにゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_furo_b01:21",
+   "speaker": "kumatan",
+   "jp": "そうだね～",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_c02:0",
+   "kind": "title",
+   "jp": "ワシのシメイじゃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:1",
+   "speaker": "kumatan",
+   "jp": "グスン…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:2",
+   "speaker": "saruji",
+   "jp": "くまたん[n]かわいそうにのう…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:3",
+   "speaker": "kumatan",
+   "jp": "クマ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:4",
+   "speaker": "saruji",
+   "jp": "ワシしか　この子をすくって[n]やれんのかもしれんのう",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:5",
+   "speaker": "kumatan",
+   "jp": "く～ま～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:6",
+   "speaker": "saruji",
+   "jp": "これは天があたえた[n]しめいかもしれん！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:7",
+   "speaker": "kumatan",
+   "jp": "クマ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:8",
+   "speaker": "saruji",
+   "jp": "おさな子を助ける[n]その名はさるじぃ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:9",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:10",
+   "speaker": "saruji",
+   "jp": "わしのことじゃ！！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:11",
+   "speaker": "kumatan",
+   "jp": "さるじい　うるさい！！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_c02:12",
+   "speaker": "saruji",
+   "jp": "はんせい～",
+   "en": ""
+  }
+ ]
+}

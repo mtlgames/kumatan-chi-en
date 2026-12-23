@@ -1,0 +1,82 @@
+{
+ "entries": [
+  {
+   "id": "eve_prol_a02:0",
+   "kind": "title",
+   "jp": "くまたんと園長さん",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:1",
+   "speaker": "kumatan",
+   "jp": "はじめまして[n]くまたんです！",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:2",
+   "speaker": "encho",
+   "jp": "くまたんや[n]長旅大変じゃったのう",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:3",
+   "speaker": "encho",
+   "jp": "ここがにぎわい動物園",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:4",
+   "speaker": "encho",
+   "jp": "わしは[n]にぎわい動物園の園長じゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:5",
+   "speaker": "encho",
+   "jp": "他の動物達とも[n]仲良くしてやっておくれ",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:6",
+   "speaker": "kumatan",
+   "jp": "はーい！",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:7",
+   "speaker": "encho",
+   "jp": "そして　あっちにいるのが",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:8",
+   "speaker": "encho",
+   "jp": "新しい飼育員の[n]%1さんじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:9",
+   "speaker": "encho",
+   "jp": "くまたんのお世話[n]よろしく頼んだぞ",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:10",
+   "speaker": "kumatan",
+   "jp": "はじめまして[n]くまたんです！",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:11",
+   "speaker": "kumatan",
+   "jp": "しいくいんの[n]%1さん",
+   "en": ""
+  },
+  {
+   "id": "eve_prol_a02:12",
+   "speaker": "kumatan",
+   "jp": "しばらくのあいだ[n]よろしくおねがいします！",
+   "en": ""
+  }
+ ]
+}

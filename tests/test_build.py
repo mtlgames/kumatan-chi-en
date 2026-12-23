@@ -46,7 +46,7 @@ def test_each_part_roundtrips(rom):
     text = Arm9Text(rom.arm9)
     same = text.save() == rom.arm9
     assert same, "arm9"
-    assert len(text.strings) == 4978
+    assert len(text.strings) == 4980
     assert Banner(rom.iconBanner).save() == rom.iconBanner
 
 

@@ -1,0 +1,260 @@
+{
+ "entries": [
+  {
+   "id": "eve_neko_a01:0",
+   "kind": "title",
+   "jp": "ねこくん登場",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:1",
+   "speaker": "kumatan",
+   "jp": "かぜがきもちいいなぁ～",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:2",
+   "speaker": "nekokun",
+   "kind": "narration",
+   "jp": "おい",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:3",
+   "speaker": "kumatan",
+   "jp": "え…[n]だれ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:4",
+   "speaker": "nekokun",
+   "kind": "narration",
+   "jp": "どこみてるんだよ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:5",
+   "speaker": "nekokun",
+   "kind": "narration",
+   "jp": "ココだココ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:6",
+   "speaker": "kumatan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:7",
+   "speaker": "kumatan",
+   "jp": "こえはするけど[n]すがたはみえず…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:8",
+   "speaker": "nekokun",
+   "kind": "narration",
+   "jp": "ああもう！[n]じれったいぜ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:9",
+   "speaker": "kumatan",
+   "jp": "わわっ[n]ビックリした！！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:10",
+   "speaker": "nekokun",
+   "jp": "・・・・・・[n]おまえ　新入りだな",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:11",
+   "speaker": "nekokun",
+   "jp": "なんて名前なんだ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:12",
+   "speaker": "kumatan",
+   "jp": "クマー！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:13",
+   "speaker": "kumatan",
+   "jp": "そっちこそだれよ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:14",
+   "speaker": "nekokun",
+   "jp": "おれ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:15",
+   "speaker": "nekokun",
+   "jp": "ここでは[n]ねこくんと呼ばれている",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:16",
+   "speaker": "nekokun",
+   "jp": "この動物園を[n]ねじろにしてんだ",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:17",
+   "speaker": "nekokun",
+   "jp": "よろしくな！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:18",
+   "speaker": "kumatan",
+   "jp": "ほぇー",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:19",
+   "speaker": "kumatan",
+   "jp": "ネコをかっている[n]どうぶつえんってハジメテ～",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:20",
+   "speaker": "nekokun",
+   "jp": "んなわけねーだろ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:21",
+   "speaker": "nekokun",
+   "jp": "おれは自由を愛するネコだぜ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:22",
+   "speaker": "kumatan",
+   "jp": "なんだ…[n]ノラネコかぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:23",
+   "speaker": "nekokun",
+   "jp": "ノラってよぶな！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:24",
+   "speaker": "nekokun",
+   "jp": "だいたい[n]オレのナワバリに入っている",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:25",
+   "speaker": "nekokun",
+   "jp": "お前は　なんだっつーの！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:26",
+   "speaker": "kumatan",
+   "jp": "くまたんだよ",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:27",
+   "speaker": "nekokun",
+   "jp": "くまたん？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:28",
+   "speaker": "nekokun",
+   "jp": "なるほど　タヌキのことだな！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:29",
+   "speaker": "kumatan",
+   "jp": "ムキーッ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:30",
+   "speaker": "kumatan",
+   "jp": "くまたんは[n]くまだよ！！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:31",
+   "speaker": "nekokun",
+   "jp": "にゃははは",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:32",
+   "speaker": "nekokun",
+   "jp": "お前…おもしろいな",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:33",
+   "speaker": "kumatan",
+   "jp": "？？？？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:34",
+   "speaker": "nekokun",
+   "jp": "オレはネコ科にしか[n]キョウミないんだけどな",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:35",
+   "speaker": "nekokun",
+   "jp": "たまにはイヌ科との[n]こうりゅうもオモシロイぜっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:36",
+   "speaker": "kumatan",
+   "jp": "はあ…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:37",
+   "speaker": "nekokun",
+   "jp": "おっと　しゃべりが過ぎたぜっ",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:38",
+   "speaker": "nekokun",
+   "jp": "じゃぁな！",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:39",
+   "speaker": "kumatan",
+   "jp": "ここの　どうぶつえんには[n]いろいろなのがいるなぁー",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:40",
+   "speaker": "kumatan",
+   "jp": "って…[n]あれ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_a01:41",
+   "speaker": "kumatan",
+   "jp": "クマって　イヌかだったっけ？",
+   "en": ""
+  }
+ ]
+}

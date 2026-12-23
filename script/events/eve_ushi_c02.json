@@ -1,0 +1,130 @@
+{
+ "entries": [
+  {
+   "id": "eve_ushi_c02:0",
+   "kind": "title",
+   "jp": "極秘事項",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:1",
+   "speaker": "kumatan",
+   "jp": "おねえさんの[n]ほしってどこにあるの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:2",
+   "speaker": "ushi",
+   "jp": "銀河系から３００万光年はなれた[n]モーモー星よ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:3",
+   "speaker": "kumatan",
+   "jp": "おねえさんは[n]どうやってきたの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:4",
+   "speaker": "ushi",
+   "jp": "ＵＦＯにのって～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:5",
+   "speaker": "kumatan",
+   "jp": "そのＵＦＯはどこにあるの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:6",
+   "speaker": "ushi",
+   "jp": "エリア５１にホカンされてるわ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:7",
+   "speaker": "kumatan",
+   "jp": "エリア５１って？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:8",
+   "speaker": "ushi",
+   "jp": "海を越えた大きな国の[n]ひみつの場所のことよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:9",
+   "speaker": "kumatan",
+   "jp": "おねえさんは[n]なにをしにココへきたの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:10",
+   "speaker": "ushi",
+   "jp": "それはいえないわ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:11",
+   "speaker": "kumatan",
+   "jp": "なんで？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:12",
+   "speaker": "ushi",
+   "jp": "ひみつです",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:13",
+   "speaker": "kumatan",
+   "jp": "なんでなんで？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:14",
+   "speaker": "ushi",
+   "jp": "ひみつです",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:15",
+   "speaker": "kumatan",
+   "jp": "じつは[n]なにもかんがえてないとか…",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:16",
+   "speaker": "ushi",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:17",
+   "speaker": "kumatan",
+   "jp": "はわわ…",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:18",
+   "speaker": "ushi",
+   "jp": "あらあら～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:19",
+   "speaker": "ushi",
+   "jp": "なにをおびえているのかしら～♪",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_c02:20",
+   "speaker": "kumatan",
+   "jp": "こわ…",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_g02:0",
+   "kind": "title",
+   "jp": "さるじいのさくりゃく",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:1",
+   "speaker": "kumatan",
+   "jp": "あ…[n]さるじぃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:2",
+   "speaker": "saruji",
+   "jp": "ん…[n]いかんいかん",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:3",
+   "speaker": "saruji",
+   "jp": "サル山へ帰ろうとしたら",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:4",
+   "speaker": "saruji",
+   "jp": "まちがって[n]くまたんのところに…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:5",
+   "speaker": "kumatan",
+   "jp": "サルやまは[n]はんたいほうこうだよ？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:6",
+   "speaker": "saruji",
+   "jp": "ぬう…[n]わしもボケてきたようじゃな",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:7",
+   "speaker": "saruji",
+   "jp": "…仕方ないのぉ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:8",
+   "speaker": "saruji",
+   "jp": "うしさんの牛舎に　よっていくか",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_g02:9",
+   "speaker": "kumatan",
+   "jp": "それがねらいか！？",
+   "en": ""
+  }
+ ]
+}

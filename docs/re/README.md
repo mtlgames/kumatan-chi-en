@@ -19,7 +19,8 @@ Earlier work: none found (2026-12-23: no English patch or tools for this game in
 translation request).
 
 Codecs (`X(data)`, edit, `.save()`; `tools/parts.py` maps file types to them, `build.py` runs every part through its own):
-`kds.py` scripts, `arm9text.py` arm9 strings, `nftr.py` font, `nitro.py` graphics and banner.
+`kds.py` scripts, `arm9text.py` arm9 strings, `nftr.py` font, `nitro.py` graphics and banner. `script.py` moves the texts
+between the ROM and `script/`.
 
 Tools: `tools/unpack.py` (files and arm9 to `work/unpacked/`), `gfx.py` (draws every graphic),
 `arm9dis.py` (listing, callers), `events.py` (event id to script), `view.py` (any string in the game's bubble),

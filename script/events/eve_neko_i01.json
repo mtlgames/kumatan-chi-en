@@ -1,0 +1,94 @@
+{
+ "entries": [
+  {
+   "id": "eve_neko_i01:0",
+   "kind": "title",
+   "jp": "ネコは寝る",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:1",
+   "speaker": "nekokun",
+   "jp": "くーくー",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:2",
+   "speaker": "kumatan",
+   "jp": "あれ？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:3",
+   "speaker": "kumatan",
+   "jp": "あそこでねているのは…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:4",
+   "speaker": "kumatan",
+   "jp": "ねこくんかな？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:5",
+   "speaker": "nekokun",
+   "jp": "くーくー",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:6",
+   "speaker": "kumatan",
+   "jp": "よく　ねているくま～",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:7",
+   "speaker": "nekokun",
+   "jp": "むにゃむにゃ…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:8",
+   "speaker": "kumatan",
+   "jp": "こうしてみると[n]ねこくんも　かわいいくま～",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:9",
+   "speaker": "nekokun",
+   "jp": "く…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:10",
+   "speaker": "kumatan",
+   "jp": "く？",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:11",
+   "speaker": "nekokun",
+   "jp": "くまたんは…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:12",
+   "speaker": "nekokun",
+   "jp": "やっぱり…[n]ズンドウだなぁ…",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:13",
+   "speaker": "nekokun",
+   "jp": "くーくー",
+   "en": ""
+  },
+  {
+   "id": "eve_neko_i01:14",
+   "speaker": "kumatan",
+   "jp": "かわいくねー！！",
+   "en": ""
+  }
+ ]
+}

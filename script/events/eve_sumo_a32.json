@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_a32:0",
+   "speaker": "sumomo",
+   "jp": "いらっしゃい",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a32:1",
+   "speaker": "sumomo",
+   "jp": "ヒマそうねえ",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a32:2",
+   "speaker": "sumomo",
+   "jp": "そんなこと[n]ないって？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a32:3",
+   "speaker": "sumomo",
+   "jp": "うっそだー",
+   "en": ""
+  }
+ ]
+}

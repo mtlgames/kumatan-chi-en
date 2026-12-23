@@ -1,0 +1,76 @@
+{
+ "entries": [
+  {
+   "id": "eve_ushi_i03:0",
+   "kind": "title",
+   "jp": "気にしないらしい",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:1",
+   "speaker": "kumatan",
+   "jp": "おねえさんは[n]テレビとか　みたりするの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:2",
+   "speaker": "ushi",
+   "jp": "見るわよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:3",
+   "speaker": "kumatan",
+   "jp": "どんな　ばんぐみがすきですか？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:4",
+   "speaker": "ushi",
+   "jp": "うた…かな？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:5",
+   "speaker": "ushi",
+   "jp": "モームスとかカワイイわよね～",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:6",
+   "speaker": "kumatan",
+   "jp": "モーモームスメですか？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:7",
+   "speaker": "ushi",
+   "jp": "そうそう",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:8",
+   "speaker": "ushi",
+   "jp": "彼女たちからは[n]元気もらうわ～♪",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:9",
+   "speaker": "kumatan",
+   "jp": "ヤキニクソングばかりですけど？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:10",
+   "speaker": "ushi",
+   "jp": "それがどうしたの？",
+   "en": ""
+  },
+  {
+   "id": "eve_ushi_i03:11",
+   "speaker": "kumatan",
+   "jp": "なんでもないです…",
+   "en": ""
+  }
+ ]
+}

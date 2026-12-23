@@ -1,0 +1,76 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_l03:0",
+   "kind": "title",
+   "jp": "でも温泉は好きです",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:1",
+   "speaker": "kumatan",
+   "jp": "さるじぃ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:2",
+   "speaker": "saruji",
+   "jp": "なんじゃ？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:3",
+   "speaker": "kumatan",
+   "jp": "はみがきは　ちゃんとしてる？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:4",
+   "speaker": "saruji",
+   "jp": "週に一度は…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:5",
+   "speaker": "kumatan",
+   "jp": "パンツはかえてる？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:6",
+   "speaker": "saruji",
+   "jp": "一ヶ月に一度は…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:7",
+   "speaker": "kumatan",
+   "jp": "オフロはちゃんと[n]はいってる？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:8",
+   "speaker": "saruji",
+   "jp": "一年に一度は…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:9",
+   "speaker": "kumatan",
+   "jp": "きたないよっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:10",
+   "speaker": "saruji",
+   "jp": "男は　風呂に入らなくても",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_l03:11",
+   "speaker": "saruji",
+   "jp": "生きていけるんじゃぞい！！",
+   "en": ""
+  }
+ ]
+}

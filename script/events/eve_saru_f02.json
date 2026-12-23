@@ -1,0 +1,76 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_f02:0",
+   "kind": "title",
+   "jp": "じまんの孫じゃよ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:1",
+   "speaker": "saruji",
+   "jp": "おお　くまたん",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:2",
+   "speaker": "kumatan",
+   "jp": "あ　さるじぃだ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:3",
+   "speaker": "kumatan",
+   "jp": "どうしたの？[n]すごくうれしそうだね",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:4",
+   "speaker": "saruji",
+   "jp": "実は…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:5",
+   "speaker": "saruji",
+   "jp": "孫が生まれての～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:6",
+   "speaker": "kumatan",
+   "jp": "まご？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:7",
+   "speaker": "saruji",
+   "jp": "そうなんじゃ[n]むちゃ　かわいいんじゃよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:8",
+   "speaker": "kumatan",
+   "jp": "へえ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:9",
+   "speaker": "saruji",
+   "jp": "かしこそうで[n]男前なんじゃよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:10",
+   "speaker": "kumatan",
+   "jp": "よかったね～[n]さるじぃにぜんぜんになくて～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_f02:11",
+   "speaker": "saruji",
+   "jp": "く…[n]くまたん…",
+   "en": ""
+  }
+ ]
+}

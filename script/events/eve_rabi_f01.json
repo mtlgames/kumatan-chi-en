@@ -1,0 +1,94 @@
+{
+ "entries": [
+  {
+   "id": "eve_rabi_f01:0",
+   "kind": "title",
+   "jp": "お肉だいすき",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:1",
+   "speaker": "rabitan",
+   "jp": "くまたんに[n]お聞きしたいことがありますわ",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:2",
+   "speaker": "kumatan",
+   "jp": "な～に？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:3",
+   "speaker": "rabitan",
+   "jp": "くまの好物ってなんですの？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:4",
+   "speaker": "kumatan",
+   "jp": "すききらいはないよ～",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:5",
+   "speaker": "kumatan",
+   "jp": "ハチミツはもちろん[n]おニクとかやさいとか",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:6",
+   "speaker": "rabitan",
+   "jp": "…お肉？",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:7",
+   "speaker": "kumatan",
+   "jp": "ラパンリョウリとかいうの…",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:8",
+   "speaker": "kumatan",
+   "jp": "また　たべてみたいなぁ",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:9",
+   "speaker": "kumatan",
+   "jp": "じゅるり",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:10",
+   "speaker": "rabitan",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:11",
+   "speaker": "kumatan",
+   "jp": "あれは　なんの[n]おニクなんだろ…",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:12",
+   "speaker": "rabitan",
+   "jp": "そうそう　きゅうようを[n]思い出しましたわ",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:13",
+   "speaker": "rabitan",
+   "jp": "ごきげんよう！！",
+   "en": ""
+  },
+  {
+   "id": "eve_rabi_f01:14",
+   "speaker": "kumatan",
+   "jp": "…なにかまずいこと[n]いったかな？",
+   "en": ""
+  }
+ ]
+}

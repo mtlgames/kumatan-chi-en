@@ -1,0 +1,274 @@
+{
+ "entries": [
+  {
+   "id": "eve_saru_m07:0",
+   "kind": "title",
+   "jp": "オトコの生きざま４",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:1",
+   "speaker": "chibi-chobi",
+   "jp": "たいさ　どのに　けいれい！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:2",
+   "speaker": "chibi-chobi",
+   "jp": "ちび！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:3",
+   "speaker": "chibi-chobi",
+   "jp": "ちょび！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:4",
+   "speaker": "chibi-chobi",
+   "jp": "いじょうありません！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:5",
+   "speaker": "saruji",
+   "jp": "うむ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:6",
+   "speaker": "saruji",
+   "jp": "楽にせい",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:7",
+   "speaker": "chibi-chobi",
+   "jp": "はっ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:8",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:9",
+   "speaker": "chibi-chobi",
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:10",
+   "speaker": "saruji",
+   "jp": "ふおおおお！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:11",
+   "speaker": "chibi-chobi",
+   "jp": "たいさどの！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:12",
+   "speaker": "chibi-chobi",
+   "jp": "どうなされました？[n]たいさどの！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:13",
+   "speaker": "saruji",
+   "jp": "うう…[n]前回のダメージが…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:14",
+   "speaker": "chibi-chobi",
+   "jp": "それはおかわいそうに",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:15",
+   "speaker": "chibi-chobi",
+   "jp": "ごじあいくださいませ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:16",
+   "speaker": "saruji",
+   "jp": "ふう…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:17",
+   "speaker": "saruji",
+   "jp": "もうだいじょうぶじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:18",
+   "speaker": "chibi-chobi",
+   "jp": "おお　それはよかった",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:19",
+   "speaker": "chibi-chobi",
+   "jp": "しんぱいしたであります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:20",
+   "speaker": "saruji",
+   "jp": "今回は[n]ワシが戦時中にえとくした",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:21",
+   "speaker": "saruji",
+   "jp": "男の道を　でんじゅしようかの",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:22",
+   "speaker": "chibi-chobi",
+   "jp": "おお！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:23",
+   "speaker": "chibi-chobi",
+   "jp": "おお！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:24",
+   "speaker": "saruji",
+   "jp": "おぬしらは生まれて[n]どれくらいじゃ",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:25",
+   "speaker": "chibi-chobi",
+   "jp": "はっ[n]半年であります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:26",
+   "speaker": "chibi-chobi",
+   "jp": "じぶんもであります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:27",
+   "speaker": "saruji",
+   "jp": "ふむ…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:28",
+   "speaker": "saruji",
+   "jp": "こわっぱどもよ[n]よ～く聞くのじゃぞい",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:29",
+   "speaker": "chibi-chobi",
+   "jp": "はっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:30",
+   "speaker": "chibi-chobi",
+   "jp": "はっ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:31",
+   "speaker": "saruji",
+   "jp": "ゴホン",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:32",
+   "speaker": "saruji",
+   "jp": "男とは…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:33",
+   "speaker": "saruji",
+   "jp": "死ぬとわかっていても…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:34",
+   "speaker": "saruji",
+   "jp": "戦わなければならぬ時が[n]あるのじゃ！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:35",
+   "speaker": "chibi-chobi",
+   "jp": "おお！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:36",
+   "speaker": "chibi-chobi",
+   "jp": "おお！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:37",
+   "speaker": "chibi-chobi",
+   "jp": "キャプテンうちゅうかいぞく[n]ですな！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:38",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:39",
+   "speaker": "saruji",
+   "jp": "し…しってるのかの？",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:40",
+   "speaker": "chibi-chobi",
+   "jp": "わがせいしゅんの[n]バイブルであります！",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:41",
+   "speaker": "chibi-chobi",
+   "jp": "あのアニメは[n]いつみてもなけますな～",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:42",
+   "speaker": "saruji",
+   "jp": "・・・・・・",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:43",
+   "speaker": "saruji",
+   "jp": "おぬしら…",
+   "en": ""
+  },
+  {
+   "id": "eve_saru_m07:44",
+   "speaker": "saruji",
+   "jp": "本当はいくつなんじゃ？",
+   "en": ""
+  }
+ ]
+}

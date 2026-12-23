@@ -1,0 +1,40 @@
+{
+ "entries": [
+  {
+   "id": "eve_sumo_a20:0",
+   "speaker": "sumomo",
+   "jp": "えっ　なに？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a20:1",
+   "speaker": "sumomo",
+   "jp": "よくしゃべるって？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a20:2",
+   "speaker": "sumomo",
+   "jp": "しゃべらないほうが[n]おしとやかに[n]見えるって？",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a20:3",
+   "speaker": "sumomo",
+   "jp": "じゃあ明日から…",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a20:4",
+   "speaker": "sumomo",
+   "jp": "…て　ムリムリ♪",
+   "en": ""
+  },
+  {
+   "id": "eve_sumo_a20:5",
+   "speaker": "sumomo",
+   "jp": "わたし[n]おしゃべりだもんね",
+   "en": ""
+  }
+ ]
+}
