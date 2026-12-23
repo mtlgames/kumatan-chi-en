@@ -1,15 +1,22 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **read** - seen in the disassembly, not yet tried in the emulator.
+- **guess** - and why it seems likely. Promote it to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1`. `tests/test_recon.py` checks the main facts on every commit.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, event scripts (`.kds`), strings and pointers in arm9, banner | verified; some script commands guessed |
+| [engine.md](engine.md) | the text window, font, memory, free space | read; free space untested |
+| [graphics.md](graphics.md) | file formats, survey of Japanese drawn as graphics, opening movie | formats verified, survey complete for the files |
+
+Earlier work: none found (2026-12-23: no English patch or tools for this game in a web search; Data Crystal lists it only as a
+translation request).
+
+Tools: `tools/unpack.py` (files and arm9 to `work/unpacked/`), `kds.py`, `nftr.py`, `gfx.py` (draws every graphic),
+`arm9dis.py` (listing, callers).
