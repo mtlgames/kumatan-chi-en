@@ -1,0 +1,6 @@
+# Cold boot, no save: logos, the title (first touch skips its intro, second one starts), then the save-file screen.
+900 -
+6 t128,96
+600 -
+6 t128,96
+300 -

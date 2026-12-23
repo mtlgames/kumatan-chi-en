@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+e4679dafc91bd33bd9fd00fec410d041c3f50b9c  rom/Kumatan Chi (Japan).nds
