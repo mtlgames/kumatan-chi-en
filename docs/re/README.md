@@ -18,6 +18,9 @@ Addresses are for the dump in `rom.sha1`. `tests/test_recon.py` checks the main 
 Earlier work: none found (2026-12-23: no English patch or tools for this game in a web search; Data Crystal lists it only as a
 translation request).
 
-Tools: `tools/unpack.py` (files and arm9 to `work/unpacked/`), `kds.py`, `nftr.py`, `gfx.py` (draws every graphic),
+Codecs (`X(data)`, edit, `.save()`; `tools/parts.py` maps file types to them, `build.py` runs every part through its own):
+`kds.py` scripts, `arm9text.py` arm9 strings, `nftr.py` font, `nitro.py` graphics and banner.
+
+Tools: `tools/unpack.py` (files and arm9 to `work/unpacked/`), `gfx.py` (draws every graphic),
 `arm9dis.py` (listing, callers), `events.py` (event id to script), `view.py` (any string in the game's bubble),
 `tools/debug/trace.lua` (logs states, steps and screens during any emulator run).

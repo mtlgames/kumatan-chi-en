@@ -5,6 +5,9 @@ entry and the menu buttons seen in the emulator.
 
 ## Formats
 
+`tools/nitro.py` reads and writes all of these (`.pixels()`, `.set_pixels()`, `.save()`); every file round-trips byte for
+byte (**verified**, `tests/test_build.py`). Only `.mbs`, `.NANR`, `.mods` and `.sdat` go into the build untouched.
+
 - **Backgrounds and sprites:** standard Nitro files. A screen (`.NSCR`) uses the tiles and palette whose name it
   starts with. Exceptions: `road_bg_1a` and `ground_bg_1a` use palette `road_bg_a` / `ground_bg_a`; the `gui_cell_*`
   banks share the palettes `gui_cell01a`-`d`. Scenery comes in four times of day, `a`-`d`: a sign must be redrawn in
@@ -14,7 +17,8 @@ entry and the menu buttons seen in the emulator.
 - **`.ftx` textures:** `FTEX`, header size at 0x08, entry count at 0x0C, then 0x30-byte entries from 0x20 (32-byte
   name, offset 0, size). Each entry's data follows as `FTX0`, size, header size 0x40. Entry 0 is the `.TIB`: `BIT@`,
   count, `TEXTURES`, then per texture width, height (u16), 1 (u32), `PALETTES` and 16 colours. The other entries are
-  raw 4 bpp pixels, low nibble first.
+  raw 4 bpp pixels, low nibble first. Data is padded to 64 bytes: the entry in the index holds the real size, the
+  `FTX0` header the padded one.
 - **`.mbs`** (`FMBS`): cuts the textures into parts and animates them. Not decoded; redraw inside each part's rectangle
   and it is not needed.
 

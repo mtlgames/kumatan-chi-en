@@ -1,6 +1,7 @@
 """build.py: original ROM + the repo's English files -> build/kumatan-chi_en.nds.
 
-Checks the dump against rom.sha1 first. With no edits the output is byte-identical to the original (tests/test_build.py)."""
+Checks the dump against rom.sha1 first. Every part with a codec (parts.py) is decoded and written again, so with no edits
+the output is byte-identical to the original only if every codec is lossless (tests/test_build.py)."""
 import sys
 from pathlib import Path
 
@@ -8,15 +9,30 @@ import ndspy.rom
 
 import check_rom
 import ndsrom
+import parts
+from arm9text import Arm9Text
+from nitro import Banner
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Kumatan Chi (Japan).nds"
 OUT = ROOT / "build" / "kumatan-chi_en.nds"
 
 
-def build(orig):
-    """The finished image as bytes, from the original image."""
+def build(orig, edit=lambda name, part: None):
+    """The finished image as bytes, from the original image. edit(name, part) may change each decoded part in place:
+    name is the file's path, "arm9" or "banner"."""
     rom = ndspy.rom.NintendoDSRom(orig)
+
+    def redo(name, codec, data):
+        part = codec(data)
+        edit(name, part)
+        return part.save()
+    for fid, path, data in parts.files(rom):
+        codec = parts.codec(path)
+        if codec:
+            rom.files[fid] = redo(path, codec, data)
+    rom.arm9 = redo("arm9", Arm9Text, rom.arm9)
+    rom.iconBanner = redo("banner", Banner, rom.iconBanner)
     return ndsrom.save(rom, orig)
 
 

@@ -35,10 +35,12 @@ A command is `who` (u8: high nibble = side or slot, low nibble = kind), `op` (u8
 File families: `prol` prologue, `epil` epilogue, `neko` `rabi` `saru` `tora` `ushi` one per friend, `magu` Maguro's
 video letters, `furo` hot spring, `sumo_a` shop small talk, `sumo_b` shop events, `sumo_c` tutorials.
 
-## arm9 strings (about 4960 strings, 52,000 characters)
+## arm9 strings (4978 strings, 55,863 characters)
 
 Plain NUL-terminated strings, 4-byte aligned, zero padded, in 0x0208CFB0-0x020B6E80. **Verified:** each has a pointer
 word (none is reached only by offset); found by scanning every aligned string that decodes as cp932.
+`tools/arm9text.py` lists them with their pointers and writes them back in place (`tests/test_build.py`); a text that
+is too long for its slot is an error until phase 5 adds room elsewhere. It skips strings that are only ASCII.
 
 | Strings | Pointers | What |
 |---|---|---|

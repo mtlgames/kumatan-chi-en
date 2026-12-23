@@ -11,4 +11,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Debug tool: C++ games keep scenes on the heap, so a fixed RAM byte is a bad proof flag. Let the warp check the live objects (vtable addresses are constant) and write the result to one byte of its own.
 - emulator-qa.md §Debug tool: forcing a scene from another one left its objects behind and crashed DeSmuME (exit 139). Enter from the title, where the game itself changes scene.
 - emulator-qa.md §Debug tool: some objects (Game, on NDS) are in DTCM at 0x027E0000; a pointer check that accepts only main RAM rejects them.
+- pipeline.md §Identity: `assert new == orig` on a 64 MB image makes pytest spend half a minute printing the difference; compare first, then assert the bool, and test each part on its own to name the broken one.
+- pipeline.md §Identity: an identity test also passes when the build ignores its parts; add a test that edits one part of each kind and checks that only those bytes change.
 - emulator-qa.md §String viewer: overwrite a loaded script's commands with a loop of "say" and point its strings at buffers refilled from Lua; about 40 frames a string, no hooks.

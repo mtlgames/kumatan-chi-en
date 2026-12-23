@@ -1,4 +1,4 @@
-"""nftr.py: read a Nintendo NFTR font: cell size, bit depth, widths, character map, glyph pixels.
+"""nftr.py: read and write a Nintendo NFTR font: cell size, bit depth, widths, character map, glyph pixels.
 
 `python -X utf8 tools/nftr.py FONT.nftr [--sheet OUT.png] [--text STR]` prints a summary and draws the glyphs."""
 import struct
@@ -24,13 +24,18 @@ class Nftr:
         self.glyph_start = g + 16
         size = struct.unpack_from("<I", data, g + 4)[0]
         self.n_glyphs = (size - 16) // self.cell_size
+        self.glyphs = [bytes(data[self.glyph_start + i * self.cell_size:self.glyph_start + (i + 1) * self.cell_size])
+                       for i in range(self.n_glyphs)]
         self.widths = {}
+        self.width_runs = []  # (first, last) glyph of each width block
         while width:
             first, last, nxt = struct.unpack_from("<HHI", data, width)
+            self.width_runs.append((first, last))
             for i in range(first, last + 1):
                 self.widths[i] = struct.unpack_from("<bBB", data, width + 8 + 3 * (i - first))
             width = nxt
         self.map = {}
+        self.maps = []  # (first, last, kind, {code: glyph}) of each map block; save() writes these
         self.cmaps = []
         while cmap:
             first, last, kind, _, nxt = struct.unpack_from("<HHHHI", data, cmap)
@@ -45,6 +50,7 @@ class Nftr:
                 n = struct.unpack_from("<H", data, p)[0]
                 v = struct.unpack_from(f"<{2 * n}H", data, p + 2)
                 pairs = dict(zip(v[::2], v[1::2]))
+            self.maps.append((first, last, kind, pairs))
             self.cmaps.append((first, last, kind, len(pairs)))
             for c, i in pairs.items():
                 self.map.setdefault(c, i)
@@ -57,10 +63,48 @@ class Nftr:
         raw = bytes([code]) if code < 256 else code.to_bytes(2, "big")
         return raw.decode("cp932" if self.encoding == 2 else "cp1252", "replace")
 
+    def save(self):
+        """The font file, built from the fields, glyphs, widths, width_runs and maps."""
+        def block(tag, body):
+            body += bytes(-len(body) % 4)
+            return struct.pack("<4sI", tag, len(body) + 8) + body
+        finf_size = struct.unpack_from("<I", self.data, self.finf + 4)[0]
+        pos = 16 + finf_size
+        glyph_at = pos + 8
+        out = [block(b"PLGC", struct.pack("<BBHbBBB", self.cell_w, self.cell_h, self.cell_size, self.baseline,
+                                          self.max_width, self.bpp, self.rotation) + b"".join(self.glyphs))]
+        pos += len(out[0])
+        width_at = pos + 8
+
+        def chain(tag, bodies):  # each body starts after its "next block" pointer: (before, after)
+            nonlocal pos
+            for i, (before, after) in enumerate(bodies):
+                size = len(block(tag, before + bytes(4) + after))
+                nxt = pos + size + 8 if i + 1 < len(bodies) else 0
+                out.append(block(tag, before + struct.pack("<I", nxt) + after))
+                pos += size
+        chain(b"HDWC", [(struct.pack("<HH", a, b), b"".join(struct.pack("<bBB", *self.widths[i]) for i in range(a, b + 1)))
+                        for a, b in self.width_runs])
+        cmap_at = pos + 8
+        bodies = []
+        for first, last, kind, pairs in self.maps:
+            if kind == 0:
+                body = struct.pack("<H", pairs[first])
+            elif kind == 1:
+                body = b"".join(struct.pack("<H", pairs.get(c, 0xFFFF)) for c in range(first, last + 1))
+            else:
+                body = struct.pack("<H", len(pairs)) + b"".join(struct.pack("<HH", *p) for p in pairs.items())
+            bodies.append((struct.pack("<HHHH", first, last, kind, 0), body))
+        chain(b"PAMC", bodies)
+        finf = struct.pack("<BBHbBBBIII", self.type, self.line_feed, self.alter, *self.default_width, self.encoding,
+                           glyph_at, width_at, cmap_at)
+        finf += self.data[self.finf + 8 + len(finf):self.finf + finf_size]  # version 1.2 fonts have four more bytes
+        body = struct.pack("<4sI", b"FNIF", finf_size) + finf + b"".join(out)
+        return struct.pack("<4sHHIHH", b"RTFN", 0xFEFF, self.version, 16 + len(body), 16, 1 + len(out)) + body
+
     def pixels(self, i):
         """Rows of palette values for glyph i."""
-        o = self.glyph_start + i * self.cell_size
-        bits = int.from_bytes(self.data[o:o + self.cell_size], "big")
+        bits = int.from_bytes(self.glyphs[i], "big")
         n = self.cell_size * 8
         out = []
         for y in range(self.cell_h):

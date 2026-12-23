@@ -5,11 +5,12 @@
 
 Reads work/unpacked/data (tools/unpack.py). Transparent pixels come out magenta."""
 import re
-import struct
 import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+
+from nitro import Ftx, Ncer, Ncgr, Nclr, Nscr
 
 DATA = Path(__file__).resolve().parents[1] / "work" / "unpacked" / "data"
 CLEAR = (255, 0, 255)
@@ -21,41 +22,17 @@ def rgb(c):
     return tuple((v << 3) | (v >> 2) for v in (c & 31, c >> 5 & 31, c >> 10 & 31))
 
 
-def palette(raw):
-    return [rgb(c) for c in struct.unpack(f"<{len(raw) // 2}H", raw[:len(raw) // 2 * 2])]
-
-
-def block(data, tag):
-    i = data.find(tag)
-    return None if i < 0 else i
-
-
-class Ncgr:
-    def __init__(self, data):
-        o = block(data, b"RAHC")
-        self.h, self.w, depth, self.vram, self.flags, size, ptr = struct.unpack_from("<HHIIIII", data, o + 8)
-        self.bpp = 8 if depth == 4 else 4
-        self.data = data[o + 8 + ptr:o + 8 + ptr + size]
-        self.linear = bool(self.flags & 0xFF)
-
-    def pixels(self):
-        if self.bpp == 8:
-            return self.data
-        return bytes(v for b in self.data for v in (b & 15, b >> 4))
+def palette(colors):
+    return [rgb(c) for c in colors]
 
 
 def nclr(data):
-    o = block(data, b"TTLP")
-    size, ptr = struct.unpack_from("<II", data, o + 16)
-    start = o + 8 + ptr
-    end = min(o + struct.unpack_from("<I", data, o + 4)[0], len(data))
-    return palette(data[start:end])
+    return palette(Nclr(data).colors)
 
 
 def draw_bg(ch, pal, scr):
-    o = block(scr, b"NRCS")
-    w, h, _, _, size = struct.unpack_from("<HHHHI", scr, o + 8)
-    ents = struct.unpack_from(f"<{size // 2}H", scr, o + 20)
+    scr = Nscr(scr)
+    w, h, ents = scr.w, scr.h, scr.entries
     px = ch.pixels()
     img = Image.new("RGB", (w, h), CLEAR)
     out = img.load()
@@ -76,24 +53,18 @@ def draw_bg(ch, pal, scr):
 
 def cells(data):
     """[[(x, y, w, h, tile, palette, hflip, vflip)]] for each cell of an NCER, and its mapping mode."""
-    o = block(data, b"KBEC")
-    count, attr, ptr, mapping = struct.unpack_from("<HHII", data, o + 8)
-    step = 16 if attr & 1 else 8
-    base = o + 8 + ptr
-    oam = base + count * step
+    bank = Ncer(data)
     out = []
-    for i in range(count):
-        n, _, off = struct.unpack_from("<HHI", data, base + i * step)
+    for _, sprites in bank.cells:
         cell = []
-        for k in range(n):
-            a0, a1, a2 = struct.unpack_from("<HHH", data, oam + off + 6 * k)
+        for a0, a1, a2 in sprites:
             w, h = SIZES[a0 >> 14][a1 >> 14]
             y, x = a0 & 0xFF, a1 & 0x1FF
             aff = a0 & 0x100
             cell.append((x - 512 if x > 255 else x, y - 256 if y > 127 else y, w, h, a2 & 0x3FF, a2 >> 12,
                          bool(a1 & 0x1000) and not aff, bool(a1 & 0x2000) and not aff))
         out.append(cell)
-    return out, mapping
+    return out, bank.mapping
 
 
 def draw_cell(ch, pal, cell, mapping):
@@ -142,20 +113,12 @@ def draw_tiles(ch, pal, width=256):
 
 def ftx(data):
     """[(name, image)] for each 4bpp texture of a .ftx."""
-    _, _, hdr, n = struct.unpack_from("<4sIII", data)
-    names, chunks, pos = [], [], hdr
-    for i in range(n):
-        names.append(data[0x20 + 0x30 * i:0x40 + 0x30 * i].split(b"\0")[0].decode())
-        _, size, head = struct.unpack_from("<4sII", data, pos)
-        chunks.append(data[pos + head:pos + head + size])
-        pos += head + size
-    tib, out = chunks[0], []
-    for i in range(struct.unpack_from("<I", tib, 4)[0]):
-        w, h = struct.unpack_from("<HH", tib, 16 + 48 * i)
-        pal = palette(tib[16 + 48 * i + 16:16 + 48 * i + 48])
-        img = Image.new("RGB", (w, h), CLEAR)
-        img.putdata([pal[v] if v else CLEAR for b in chunks[i + 1][:w * h // 2] for v in (b & 15, b >> 4)])
-        out.append((names[i + 1], img))
+    out = []
+    for t in Ftx(data).textures:
+        pal = palette(t.colors)
+        img = Image.new("RGB", (t.w, t.h), CLEAR)
+        img.putdata([pal[v] if v else CLEAR for v in t.pixels()])
+        out.append((t.name.decode(), img))
     return out
 
 

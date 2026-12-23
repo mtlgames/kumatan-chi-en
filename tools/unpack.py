@@ -8,19 +8,9 @@ import ndspy.code
 import ndspy.rom
 
 import build
+from parts import files
 
 OUT = build.ROOT / "work" / "unpacked"
-
-
-def files(rom):
-    """(file id, path, bytes) for every named file."""
-    def walk(folder, base):
-        for i, name in enumerate(folder.files):
-            yield folder.firstID + i, base + name
-        for name, sub in folder.folders:
-            yield from walk(sub, base + name + "/")
-    for fid, path in walk(rom.filenames, ""):
-        yield fid, path, rom.files[fid]
 
 
 def main():
