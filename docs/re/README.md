@@ -12,11 +12,12 @@ Addresses are for the dump in `rom.sha1`. `tests/test_recon.py` checks the main 
 | File | Covers | State |
 |---|---|---|
 | [text.md](text.md) | encoding, event scripts (`.kds`), strings and pointers in arm9, banner | verified; some script commands guessed |
-| [engine.md](engine.md) | the text window, font, memory, free space | read; free space untested |
+| [engine.md](engine.md) | the text window, font, memory, free space, main states and screens, the save | scenes verified; window code read |
 | [graphics.md](graphics.md) | file formats, survey of Japanese drawn as graphics, opening movie | formats verified, survey complete for the files |
 
 Earlier work: none found (2026-12-23: no English patch or tools for this game in a web search; Data Crystal lists it only as a
 translation request).
 
 Tools: `tools/unpack.py` (files and arm9 to `work/unpacked/`), `kds.py`, `nftr.py`, `gfx.py` (draws every graphic),
-`arm9dis.py` (listing, callers).
+`arm9dis.py` (listing, callers), `events.py` (event id to script), `view.py` (any string in the game's bubble),
+`tools/debug/trace.lua` (logs states, steps and screens during any emulator run).

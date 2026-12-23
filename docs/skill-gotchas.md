@@ -7,3 +7,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - graphics.md §Find the source: 512x384 NDS pictures can come as three NSCR strips over one 4bpp NCGR, each strip counting tiles from its own 0x8000-byte bank; drawn from one base they look right but with scrambled colours.
 - graphics.md §Survey: the opening movie (Mobiclip `.mods`) had credits inside the video; a static file sweep misses them, so also let the title screen idle.
 - platform-nds.md §Emulator: on Windows the first DeSmuME boot of a freshly written 64 MB ROM took 23 s against 6-10 s for an existing file (probably the virus scan). Skip the write when the built image hasn't changed.
+- emulator-qa.md §Debug tool: DeSmuME's JIT misses Lua exec hooks (one at the scene switch never fired). A warp needs none: on frame 1, before the game's code has run, write a small stub into free space and patch one call in RAM to it.
+- emulator-qa.md §Debug tool: C++ games keep scenes on the heap, so a fixed RAM byte is a bad proof flag. Let the warp check the live objects (vtable addresses are constant) and write the result to one byte of its own.
+- emulator-qa.md §Debug tool: forcing a scene from another one left its objects behind and crashed DeSmuME (exit 139). Enter from the title, where the game itself changes scene.
+- emulator-qa.md §Debug tool: some objects (Game, on NDS) are in DTCM at 0x027E0000; a pointer check that accepts only main RAM rejects them.
+- emulator-qa.md §String viewer: overwrite a loaded script's commands with a loop of "say" and point its strings at buffers refilled from Lua; about 40 frames a string, no hooks.

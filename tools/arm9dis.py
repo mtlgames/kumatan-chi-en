@@ -12,6 +12,7 @@ import capstone
 ROOT = Path(__file__).resolve().parents[1]
 BIN = ROOT / "work" / "unpacked" / "arm9.bin"
 BASE = 0x2000000
+ITCM_SRC = 0x20B6E80  # autoload block copied to 0x1FF8000
 CODE_END = 0x2078000  # data follows (a guess that only limits the listing)
 
 
@@ -65,6 +66,9 @@ def main():
             print(f"{a:07x} {kind}")
     elif len(sys.argv) > 1:
         a = int(sys.argv[1], 16)
+        if a >> 16 == 0x1FF:  # the ITCM block, stored at ITCM_SRC
+            a += ITCM_SRC - 0x1FF8000
+            print(f"; stored copy: subtract {ITCM_SRC - 0x1FF8000:#x} (calls out of the block show wrong targets)")
         for line in listing(data, a, a + 4 * int(sys.argv[2] if len(sys.argv) > 2 else 60)):
             print(line)
     else:

@@ -26,7 +26,7 @@ A command is `who` (u8: high nibble = side or slot, low nibble = kind), `op` (u8
   but never in number or order. Verified by the counts: strings = text ops + 1, string 0 being the event title;
   `eve_sumo_*` files have no title (+ 0).
 - `16` appears five times in each of the 36 `eve_furo_*` files (hot spring): five versions of the comment on
-  Kumatan's popularity, from very good to bad. That the game shows only one of them is a **guess**.
+  Kumatan's popularity, from very good to bad. The game shows only the one that fits it (**read**).
 - Other ops (**guesses** from values): `01` end, `04`/`05` fade, `06` actor, `07` animation, `08`/`0B` walk to x,
   `0A` place at x, `0D` face left/right, `0E` music, `12` voice or sound id, `13` background, `14` time of day.
 - Longest original line: 15 full-width characters. Lines per string: 4900 have one, 1892 two, 224 three (three only
