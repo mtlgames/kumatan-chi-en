@@ -2,9 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: the zip of version 1.0 is built and checked (2026-12-24), not published. All phases are done.
-- **Next:** the owner publishes `release/Kumatanchi_EN_v1.0.zip` when they want to (`release/` is not in git: the release
-  command below makes it again). After that only player reports (GitHub issues) are left.
+- **Phase:** all done. Version 1.0 was published on 2026-12-25 (GitHub release `v1.0`), after a play session by the owner
+  that filed no reports.
+- **Next:** player reports (GitHub issues). `tools/clean.py --yes` emptied `build/`, most of `work/` and the emulator: run
+  the "Fresh clone" line of `AGENTS.md` and `tools/build.py` first. A play session needs `work/qa/strings.tsv`, which
+  `tools/tour.py` writes.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
     boot route to the save-file screen, container identity test (`tests/test_build.py`).

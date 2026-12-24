@@ -16,6 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text:     `python -X utf8 tools/batches.py fix FILE.tsv` puts English into `script/` (id, tab, text; checked first); `tools/text_check.py` proves text, story review and pictures complete; `tools/insert_check.py` that plus all tests and `docs/polish.md`; `tools/review.py` runs reviews, `tools/findings.py` turns reports into fixes
 - Pictures: `python -X utf8 tools/redraw.py work/gfx/redraw` (menus, wording in `gfx/labels.tsv`), `tools/signs.py` (scenery), `tools/textures.py`, `tools/captions.py` (movie, `gfx/captions.tsv`); the build runs them all
 - Events:   `python -X utf8 tools/play_events.py [NAME|FAMILY..]` (plays all 422 event scripts to their end; `--shots` keeps a picture of every line)
+- Human QA: `python -X utf8 "$(python tools/skill.py)/scripts/humanqa.py" serve --orca --rom build/kumatan-chi_en.nds --strings work/qa/strings.tsv --play-arg=--strings=work/qa/strings.tsv --play-arg=--hook=tools/debug/playlog.lua --play-arg=--text-convert=tools/textcov.py:convert` (background task; the user plays and presses Page Down on problems; `humanqa.py watch` prints the reports)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (every gate, patch, re-apply, audit, `release/*.zip` with `docs/patch/README.md`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
