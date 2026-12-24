@@ -1,6 +1,29 @@
 ; Signs the game's font lacks, drawn for this project. tools/engine.py adds them to kumafont.nftr.
 ; A glyph: its character and the row its first line sits on (capitals fill rows 1-9, small letters 3-9), then the rows.
 ; The width is that of the widest row.
+; The game's own 0 is its O, and its 1 has no room on the right ("15" looks like one sign), so these two are new as well.
+
+0 1
+.####.
+#....#
+#....#
+#....#
+#....#
+#....#
+#....#
+#....#
+.####.
+
+1 1
+..#.
+.##.
+#.#.
+..#.
+..#.
+..#.
+..#.
+..#.
+..#.
 
 ' 1
 #

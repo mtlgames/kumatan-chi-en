@@ -83,8 +83,8 @@ L.on_frame(function(n)
   local w = window(g, cur)
   local step = w and memory.readbyte(w + 0x4D)
   if step == TYPING and not skipped then
-    skipped = true
-    L.press("a", 2); L.press("-", 2)               -- types the rest at once
+    skipped = true                                 -- the press types the rest at once; it would close a very short text
+    if #LIST[cur][2] > 16 then L.press("a", 2); L.press("-", 2) end
   elseif step == WAITING and not shown then
     waited = waited + 1
     if waited == 3 then

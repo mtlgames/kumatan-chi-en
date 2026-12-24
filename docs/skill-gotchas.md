@@ -41,4 +41,16 @@ One line each: the skill reference file it belongs in, then the fact.
 - SKILL.md §Ground rules: TSV fix files also lose a blank at the end of a line ("Days You Missed: " came out as "Missed:3"). Lint each text piece that meets a number for its blank.
 - translation.md §Review: a fresh reviewer finds new minor matters of taste in every round, and some undo the last round. Set a rule beforehand: fix what is wrong or named twice, turn the rest down with a reason, and freeze the text.
 - pipeline.md §Checks: on NDS a raw `romdiff.py` of the image says nothing, as files move when one grows. Compare file by file, and use `romdiff.check` on arm9 with ranges taken from the extractor (slots, pointers) and the hook table.
+- graphics.md §Survey: a prop can be drawn twice, once for the room and once inside the picture of the figure using it (熊注意 in `ath05` and in `k_ath03`). After redrawing, search all pictures for the original's pixels of each redrawn area, and photograph every prop while it is in use.
+- emulator-qa.md §Hooks: Lua exec hooks on DeSmuME do fire with `emu.py --debugger` (the JIT is off then), some three times slower. Good for finding an address, too slow for a tour.
+- emulator-qa.md §Contact sheets: for a menu flow, shoot every 20 frames and keep a frame when its dark pixels equal the next one's and differ from the last kept: patterns that scroll behind the text are light and drop out.
+- emulator-qa.md §Contact sheets: signs in the scenery stand behind figures and bubbles. Force the scenery and the time of day from Lua, then switch those layers off (DISPCNT) for the shot.
+- emulator-qa.md §String viewer: a speech bubble cuts off the texts of wider or higher windows, and a reviewer reports each one. Give the viewer one stage per kind of box (`Stage` in `tools/view.py`), and fill the real window again there.
+- emulator-qa.md §Contact sheets: cache each emulator run by ROM, scripts and the scene's own lines, not the whole scene file, else one new scene repeats all runs, the original's too.
+- platform-nds.md §Engine: a price in the menus is a row of sprites with 8 px a character; a unit redrawn wider (円 to YEN) runs over the field until its step is changed in code.
 - platform-nds.md §Engine: a constructor that clears fields in a small loop, written out, leaves words free to set other start values: no hook needed.
+- emulator-qa.md §Visual QA: a sheet wider than about 1500 px reaches the reviewer shrunk, and the verdicts read "unreadable at sheet scale". Four moments a sheet, English and original side by side in the game's own pixels (1032 px), gave exact findings instead; `vqa.py --jp` doubles the width, so pair them in the sheet itself.
+- emulator-qa.md §Contact sheets: of several similar frames keep the one with the most ink, not the first: lists type all rows side by side, and a reviewer takes the half-typed one for cut names.
+- emulator-qa.md §String viewer: refilling an open window adds the centring to its old start each time, so the texts sink from shot to shot. Reset the start (here +E9) before every text.
+- emulator-qa.md §Debug tool: the first touch on the title may only end its animation. Wait for the title's state and touch twice; a fixed frame count misses on a busy machine.
+- Edit/Write also trim a trailing blank at the end of an edit string: end it inside the line.

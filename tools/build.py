@@ -58,12 +58,14 @@ def main():
         text(name, part)
         art(name, part)
     data = build(orig, edit, english=True)
-    OUT.parent.mkdir(exist_ok=True)
+    # another path as the argument: a build beside the one that emulators are running just now
+    out = ROOT / sys.argv[1] if len(sys.argv) > 1 else OUT
+    out.parent.mkdir(exist_ok=True)
     # Rewriting the same 64 MB makes the next emulator boot about 15 s slower (measured), so only write a changed image.
-    same = OUT.is_file() and OUT.read_bytes() == data
+    same = out.is_file() and out.read_bytes() == data
     if not same:
-        OUT.write_bytes(data)
-    print(f"built {OUT.relative_to(ROOT).as_posix()} ({len(data)} bytes{', unchanged' if same else ''})")
+        out.write_bytes(data)
+    print(f"built {out.relative_to(ROOT).as_posix()}({len(data)} bytes{', unchanged' if same else ''})")
     return 0
 
 

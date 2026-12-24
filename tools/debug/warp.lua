@@ -120,7 +120,9 @@ L.on_frame(function(n)
     local k = memory.readdword(KUMATAN)
     if D.ram(k) then memory.writedword(k + 0x7C, scene.wake or 0) end
   end
-  if scene and not seen and (scene.boot or memory.readbyte(t + 0x4C) == scene.state) then
+  -- a cold boot: 2.7 is the title's way in after the makers' logos, whose end is not always at the same frame
+  local there = memory.readbyte(t + 0x4C) == (scene and scene.boot and 2 or scene and scene.state)
+  if scene and not seen and there and (not scene.boot or memory.readbyte(t + 0x4D) == 7) then
     seen = n
     -- the game has two dice that start from the clock, xorshift (0x020406A4) and the C library's rand (0x02010DD0, her
     -- walks): always the same numbers in both, so a scene always goes the same way
@@ -134,6 +136,7 @@ L.on_frame(function(n)
     end
     L.log("WARP " .. (not STATE and SCENE or "state " .. scene.state) .. " frame " .. n)
   end
+  for _, h in ipairs(seen and scene.hold or {}) do memory.writebyte(h[1], h[2]) end
   if scene and scene.proof then memory.writebyte(PROOF, seen and proven(t, scene.proof) and 1 or 0) end
   if seen and not queued and scene.route then  -- the scene's own touches, from the frame it opens
     queued, stop = true, n + 5

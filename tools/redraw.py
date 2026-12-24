@@ -240,9 +240,10 @@ def tag(bank, cell, text):
     clean = tag_shape(bank)
     art = np.choose(clean, (0, frame, inside)).astype(np.uint8)
     mask = letters(text, blank=2)
-    x = (64 - mask.shape[1]) // 2
+    long = mask.shape[1] > 56  # its first letter would touch the round corner of the frame
+    x, y = (64 - mask.shape[1]) // 2 + long, 3 + long
     ink = {82: 2, 83: 5, 85: 4, 87: 11}.get(cell, frame)
-    art[3:14, x:x + mask.shape[1]][mask] = ink
+    art[y:y + 11, x:x + mask.shape[1]][mask] = ink
     bank.put(left, art[:, :32])
     bank.put(right, art[:, 32:])
 
@@ -414,8 +415,10 @@ def options(panel):
         old = [s for s in panel.cells[cell] if s.tile in tiles and (s.y > -10 or text == "/")]
         ink = np.bincount(np.concatenate([a[a > 0] for a in (panel.art(s) for s in old)])).argmax()
         art = plate(letters(text), ink, top=2)
-        lift = 4 if text == "/" else 0  # on the line of the numbers beside it
-        panel.swap(cell, old, [(middle(old) - art.shape[1] // 2, old[0].y - lift, art)])
+        lift = 4 if text == "/" else 2  # on the line of the numbers beside it; else clear of the field's lower edge
+        on = np.concatenate([s.x + np.nonzero(panel.art(s))[1] for s in old])  # not all old names fill their sprites
+        mid = middle(old) if text == "/" else (on.min() + on.max() + 1) // 2
+        panel.swap(cell, old, [(int(mid) - art.shape[1] // 2, old[0].y - lift, art)])
     name(4, (189,), "/")
     panel.cells[4] = [s for s in panel.cells[4] if not (s.tile == 188 and s.art is None and s.y < -10)]
     name(4, (190, 188), "Birthday")  # the bank has no tile left for "(M/D)"; the board above says it

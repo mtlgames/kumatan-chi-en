@@ -47,6 +47,23 @@ def test_a_letters_ink_stays_inside_its_step(rom):
             assert ink < engine.advances()[c], chr(c)
 
 
+def test_narrow_pairs_get_a_blank_pixel(rom):
+    """ "I-I" read as an H, "listenin'!" as a quotation mark, and the note stood against the letter before it."""
+    part = nftr.Nftr(rom.getFileByName("data/kumafont.nftr"))
+    engine.font(part)
+    for pair, plain in (("I-I", "a-a"), ("n'!", "n'n")):
+        pads = [c for c in engine.encode(pair) if c in engine.PADS.values()]
+        assert pads == [engine.PADS[1]] * (2 if pair == "I-I" else 1) and engine.decode(engine.encode(pair)) == pair
+        assert not [c for c in engine.encode(plain) if c in engine.PADS.values()]
+    for ch, blank in engine.APART.items():
+        g = part.map[engine.CODES[ch]]
+        bits = int.from_bytes(part.glyphs[g], "big") >> part.cell_size * 8 - part.cell_w * part.cell_h
+        for x in range(blank):  # its first columns are empty
+            assert not any(bits >> part.cell_w * y + part.cell_w - 1 - x & 1 for y in range(part.cell_h))
+    zero, letter = (part.glyphs[part.map[ord(c)]] for c in "0O")
+    assert zero != letter
+
+
 def test_centring_is_even():
     raw = engine.encode("Hi[n]Hello there", 208)
     for line in raw.split(b"\n"):

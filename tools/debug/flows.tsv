@@ -1,0 +1,72 @@
+# What tools/tour.py plays beside scenes.tsv: screens the game shows between scenes, played on to their end.
+# name, most frames, options, texts that must turn up (ids of script/, blank-separated). Routes: scenes.lua.
+# Options: save = boot with work/saves/base.dsv; news=N = part N of news.lua; scene=NAME = the scene to enter;
+# day=N scenery=N = daytime.lua, for the signs in the scenery (the sheet shows the bottom screen, doubled);
+# each=N = a picture every N frames, for a view that moves;
+# texts = one shot for each text instead of one for each still picture (for scenes in which somebody walks); - = none
+news_1	9000	news=1 scene=touch	arm9:020B4734 arm9:020B4880 arm9:020B4A2C
+news_2	9000	news=2 scene=touch	arm9:020B4C04 arm9:020B4DA0 arm9:020B5080
+flow_new_game	4000	texts	arm9:0208E18C arm9:0208E1F0 arm9:0208D610 eve_prol_a01:1
+flow_new_edit	2500	-	arm9:020B3E94 arm9:020AD07C
+flow_furniture	2500	-	arm9:0208D5CC arm9:0208D120
+flow_toys	2500	-	arm9:0208D4BC arm9:0208D0C0
+flow_food	2500	-	arm9:0208D544
+flow_reform	2500	-	arm9:0208D6DC
+flow_music	2500	-	arm9:0208DB4C
+flow_hair	2500	-	arm9:0208DC14
+flow_eyes	2500	-	arm9:0208DDA4
+flow_clothes	2500	-	arm9:0208DED0
+flow_skin	2500	-	arm9:0208DF98
+flow_buy	3000	-	arm9:020B5D70
+flow_buy_toys	3000	-	-
+flow_buy_food	3000	-	-
+flow_buy_reform	3000	-	-
+flow_buy_items	3000	-	-
+flow_buy_props	3000	-	-
+flow_sell	3000	-	arm9:020B5DF4
+flow_sell_all	3000	-	arm9:020B42F8
+flow_lesson_tools	2500	-	arm9:0208DE6C arm9:0208D43C arm9:0208DE08
+flow_show_tools	2500	-	arm9:0208DFFC
+flow_album	2500	texts	arm9:0208DBB0
+flow_dramas	2500	-	arm9:0208D698
+flow_quit	2500	-	arm9:0208D890 arm9:0208D3BC
+flow_save_again	3500	-	arm9:0208D500
+flow_save_error	1500	-	arm9:0208D040 arm9:0208D720
+flow_lesson	5000	texts	arm9:020B4778
+flow_show	5500	texts	-
+flow_ending	12000	texts	arm9:0208DA84
+flow_ending_low	2500	-	arm9:0208DC78
+saved_file	2500	save	arm9:0208E128
+saved_play	3500	save texts	arm9:0208D654
+saved_options	2500	save	arm9:0208D610
+saved_delete	3500	save	arm9:0208D830 arm9:0208D2FC arm9:0208D33C
+saved_clock	2500	save	arm9:0208D7D0 arm9:0208CFCC
+flow_room	2400	each=120	-
+flow_yard	3400	each=160	-
+flow_most_food	2600	-	-
+flow_most_shop	2600	-	-
+flow_reform_list	2600	-	-
+flow_toys_list	2600	-	-
+flow_chairs_list	2600	-	-
+flow_props_list	2600	-	-
+flow_picture_5	2900	-	-
+flow_picture_7	2900	-	-
+flow_picture_14	2900	-	-
+flow_picture_21	2900	-	-
+flow_house_0	800	scene=ev_ushi_a02 scenery=0 day=0	-
+flow_house_1	800	scene=ev_ushi_a02 scenery=0 day=1	-
+flow_house_2	800	scene=ev_ushi_a02 scenery=0 day=2	-
+flow_house_3	800	scene=ev_ushi_a02 scenery=0 day=3	-
+flow_monkeys_0	800	scene=ev_ushi_a02 scenery=3 day=0	-
+flow_monkeys_1	800	scene=ev_ushi_a02 scenery=3 day=1	-
+flow_monkeys_2	800	scene=ev_ushi_a02 scenery=3 day=2	-
+flow_monkeys_3	800	scene=ev_ushi_a02 scenery=3 day=3	-
+flow_zoo_old_0	800	scene=ev_ushi_a02 scenery=10 day=0	-
+flow_zoo_old_1	800	scene=ev_ushi_a02 scenery=10 day=1	-
+flow_zoo_old_2	800	scene=ev_ushi_a02 scenery=10 day=2	-
+flow_zoo_old_3	800	scene=ev_ushi_a02 scenery=10 day=3	-
+flow_zoo_new_0	800	scene=ev_ushi_a02 scenery=11 day=0	-
+flow_zoo_new_1	800	scene=ev_ushi_a02 scenery=11 day=1	-
+flow_zoo_new_2	800	scene=ev_ushi_a02 scenery=11 day=2	-
+flow_zoo_new_3	800	scene=ev_ushi_a02 scenery=11 day=3	-
+flow_junk_room	800	scene=ev_ushi_a02 scenery=4 day=0	-

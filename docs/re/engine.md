@@ -51,6 +51,12 @@ limits come from the original too: all its texts fit them but one name that the 
 - **Name keyboard:** opens on the capital letters, the cursor on A. The object made at 0x02057FC4 holds the page at +68
   (0 kana, 1 letters), the page's second form at +6C (katakana) and +70 (small letters), the cursor's column and row at
   +95 and +96. Keys: table at 0x0208A558, 0x348 bytes a page, 0xA8 a row, 12 a key.
+- **Narrow pairs:** `KERN` puts one blank pixel into "I-", "-I" and "'!"; `APART` moves ♪ two pixels and ○ one to the
+  right; 0 and 1 are our own glyphs (`fonts/signs.txt`), as the font's 0 is its O and its 1 has no room behind it.
+- **Numbers in menus** are sprites, one a character: string at 0x020510A0, laid out by 0x02050F98 (alignment at +0x1C:
+  1 centre, 2 right). "E" stands for the YEN sprite (cell 119), 円 in the original. The hook `sign_width` at 0x02051000
+  gives it 15 px instead of 8, so a price stays in its field.
+- **Options cursor:** the widget's +0x78 is the size of the frame, +0x80 its x. Size 2 at x 34 frames "Bottom".
 
 ## Fonts
 
@@ -127,6 +133,15 @@ Script player: +0x4C/+0x4D step (2.3 waits on a command, 2.4 next), +0x60 the lo
 next string. Script: +0x9C commands, +0xA0 table of string pointers. The message window's step (+0x4D) is 2 opening,
 3 typing, 4 waiting for a press, 5 closing. A text equal to the one on screen is skipped (0x02027BB8).
 
+A window can be filled again from Lua (`tools/debug/boxview.lua`): new bytes into its text buffer, +0xD4 (next character)
+to 0, step back to 2. Its canvas (+0x60) is as high as the text it was opened with.
+
+Scenery: object at Game+0x34, its +0x64 = time of day 0-3 (files a-d). An event names its scenery by an index into the
+list of 10-byte names at 0x02078CFC, loaded by 0x020277B8; `tools/debug/daytime.lua` sets both.
+
+News line (**read**, 0x02063644): lines 1-39; the next one at 0x0218E58C, the one shown at 0x0218E588, 240 frames each
+(0x02184D04), chosen by the facts at 0x0218E5A8; asleep: 0x02184CC0. `tools/debug/news.lua` shows them all.
+
 ### The save (RAM 0x0218A284, 0x7EF8 bytes, `DP-KUMA`; a new one is made by 0x02040040)
 
 | Offset | What |
@@ -135,8 +150,13 @@ next string. Script: +0x9C commands, +0xA0 table of string pointers. The message
 | +0x1C | money, u32 |
 | +0x20 | money spent, u32: one gallery picture for each 2,000 yen, up to 21 |
 | +0x28 | popularity, u16 |
+| +0x2A | affection, u16; the status words change at 500, 400, 200, 100 |
+| +0x2C | hunger, u16; at 480, 360, 240, 120 |
+| +0x30 | mood, 0-6 |
 | +0x35 | photos left, 24 in a new save |
 | +0x3C | events seen, 0x35 bytes of bits |
+| +0x7C | furniture, one byte a piece to about +0x91: its set (0-6 = the letters a-g of `obj_NNN`, 4 shabby, FF none). **Verified:** +0x83 toilet door (1 = the WC sign), +0x8A TV (0 = the red one); the order of the others is a guess |
+| +0x92 | playthings in the playground, 2 bytes: NN of `athNN`, FF none (5 = the stuffed bear) |
 | +0xAC | player's name |
 | +0xBC | food and other used-up items, 0x1D counts |
 | +0x578 | owned items, 0x24 bytes of bits |

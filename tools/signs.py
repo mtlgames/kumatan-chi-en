@@ -76,7 +76,7 @@ def gate(files, out):
     turn = (lambda a: np.roll(a, (8, 8), (0, 1))), (lambda a: np.roll(a, (-8, -8), (0, 1)))
     guide = turn[0](guide)[:64, :272]
     points = [(24, 32), (134, 17), (249, 32)]
-    zone = band(guide.shape[:2], points, 30, 13.5, (10, 262))
+    zone = band(guide.shape[:2], points, 30, 10.5, (10, 262))  # not lower: there the board has its dark rim
     for p in pics:
         whole = turn[0](p.img)
         img = whole[:64, :272].copy()
@@ -201,16 +201,19 @@ def old_zoo(files, out):
     pics, guide = times(files, "boro_bg01")
     name, note = rect(guide.shape, 46, 46, 210, 82), rect(guide.shape, 177, 86, 207, 100)
     hours = rect(guide.shape, 99, 101, 117, 106)
-    cream = name & (guide[..., 2] > 150)
+    pale = guide[..., 2] > 150
+    # the sky between the round tops of the planks and under them is pale too: it is no letter and no wood
+    cream = rect(guide.shape, 48, 50, 207, 77) & pale & (guide[..., 0] > 225) & (guide[..., 2] < 225)
+    wood = name & ~(pale & ~cream)
     red = note & (guide[..., 0] - guide[..., 2] > 40)
     grey, _ = ink(guide, hours, 0.93)
     for p in pics:
         img = p.img
         color, alarm, pen = P.typical(img, cream), P.typical(img, note & (guide[..., 0] - guide[..., 2] > 140)), None
         pen = P.typical(img, grey) * 0.8
-        P.heal(img, P.spread(cream, 2) & name, across=0.3, known=name)
+        P.heal(img, P.spread(cream, 2) & wood, across=0.3, known=wood)
         P.along(img, [(56, 66), (127, 61), (199, 67)], "Onboro Zoo", BRUSH, 31, [color], edge=color, width=0.7, gap=1,
-                clip=name, sharp=0.5)
+                clip=wood, sharp=0.5)
         P.heal(img, P.spread(red, 1) & note, known=note)
         print_on(img, "NOTICE", 180, 87, alarm)
         print_on(img, "REPAIRS", 180, 94, alarm)
@@ -224,7 +227,7 @@ def mountain(files, out):
     pics, guide = times(files, "saru_bg01")
     guide = np.roll(guide, (8, 8), (0, 1))[:72, :80]
     ys, xs = np.mgrid[:72, :80]
-    zone = (ys - xs * 0.95 < 26) & (xs < 48) & (ys < 56) & (ys + xs * 1.0 < 92) & (xs * 0.62 - ys < 22)
+    zone = (ys - xs * 0.95 < 26) & (xs < 48) & (ys < 56) & (ys + xs * 1.0 < 98) & (xs * 0.62 - ys < 22)
     zone &= guide[..., 0] > 190
     old, _ = ink(guide, zone, 0.95)
     for p in pics:
@@ -234,8 +237,11 @@ def mountain(files, out):
         ground = np.median(img[zone & ~P.spread(old, 1)], axis=0)
         P.heal(img, P.spread(old, 1) & zone, across=1, known=zone)
         P.paint(img, zone * 0.35, ground)
-        # "Mountain" as well would leave five pixels a letter
-        P.along(img, [(11, 17), (23.5, 29), (36, 41)], "MONKEYS", CHUNKY, 12, [color], clip=zone, sharp=0.2)
+        # upright and in steps, as the old ones; turned letters run together, "Mountain" as well has no room
+        x = 11
+        for k, ch in enumerate("MONKEYS"):
+            print_on(img, ch, x, 9 + 4 * k, color, redraw.GLYPHS)
+            x += letters(ch).shape[1] + 1
         whole[:72, :80] = img
         p.img = np.roll(whole, (-8, -8), (0, 1))
         out.update(p.save())

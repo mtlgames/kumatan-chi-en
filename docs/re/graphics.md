@@ -31,7 +31,7 @@ the emulator. The redraws are made at each build by `tools/redraw.py` (menus), `
 | Id | Files | Japanese | Where | Plan |
 |---|---|---|---|---|
 | logo | `title01_mone.ftx` `gui_cell_parts01.NCGR` `gui_01.ftx` | くまたんち (large with loose letters; small on menus; small in the photo mode) | title, menus | Keep (D5): no official English logo exists. An English one is ready: `ENGLISH_LOGO` in `tools/textures.py` |
-| maker | `logo01_mone.ftx` | アシナガおじさん (with a tiny signature) | start-up logos | Done: Ashinaga Ojisan; the unreadable signature stays |
+| maker | `logo01_mone.ftx` | アシナガおじさん (with a tiny signature) | start-up logos | Done: Ashinaga Ojisan; ぴー, the sound of his pipe, is "toot" |
 | touch | `gui_cell_title01.NCGR` | 画面をタッチしてね！ | title, bottom screen | Done |
 | sign-title | `title_bg01.NCGR` `gui_cell_title01.NCGR` | にぎわい動物園 | title | Done: NIGIWAI ZOO |
 | sign-map | `gui_cell_map01.NCGR` | にぎわい動物園 | map | Done: NIGIWAI ZOO |
@@ -54,8 +54,8 @@ the emulator. The redraws are made at each build by `tools/redraw.py` (menus), `
 | units | `gui_cell_parts01.NCGR` | 円 | price (cell 119) | Done: YEN |
 | buttons | `gui_cell_parts01.NCGR` | 買う, 写真を売る, 話をする, やめる, 戻る, キャンセル, 決定, 購入, 設置, 撤去, 変更, 家具, 遊具, リフォーム, アイテム, 食べ物, 飲み物, 写真, 過去リスト, おけいこ, くまたんショー, はい, いいえ, おけいこ道具, チュートリアル, イメチェン, 登録 | buttons (cells 135-377, 9 cells each: 5 sizes, 4 states) | Done |
 | keyboard | `gui_cell_panel01.NCGR` | kana pages; かな, カナ, 大, 小, 小字; 月, 日, 性別, たん生日, ドラマ画面, オーディオ | name entry, options (cells 0-5) | Done: 大 and 小 on the two letter pages (cells 2 and 3) are A and a; the options (sex, birthday, drama screen, audio). The kana pages (cells 0 and 1, with かな, カナ, 小字) stay, as they type kana, and so does the あ key that leads to them from every page; the keyboard opens on the A-Z page |
-| photo | `gui_01.ftx` | キープ, 移動, フレーミング, なでなで, でこぴん, 解除, 撮影, 残り, 枚, チャンス, シャッター, ボタンで | touch and photo mode | Done; 枚 is blank |
-| bear | `ath05.ftx` | 熊注意 | playground: the stuffed bear's sign | Done: BEARS! |
+| photo | `gui_01.ftx` | キープ, 移動, フレーミング, なでなで, でこぴん, 解除, 撮影, 残り, 枚, チャンス, シャッター, ボタンで | touch and photo mode | Done: "Film 24 left", "(X) button to keep" |
+| bear | `ath05.ftx` `k_ath03.ftx` | 熊注意 | playground: the stuffed bear's sign; texture 4 of `k_ath03` holds it again for the moments when Kumatan plays with the bear | Done: BEARS! |
 | toilet | `obj_010b.ftx` `k_obj_010a.ftx` | かわや | Japanese-style toilet door | Done: WC; the narrow side view shows no readable letters and stays |
 | box | `obj_140e.ftx` | みかん (upside down) | shabby table | Done: ORANGES |
 | tv | `k_obj_080a.ftx` | 人生..., ライフ... (small letters unreadable) | programme shown on the TVs | Done: Living..., Life... |

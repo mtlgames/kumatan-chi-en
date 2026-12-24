@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next (phase 7, insert and check, done 2026-12-24). The build is English throughout:
+- **Phase:** 9. The release is next (phase 8, QA in the emulator, done 2026-12-24). The build is English throughout:
   text, menus, scenery signs, textures and the opening movie's credits.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
@@ -33,14 +33,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`verdicts/r6` to `r8`). The name keyboard opens on the letters. `tests/test_writes.py` proves that the build writes only text,
     pointers, hooks, the font and the redrawn pictures, and leaves no Japanese where text is read. All in one:
     `tools/insert_check.py`.
+  - Phase 8: `tools/tour.py` plays 139 scenes and flows (`scenes.tsv`, `flows.tsv`) on the build and on the original and
+    shows every text in a window of its kind (`tools/view.py`): 549 sheets, each with a reviewer's `ok`, all 11,996 texts
+    seen. Found and fixed: invisible labels in photo mode, a second 熊注意 sign, "Unable to Continue" cut off, letters
+    left under the maker's logo, labels off centre, tight letters. One command for all of it: `tools/qa_check.py`.
+- **After any change of code, font, pictures or text:** `tools/qa_check.py --todo`, then `vqa.py` from the skill on
+  `work/qa/chunks/` (verdicts into `work/qa/verdicts/`, brief `docs/visual-qa-brief.md`, `--batch 6 --jobs 6`, no `--jp`: the
+  sheets hold both games), then `tools/qa_check.py`. A tour takes 10 to 20 minutes on a new build, 90 seconds on the same;
+  sheets whose pixels did not change keep their verdict.
 - **After any change of text:** put it in with `tools/batches.py fix`, then `tools/batches.py chapters`, `qa_gate.py init`
   on them, `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report, into a new folder per round
-  (next: `work/qa/story/verdicts/r9/NAME.tsv`; why: `docs/skill-gotchas.md`), else `text_check.py` and the release fail.
+  (next: `work/qa/story/verdicts/r11/NAME.tsv`; why: `docs/skill-gotchas.md`), else `text_check.py` and the release fail.
   Never write a verdict by hand. Each round finds new matters of taste: fix what is wrong, turn the rest down with a reason.
-- **For phase 8:**
-  - Not in the scene list yet: the birthday and hand steps after the options, loading a save, the result screens of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
-    "Shutter Chance"), the shop and practice buttons in all sizes, the signs in all four times of day. On the options page the green cursor frames
-    only the middle of "Bottom": the field is three cells wide now, the cursor still one.
+- **For phase 9:** `tools/release.py` is still to be added (from the skill's `assets/release.py`); let it run
+  `tools/insert_check.py`, `tools/box_check.py` and `tools/qa_check.py`. `docs/text_unshown.tsv` is empty on purpose. The
+  agent playtest of every chapter on the release candidate has not begun. Notes of taste from story rounds r9 and r10
+  that were turned down are in `work/qa/story/reports/`; none is an error.
 - **Speed:** other projects' emulators share this machine, ten at a time; `emu.py` then waits for a free place (its log says
   so). `box_check.py` takes about a minute when it is idle, over twenty when it is full; that is no hang.
   Now and then an emulator crashes while closing (exit 3221226505, its log already says `SCENE_OK`): run that scene again.

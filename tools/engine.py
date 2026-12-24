@@ -31,8 +31,10 @@ SIGNS = Path(__file__).resolve().parents[1] / "fonts" / "signs.txt"
 
 # One-byte codes for what cp932 has no one-byte code for. 0A is the line break.
 PADS = {32: 0x06, 16: 0x05, 8: 0x04, 4: 0x03, 2: 0x02, 1: 0x01}   # {px moved: code}: blanks to centre a line
+KERN = "I-", "-I", "'!"      # one blank pixel more between these: "I-I" read as an H, "listenin'!" as a quotation mark
 CODES = {"—": 0x0E, "…": 0x0F, "é": 0x10, "♥": 0x11, "♪": 0x12, "■": 0x13, "×": 0x14, "○": 0x15}
 COPIED = {"♪": "♪", "■": "■", "×": "×", "○": "○"}                 # drawn as in the game's font (■ is a paw)
+APART = {"♪": 2, "○": 1}  # blank columns more on the left: the note's thick head looks stuck to the letter before it
 
 ASM = """
 ; Text buffer of window r4 in ip. The byte at +70 still says whether there is a text: many places clear it.
@@ -219,6 +221,14 @@ field3:
     mov r3, #3
     b #OPEN
 
+; the width of a sign in a number made of sprites: character ip, pen r1. All take 8 px, but "E" is the sprite YEN, which is
+; 7 px wider than the one it replaces; so sums of money that end at an edge or stand in the middle still do.
+sign_width:
+    cmp ip, #0x45
+    addeq r1, r1, #15
+    addne r1, r1, #8
+    bx lr
+
 ; the name the name screen starts with, into its list r0 of 16-bit characters (+4 how many, +8 room): 6, not 5
 default_name:
     push {r4, r5, r6, lr}
@@ -358,6 +368,10 @@ HOOKS = [
     # One-character fields: which screen shows the dramas, and the player's sex.
     (0x02053FA8, None, "field3"),
     (0x02059E34, None, "field3"),
+    # The cursor on the drama screen's field: the size the audio field has (+78 = 2, not 1), around the same middle.
+    (0x02053B70, 0xE595007C, 0xE3A01002),  # ldr r0, [r5, #0x7C] (r0 holds it already) -> mov r1, #2
+    (0x02053B90, 0xE3A00030, 0xE3A00022),  # its x: 48 -> 34
+    (0x02051000, 0xE2811008, "sign_width"),
     (0x02058EC0, None, "default_name"),   # bl 02058B0C, five pushes for しいくいん
     (0x020445D0, None, "caption"),        # in the loop that plays the opening movie
     # The name keyboard opens on its letters, the cursor on A, not on the hiragana. Its constructor clears three words
@@ -518,6 +532,13 @@ def font(part):
         wide = COPIED.get(ch) or chr(ord(ch) + 0xFEE0)
         g = part.map[int.from_bytes(wide.encode("cp932"), "big")]
         part.widths[g] = (0, part.widths[g][1], part.widths[g][1])  # the font's step is 1 px off for q and M
+        if ch in APART:
+            wide = part.widths[g][1] + APART[ch]
+            if wide > part.cell_w:
+                raise ValueError(f"no room to move {ch}")
+            moved = int.from_bytes(part.glyphs[g], "big") >> APART[ch]
+            add(c, moved.to_bytes(part.cell_size, "big"), (0, wide, wide))
+            continue
         add(c, part.glyphs[g], part.widths[g])
     first, last = min(new), max(new)
     part.width_runs.append((count, len(part.glyphs) - 1))
@@ -581,6 +602,8 @@ def encode(text, centre=0):
     text = text.replace("[n]", "\n")
     if "[" in text:
         raise ValueError(f"unknown code in {text!r}")
+    for a, b in KERN:
+        text = text.replace(a + b, a + chr(PADS[1]) + b)
     raw = b"".join(bytes([CODES[ch]]) if ch in CODES else ch.encode("cp932") for ch in text)
     if centre:
         raw = b"\n".join(pad((centre - width(ln) + 1) // 2) + ln if ln.strip() else ln for ln in raw.split(b"\n"))

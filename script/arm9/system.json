@@ -257,7 +257,7 @@
   {
    "id": "arm9:0208D3FC",
    "jp": "　　データをセーブします　　　[n]　　　よろしいですか？　　　　",
-   "en": "Save your game?",
+   "en": "Do you want to[n]save your game?",
    "box": "popup"
   },
   {
@@ -269,13 +269,13 @@
   {
    "id": "arm9:0208D830",
    "jp": "　　　　■データ消去　■　　　　[n]　クリアデータやドラマ再生など　[n]　　全て消去されてしまいます",
-   "en": "■ Delete Data ■[n]Everything will be erased,[n]even clear data and dramas.",
+   "en": "■ Delete Data ■[n]Everything will be erased, even[n]your finished game and dramas.",
    "box": "sign"
   },
   {
    "id": "arm9:0208D2FC",
    "jp": "　　　データを消しても　　　　[n]　　　よろしいですか？　　　　",
-   "en": "Really delete the data?",
+   "en": "Do you really want to[n]delete the data?",
    "box": "popup"
   },
   {
@@ -323,7 +323,7 @@
   {
    "id": "arm9:0208D3BC",
    "jp": "　　タイトル画面に戻ります　　[n]　　　よろしいですか？　　　　",
-   "en": "Return to the title screen?",
+   "en": "Do you want to return[n]to the title screen?",
    "box": "popup"
   },
   {
@@ -342,7 +342,7 @@
    "id": "arm9:0208CFCC",
    "jp": "再開できません",
    "en": "Unable to Continue",
-   "box": "popup"
+   "box": "row"
   },
   {
    "id": "arm9:020B4684",

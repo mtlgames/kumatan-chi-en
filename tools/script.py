@@ -79,7 +79,7 @@ BOX_OF_ID = {
     0x020AD070: "audio", 0x020AD07C: "audio", 0x020AEB88: "caption", 0x020B5F48: "owned",
     0x02094718: "bubble", 0x0209472C: "bubble", 0x02094744: "bubble",
     0x0208D778: "sign", 0x0208D720: "sign",
-    **dict.fromkeys((0x0208D060, 0x0208D040, 0x0208CFCC, 0x0208D120, 0x0208D0C0, 0x020B471C, 0x0208D100), "popup"),
+    **dict.fromkeys((0x0208D060, 0x0208D040, 0x0208D120, 0x0208D0C0, 0x020B471C, 0x0208D100), "popup"),
     **dict.fromkeys((0x0208CFDC, 0x0208CFB0, 0x0208CFC0, 0x0208CFB8), "price"),
 }
 # Rows of full-width digits and a blank that the code picks from by position: no text (docs/re/text.md, Traps).
