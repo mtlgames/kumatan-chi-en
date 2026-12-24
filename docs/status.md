@@ -23,18 +23,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     text buffers, room for longer arm9 text, faster typing, default name Keeper. Every entry in `script/` names its `box`;
     `docs/boxes.tsv` has the limits, measured in the game by `tools/box_check.py` (marker build, all scenes, one shot of
     each box in `work/qa/shots/`). `tools/marker.py` makes test builds, `--set ID=TEXT` tries single lines.
-  - Phase 6: all texts translated and reviewed: 45 batch reviews, then the story review of 12 chapters in three rounds. Its
-    important points are fixed; the last wording of chapters 02, 10 and 11 (a few lines) had no further reading. The
+  - Phase 6: all texts translated and reviewed: 45 batch reviews, then the story review of 12 chapters. Every chapter has a
+    reviewer's `ok` or `fixed` on its current text; 02, 10 and 11 were read again in full (`verdicts/r5`), all `ok`. The
     pictures are redrawn by the build (`tools/redraw.py`, `signs.py`, `textures.py`; survey: `docs/re/graphics.md`), the
     movie has captions (`tools/captions.py`). Proof of all of it: `tools/text_check.py`. An independent review found two
     important points, both fixed: 大 and 小 on the letter pages of the keyboard are A and a, and さる山 is Monkey Mountain
     everywhere.
 - **Next, phase 7:**
-  - `docs/polish.md`: 102 open minor notes from the story review and the review of phase 6. Tick each: done, or turned down
+  - `docs/polish.md`: 117 open minor notes from the story review and the review of phase 6. Tick each: done, or turned down
     and why. Fixes go in with `tools/batches.py fix`; afterwards make the chapters again (`tools/batches.py chapters`), run
     `qa_gate.py init` on them, then `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report
-    into a new folder per round (`work/qa/story/verdicts/r5/NAME.tsv`; why: last line of `docs/skill-gotchas.md`), else `text_check.py` and the release fail. Never write a verdict by hand: the `fixed` of 02, 10 and 11 (`*_r3.tsv`)
-    was, so give those three to the reviewer again in any case.
+    into a new folder per round (next: `work/qa/story/verdicts/r6/NAME.tsv`; why: last line of `docs/skill-gotchas.md`),
+    else `text_check.py` and the release fail. Never write a verdict by hand.
   - The name keyboard opens on the hiragana page; make it open on the letters (`docs/re/engine.md`).
   - `romdiff.py`: no writes outside the allowed ranges. A `check` for phase 7 in `docs/status.json`.
 - **For later phases:**

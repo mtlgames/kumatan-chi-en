@@ -59,7 +59,6 @@ Minor notes of the story pass, for phase 7. Tick a line when it is done or turne
 - [ ] `arm9:020B4D38` - same line in the catch-up report - same problem. - `The audience has lost interest`
 - [ ] `arm9:020B4BA4` - ■■N日間のできごと■■ - "Days Gone By: 3" reads as a plain counter. The other headers in this set ("What Just Happened", "While You Were on a Trip") introduce a list of events. - `■■ Days You Missed: ` (keep the trailing space; `arm9:020B4BAC` stays as it is)
 - [ ] `eve_rabi_i01:8` - よくばらなくてもいいってことだよね ("so I needn't be greedy, right?") - "Doesn't even have to be greedy" loses the link to the two-rabbits proverb in :3. The joke is that there is only one rabbit to chase - `so chasing just the one[n]isn't greedy at all, right!`
-- [ ] `eve_rabi_e03:20` - むふふ♪ (sly chuckle) - "Mufufu" is left in romaji, but the glossary asks for English laughs - `Heh heh heh♪`
 - [ ] `eve_rabi_f04:22` - はっ！？ (startled realisation) - "Gasp!?" reads as a stage direction, not as something Rabitan says - `Oh!?`
 - [ ] `eve_neko_n01:2` - どうして　どうぶつえんに すみついてるの？ - Neko-kun bristles at the word in the next line, but "settle in" is too friendly to object to. It also loses the link to the title "Squatter's Rights". Change together with n01:3 - `Why are you squatting[n]at the zoo?`
 - [ ] `eve_neko_n01:3` - 住み着いてる って… - must quote the same word as n01:2 - `Whaddaya mean,[n]"squatting"...`
@@ -104,7 +103,23 @@ From the review of phase 6:
 
 - [ ] `gfx/labels.tsv` cell 103 (まぁまぁ) - "It's okay" is what Kumatan feels about the keeper, beside "Loves you", "Likes you", "Dislikes you"; "it" refers to nothing - `You're okay`
 - [ ] `eve_prol_a02:1` and `arm9:0209A648` - Kumatan says "I", which D9 rules out - `Nice to meet you![n]This is Kumatan!` and `Is Kumatan...[n]pretty, kuma?`; if "I'm Kumatan" is meant as an exception, write that in `docs/style-reference.md`
+- [ ] `eve_prol_a02:10` - the same words as `:1`, later in the scene; change both together - `Nice to meet you![n]This is Kumatan!`
+- [ ] `eve_tora_a02:7`, `:11` and `eve_tora_k06:18` - Kumatan says "I" (D9) - `So it's true! Neko-kun[n]was right!!`, `Oh! Kumatan knows who!`, `Just as Kumatan thought...`
+- [ ] `eve_neko_f05:14`, `eve_rabi_k03:12`, `eve_ushi_h01:20`, `eve_ushi_h02:7` - Kumatan's "I see": a set phrase, so decide it together with the "I see" of `eve_furo_a01:16` above
+- [ ] うふふ of Ushi - the glossary says "Ufufu" (26 lines); six lines have "Heehee" (`eve_ushi_f01:6`, `f04:14`, `f05:6`, `h01:8`, `h02:2`, `h02:15`) and three "Teehee" (`eve_furo_d01:11`, `d01:15`, `d05:15`) - "Ufufu" in all nine
 - [ ] `gui_cell_parts01.NCGR` cell 5 - the status portrait says "KUMA-TAN", the game's own English, but the glossary lists "Kuma-tan" as a spelling to avoid - redraw it as KUMATAN, or record in D13 that it stays
 - [ ] `gui_01.ftx`, album screen - the legend "(X) button:Keep" has no space after the colon - leave a gap, or drop the colon
 - [ ] `eve_sumo_b18:3` - くまたんのファッションにも - The sentence is split so that the next bubble holds only "...as well, okay?", which reads as a leftover. Change this line together with `b18:4`. - `Kumatan's fashion[n]matters too...`
 - [ ] `eve_sumo_b18:4` - 気を使ってあげてね - Second half of the fix above. - `...so keep it[n]in mind, okay?`
+- [ ] eve_rabi_e03:20 - むふふ♪ - "Mufufu" breaks the glossary ruling (むふふ = Mm-heh-heh) - `Mm-heh-heh♪`
+- [ ] eve_rabi_c01:7 - nobody loves me anyway - "her" in its own bubble, spoken to Rabitan, blurs who is meant and softens the sad beat - `Nobody loves Kumatan[n]anyway...`
+- [ ] eve_rabi_i04:13 - wants an even cuter Kumatan in the photos - "get an even cuter Kumatan" is clumsy and reads as if they'd receive a different Kumatan - `She wants them to snap[n]her at her very cutest~`
+- [ ] eve_rabi_j01:12 - I'll hear you recite them (as a favour) - "Allow me to listen to you" loses the condescending favour and the link to the recital that follows - `I shall hear you recite[n]them, my dear.`
+- [ ] `arm9:020B0620` - すごいですわ… (Rabitan) - the ですわ is lost, and a bare "Amazing..." could be anyone; her other praise lines keep "simply" or "how" - `Simply amazing...`
+- [ ] `arm9:020A1B38`, `arm9:020A1C18`, `arm9:020A1CB8`, `arm9:020A1D38`, `arm9:020A1DD8`, `arm9:020A1E78` - みんなの　クマじまんをみるくま - The glossary's running jokes list "Everybody's Got Bears", which looks like this show, but all six lines say "Bears Got Talent". The glossary title appears nowhere in the script. "Bears Got Talent" is the better joke (みんなの〜じまん is a talent-show title), so I would keep the lines and change the glossary. If the glossary stands, check the width, as the second line is 31 characters - `Time to watch[n]"Everybody's Got Bears", kuma!`
+- [ ] `arm9:020A5DCC`, `arm9:020A5E00`, `arm9:020A5E34`, `arm9:020A5E68`, `arm9:020A5E9C` - だれかがのぞいていたきが…まさかストーカーくま！ - まさか is a sudden, alarmed suspicion, but the English states it as a flat fact, which weakens the comic panic - `Felt like someone was peeping.[n]...Not a stalker, kuma!?`
+- [ ] `arm9:0209C3B8` - ぐび～ かんでやろうか… - "ya" belongs to Neko-kun and Maguro. Kumatan's rude asides are flat and dry, and she doesn't use it anywhere else in the chapter - `Snrrrk~[n]Want Kumatan to bite you...?`
+- [ ] `arm9:020A0E58` - だめだ…あいつがこっちくる… - "That one's coming" is stilted and loses the nightmare dread - `Oh no... It's coming[n]this way...`
+- [ ] `arm9:020A0E78` - いまのは…いたかった…くまー - no closing punctuation, unlike the other "kumaaa" lines - `That one...[n]hurt... kumaaa.`
+- [ ] `arm9:02099430` - いやされるクマー - same missing punctuation - `So soothing, kumaaa.`
+- [ ] `arm9:0209D31C` - しろくしてごまかすクマー - same missing punctuation - `Just cover it all[n]up in white, kumaaa.`
