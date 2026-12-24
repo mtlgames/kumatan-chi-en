@@ -3,6 +3,7 @@
 --   state   the game's main state to enter (docs/re/engine.md, Scenes); boot = true: no warp, the route from power-on
 --   event   event id for state 9
 --   pokes   {address, count, byte} on top of the new save
+--   ram     {address, hex} written when the state is entered: for what is too long for a poke
 --   route   {frames, buttons} steps, played once the state is entered
 --   proof   all must hold: state, step ("4" or "4.1": the scene task's steps), class (a live screen's vtable),
 --           cstep (that screen's steps), script (the script player runs), event, mem ({address, byte})
@@ -23,7 +24,13 @@ local ITEMS = { { S + 0xBC, 0x1D, 9 }, { S + 0x578, 0x24, 0xFF } }  -- 9 of each
 local TOOLS = { { S + 0x3F54, 1, 0 }, { S + 0x3F55, 1, 1 }, { S + 0x3F56, 1, 2 }, { S + 0x3F57, 1, 3 }, { S + 0x3F58, 1, 4 } }
 local SPENT = { { S + 0x20, 1, 0x60 }, { S + 0x21, 1, 0xEA } }  -- 60,000 yen spent: all 21 gallery pictures
 local FAME = { { S + 0x28, 1, 0x70 }, { S + 0x29, 1, 0x17 } }   -- popularity 6000: the ending
+local FANS = { { S + 0x24, 1, 0x60 }, { S + 0x25, 1, 0xEA } }   -- 60000, the most: a full audience that shouts
 local function flag(b) return { { S + 0x3F60, 1, b } } end      -- 4: lesson due, 8: show due, 0x80: ending seen
+-- One photo in the album, as the game stored it after the scene "photo". The rest of its 0x198 bytes are 0, but for the 1.
+local PICTURE = { { S + 0x59C, "0002040400000000aa21bf32ab010a00120000000404ff04ffffff04040404040404ffffffffff0404ffff01d6000000"
+  .. "de000000f2000000060100001a01000000000000fb002800d8003b00010500000000000000000000000000000000000000000000"
+  .. "0000d2012e00ffff000003050b060000000000000000000000000000000000000000000000000000ffff00000000ff" },
+  { S + 0x628, "ffff00000000ff" }, { S + 0x64A, "ffff00000000ff" }, { S + 0x66C, "ffff00000000ff" }, { S + 0x732, "01" } }
 local FULL = save(SEEN, ITEMS)
 local DONE = save(SEEN, ITEMS, SPENT, FAME, flag(0x80))
 
@@ -36,7 +43,7 @@ local function T(x, y, wait) return { { 6, "t" .. x .. "," .. y }, { wait or 160
 local OK = T(50, 164)                              -- the left button of every list
 local ROW2, ROW3 = T(128, 74, 20), T(128, 120, 20) -- the cursor starts on row 1
 local W = function(n) return { { n, "-" } } end
-local CAMERA = join(W(650), T(236, 22, 200))
+local CAMERA = join(W(400), T(236, 22, 200))       -- she leaves the room at about 650, with the buttons off
 local PHOTO = join(CAMERA, { { 6, "l" }, { 200, "-" } })
 local BOOT = { { 900, "-" }, { 6, "t128,96" }, { 250, "-" } }
 
@@ -71,6 +78,8 @@ local scenes = {
   shop_sold_out = { state = 8, pokes = FULL, route = join(W(800),T(70, 64, 200), T(72, 48)), proof = { state = 8, step = "4.1", class = LIST } },
   shop_info = { state = 8, pokes = MONEY, route = join(W(400), T(70, 64, 200), T(72, 48), OK, OK), proof = { state = 8, class = 0x20B5EA8 } },
   shop_sell = { state = 8, pokes = MONEY, route = join(W(400), T(176, 64, 200)), proof = { state = 8, step = "5", class = LIST } },
+  shop_sell_all = { state = 8, pokes = MONEY, ram = PICTURE, route = join(W(400), T(176, 64, 200), OK, W(200)), proof = { state = 8, step = "5" } },
+  shop_sell_photo = { state = 8, pokes = MONEY, ram = PICTURE, route = join(W(400), T(176, 64, 200), ROW2, OK, W(200)), proof = { state = 8, step = "5" } },
   shop_talk = { state = 8, pokes = FULL, route = join(W(800), T(70, 96, 300)), proof = { state = 8, step = "6", script = true } },  -- needs events seen, else there is no talk
   shop_help = { state = 8, pokes = MONEY, route = join(W(400), T(176, 96, 200)), proof = { state = 8, step = "7", class = LIST } },
   shop_help_text = { state = 8, pokes = MONEY, route = join(W(400), T(176, 96, 200), OK, W(100)), proof = { state = 8, step = "7.1", script = true } },
@@ -79,8 +88,9 @@ local scenes = {
   save_done = { state = 10, pokes = FULL, route = join(W(200), T(70, 164, 220)), proof = { state = 10, class = 0x20AEBAC } },
   save_quit = { state = 10, pokes = FULL, route = join(W(200), T(70, 164, 400)), proof = { state = 10, step = "2", class = 0x20B4148 } },
   album = { state = 14, pokes = FULL, route = W(160), proof = { state = 14, class = ALBUM } },
-  album_photo = { state = 6, pokes = MONEY, route = join(PHOTO, { { 6, "r" }, { 100, "-" } }, T(236, 174, 700), T(36, 140, 560)),
-                  proof = { state = 14, class = ALBUM, mem = { { FILM, 23 } } } },
+  -- by the main menu, else the album makes its list before the photo is there
+  album_photo = { state = 5, pokes = FULL, ram = PICTURE, route = join(W(620), T(36, 140, 560)), proof = { state = 14, class = ALBUM } },
+  album_open = { state = 5, pokes = FULL, ram = PICTURE, route = join(W(620), T(36, 140, 560), OK, W(200)), proof = { state = 14, class = ALBUM } },
   -- lessons and shows
   lesson_menu = { state = 11, pokes = FULL, route = W(160), proof = { state = 11, step = "0", class = 0x20B3FD0 } },
   lesson_tools = { state = 11, pokes = FULL, route = join(W(200), T(130, 64)), proof = { state = 11, step = "1", class = LIST } },
@@ -89,6 +99,7 @@ local scenes = {
   show_pick = { state = 11, pokes = FULL, route = join(W(200), T(130, 96), OK), proof = { state = 11, step = "2.1", class = LIST } },
   lesson = { state = 5, pokes = save(SEEN, ITEMS, TOOLS, flag(4)), route = W(1900), proof = { state = 12, step = "8" } },
   show = { state = 5, pokes = save(SEEN, ITEMS, TOOLS, flag(8)), route = W(1900), proof = { state = 13, step = "8" } },
+  show_crowd = { state = 5, pokes = save(SEEN, ITEMS, TOOLS, FANS, flag(8)), route = W(2400), proof = { state = 13, step = "8" } },
   -- extras: films, dramas, gallery
   extras = { state = 15, pokes = DONE, route = W(160), proof = { state = 15, class = LIST } },
   films = { state = 15, pokes = DONE, route = join(W(200), OK), proof = { state = 15, class = EXTRAS, cstep = "2.1" } },

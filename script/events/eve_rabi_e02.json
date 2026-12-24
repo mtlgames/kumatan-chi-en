@@ -4,151 +4,176 @@
    "id": "eve_rabi_e02:0",
    "kind": "title",
    "jp": "オトメのたしなみ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_e02:1",
    "speaker": "kumatan",
    "jp": "らびたん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:2",
    "speaker": "rabitan",
    "jp": "あら[n]ごきげんよう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:3",
    "speaker": "kumatan",
    "jp": "らびたんのシュミってどんなの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:4",
    "speaker": "rabitan",
    "jp": "うさ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:5",
    "speaker": "rabitan",
    "jp": "そうですわね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:6",
    "speaker": "rabitan",
    "jp": "お人形さんを[n]集めていますわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:7",
    "speaker": "kumatan",
    "jp": "わぁ　おんなのこっぽい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:8",
    "speaker": "rabitan",
    "jp": "わたくしも　オトメですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:9",
    "speaker": "rabitan",
    "jp": "少女のたしなみですもの[n]とうぜんですわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:10",
    "speaker": "kumatan",
    "jp": "くまたんも[n]オニンギョウ　ほしい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:11",
    "speaker": "kumatan",
    "jp": "どんなのがいいかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:12",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:13",
    "speaker": "rabitan",
    "jp": "ブードゥー人形なんて[n]いいと思いますわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:14",
    "speaker": "kumatan",
    "jp": "ブードゥー…ニンギョウ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:15",
    "speaker": "rabitan",
    "jp": "こうふくの　お人形ですわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:16",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:17",
    "speaker": "rabitan",
    "jp": "ノロイのワラ人形[n]みたいですけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:18",
    "speaker": "kumatan",
    "jp": "！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:19",
    "speaker": "rabitan",
    "jp": "これがまた…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:20",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:21",
    "speaker": "kumatan",
    "jp": "くま～！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:22",
    "speaker": "rabitan",
    "jp": "かわい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:23",
    "speaker": "rabitan",
    "jp": "どうしたのかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:24",
    "speaker": "rabitan",
    "jp": "なにかおびえていたような…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

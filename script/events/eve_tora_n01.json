@@ -4,139 +4,162 @@
    "id": "eve_tora_n01:0",
    "kind": "title",
    "jp": "トラのオリ？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_n01:1",
    "speaker": "kumatan",
    "jp": "おねえさんの[n]このみは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:2",
    "speaker": "kumatan",
    "jp": "ダンディーな[n]おじさまだっけ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:3",
    "speaker": "tora",
    "jp": "そやなあ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:4",
    "speaker": "tora",
    "jp": "できれば体つきの[n]がっちりした",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:5",
    "speaker": "tora",
    "jp": "かっこいい[n]トラがええなあ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:6",
    "speaker": "kumatan",
    "jp": "ほえ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:7",
    "speaker": "kumatan",
    "jp": "マッチョ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:8",
    "speaker": "tora",
    "jp": "マッチョって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:9",
    "speaker": "tora",
    "jp": "そこまでじゃ[n]なくてもええけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:10",
    "speaker": "kumatan",
    "jp": "うーん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:11",
    "speaker": "kumatan",
    "jp": "そうだ[n]くまたんねー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:12",
    "speaker": "kumatan",
    "jp": "そんなトラがいる[n]オリみたよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:13",
    "speaker": "tora",
    "jp": "ホンマかくまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:14",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:15",
    "speaker": "kumatan",
    "jp": "おねえさんとおなじモヨウで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:16",
    "speaker": "tora",
    "jp": "おおー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:17",
    "speaker": "kumatan",
    "jp": "がんじょうそうな[n]カナアミで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:18",
    "speaker": "tora",
    "jp": "それだけ力が[n]あるってコトやな！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:19",
    "speaker": "kumatan",
    "jp": "マッチョなヒトも[n]いっぱいいたよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:20",
    "speaker": "tora",
    "jp": "いっぱい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:21",
    "speaker": "kumatan",
    "jp": "ヘルメットかぶって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_n01:22",
    "speaker": "tora",
    "jp": "ん？　くまたんそれって[n]工事現場ちゃうんか…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

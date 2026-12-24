@@ -4,151 +4,176 @@
    "id": "eve_tora_j02:0",
    "kind": "title",
    "jp": "本当の私を見て！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_j02:1",
    "speaker": "tora",
    "jp": "く～またん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:2",
    "speaker": "kumatan",
    "jp": "あ　おねえさん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:3",
    "speaker": "tora",
    "jp": "ちょっとくまたんに[n]相談があるんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:4",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:5",
    "speaker": "tora",
    "jp": "今度　どうぶつえんの[n]パンフレットに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:6",
    "speaker": "tora",
    "jp": "うちの写真がのることが[n]決まったんやけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:7",
    "speaker": "tora",
    "jp": "ちょっと[n]いけん聞かせてくれる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:8",
    "speaker": "kumatan",
    "jp": "いいよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:9",
    "speaker": "tora",
    "jp": "かんがえたんやけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:10",
    "speaker": "tora",
    "jp": "こう　かわいいフリルの付いた[n]スカートでヒラ～とか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:11",
    "speaker": "tora",
    "jp": "ネコミミ付けて[n]ニャンニャンとかどうやろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:12",
    "speaker": "kumatan",
    "jp": "フリル…ネコ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:13",
    "speaker": "tora",
    "jp": "うちはネコ科やねんから[n]お手のモノやし",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:14",
    "speaker": "kumatan",
    "jp": "んん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:15",
    "speaker": "kumatan",
    "jp": "おねえさんには[n]にあわないとおもうくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:16",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:17",
    "speaker": "kumatan",
    "jp": "おねえさんには[n]カッコイイドレスとかが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:18",
    "speaker": "kumatan",
    "jp": "にあうと　くまたんおもうな！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:19",
    "speaker": "tora",
    "jp": "そ　そうやな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:20",
    "speaker": "tora",
    "jp": "悪いくまたん[n]ジョークやジョーク",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:21",
    "speaker": "kumatan",
    "jp": "な～んだ そうか～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:22",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:23",
    "speaker": "tora",
    "jp": "じゃあなくまたん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j02:24",
    "speaker": "kumatan",
    "jp": "おねえさん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

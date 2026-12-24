@@ -4,169 +4,197 @@
    "id": "eve_saru_a02:0",
    "kind": "title",
    "jp": "フシンシャ発見",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_a02:1",
    "speaker": "saruji",
    "jp": "おお　くまたん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:2",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:3",
    "speaker": "kumatan",
    "jp": "ひまそうだねぇ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:4",
    "speaker": "saruji",
    "jp": "ひまじゃないぞい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:5",
    "speaker": "saruji",
    "jp": "園内をみまわっておるのじゃよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:6",
    "speaker": "kumatan",
    "jp": "なんで～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:7",
    "speaker": "saruji",
    "jp": "な　なんでって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:8",
    "speaker": "saruji",
    "jp": "フシンシャが　いたら[n]キケンじゃろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:9",
    "speaker": "kumatan",
    "jp": "たしかに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:10",
    "speaker": "saruji",
    "jp": "ワシをそんな目でみるな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:11",
    "speaker": "kumatan",
    "jp": "じじーっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:12",
    "speaker": "saruji",
    "jp": "うぐぐ…悲しいのぉ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:13",
    "speaker": "saruji",
    "jp": "生き物が　生きていけば",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:14",
    "speaker": "saruji",
    "jp": "かならず[n]ゴカイは生まれるモノじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:15",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:16",
    "speaker": "saruji",
    "jp": "しかし　ワシはへこたれんよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:17",
    "speaker": "saruji",
    "jp": "ゴカイをといてこそ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:18",
    "speaker": "saruji",
    "jp": "シンライが[n]生まれるのじゃからの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:19",
    "speaker": "kumatan",
    "jp": "はい　これ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:20",
    "speaker": "saruji",
    "jp": "おお！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:21",
    "speaker": "saruji",
    "jp": "失くしたと思った[n]ワシの　ヒゾウコレクション！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:22",
    "speaker": "saruji",
    "jp": "どこでひろ…った…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:23",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:24",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉっ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:25",
    "speaker": "saruji",
    "jp": "さらばじゃ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:26",
    "speaker": "kumatan",
    "jp": "あ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a02:27",
    "speaker": "kumatan",
    "jp": "にげた…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

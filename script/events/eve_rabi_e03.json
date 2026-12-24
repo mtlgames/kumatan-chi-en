@@ -4,241 +4,281 @@
    "id": "eve_rabi_e03:0",
    "kind": "title",
    "jp": "あぶない作戦",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_e03:1",
    "speaker": "kumatan",
    "jp": "う～ん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:2",
    "speaker": "rabitan",
    "jp": "くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:3",
    "speaker": "rabitan",
    "jp": "ごきげんよう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:4",
    "speaker": "kumatan",
    "jp": "くま～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:5",
    "speaker": "rabitan",
    "jp": "おじゃま…[n]でなかった？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:6",
    "speaker": "kumatan",
    "jp": "ん～ん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:7",
    "speaker": "kumatan",
    "jp": "かんがえごとしてたの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:8",
    "speaker": "rabitan",
    "jp": "かんがえごと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:9",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:10",
    "speaker": "kumatan",
    "jp": "ニンキモノになるほうほう！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:11",
    "speaker": "rabitan",
    "jp": "それは[n]えいえんのテーマですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:12",
    "speaker": "kumatan",
    "jp": "いちおう[n]かんがえてみたんだけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:13",
    "speaker": "rabitan",
    "jp": "あら[n]それはたいしたものですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:14",
    "speaker": "kumatan",
    "jp": "えへへ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:15",
    "speaker": "rabitan",
    "jp": "どんな作戦ですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:16",
    "speaker": "kumatan",
    "jp": "え～っとね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:17",
    "speaker": "rabitan",
    "jp": "たのしみですわ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:18",
    "speaker": "rabitan",
    "jp": "よい方法でしたら　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:19",
    "speaker": "rabitan",
    "jp": "ぜひ　さんこうに[n]させてもらいますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:20",
    "speaker": "rabitan",
    "jp": "むふふ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:21",
    "speaker": "kumatan",
    "jp": "だいいちあん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:22",
    "speaker": "kumatan",
    "jp": "みみをかじられて　アオくなる～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:23",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:24",
    "speaker": "rabitan",
    "jp": "はぁ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:25",
    "speaker": "kumatan",
    "jp": "だいにあん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:26",
    "speaker": "kumatan",
    "jp": "アタマにアンコをつめる～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:27",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:28",
    "speaker": "kumatan",
    "jp": "だいさんあん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:29",
    "speaker": "kumatan",
    "jp": "サトシといっしょに[n]たびにでる～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:30",
    "speaker": "rabitan",
    "jp": "ちょっと待ってくださいなっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:31",
    "speaker": "rabitan",
    "jp": "サトシってだれですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:32",
    "speaker": "kumatan",
    "jp": "だれだったかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:33",
    "speaker": "rabitan",
    "jp": "うさー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:34",
    "speaker": "rabitan",
    "jp": "どこかで聞いた話ばかりですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:35",
    "speaker": "kumatan",
    "jp": "やっぱりだめかな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:36",
    "speaker": "rabitan",
    "jp": "だめにきまってますわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:37",
    "speaker": "rabitan",
    "jp": "まじめに聞いたわたくしが[n]バカでしたわっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:38",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:39",
    "speaker": "kumatan",
    "jp": "おこられた…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

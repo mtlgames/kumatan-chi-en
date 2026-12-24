@@ -15,3 +15,4 @@ D1-D7 are the owner's standing answers, given in the harness prompt.
 | D5 | 2026-12-23 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The original Japanese logo stays only if it has no official English version. |
 | D6 | 2026-12-23 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. Never run `gh release create` or change the repo's visibility; the work ends at a verified release zip. |
 | D7 | 2026-12-23 | Review agent and existing saves | - | Reviews: `claude:claude-opus-5-6:high` through the skill's `review_agent.py`. No saves provided: build the debug tool as usual. |
+| D8 | 2026-12-24 | Engine choices (agent default, D6) | one-byte proportional letters, half-width font | The game's own letters at their real width: about 30 letters a line instead of 15. Typing at twice the letters per step. Default player name `Keeper`. |

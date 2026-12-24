@@ -4,85 +4,99 @@
    "id": "eve_ushi_e05:0",
    "kind": "title",
    "jp": "トクギ？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_e05:1",
    "speaker": "kumatan",
    "jp": "ねえねえ　おねえさん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:2",
    "speaker": "ushi",
    "jp": "な～に～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:3",
    "speaker": "kumatan",
    "jp": "おねえさんって[n]なにかトクギとかある？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:4",
    "speaker": "ushi",
    "jp": "もちろん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:5",
    "speaker": "ushi",
    "jp": "すっごいのがあるかモよ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:6",
    "speaker": "kumatan",
    "jp": "そうなの！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:7",
    "speaker": "kumatan",
    "jp": "みせてみせて～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:8",
    "speaker": "ushi",
    "jp": "うふっ　いくわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:9",
    "speaker": "ushi",
    "jp": "目をつぶったら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:10",
    "speaker": "ushi",
    "jp": "３秒で寝れます～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:12",
    "speaker": "ushi",
    "jp": "ぐう…[n]むにゃむにゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:13",
    "speaker": "kumatan",
    "jp": "なにコレ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

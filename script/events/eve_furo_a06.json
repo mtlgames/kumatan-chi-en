@@ -4,138 +4,160 @@
    "id": "eve_furo_a06:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_a06:1",
    "speaker": "rabitan",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:2",
    "speaker": "rabitan",
    "jp": "オフロはココロの[n]センタクですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:4",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:5",
    "speaker": "rabitan",
    "jp": "そういえば　くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:6",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:7",
    "speaker": "rabitan",
    "jp": "くまたんのやる気ですけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:8",
    "speaker": "kumatan",
    "jp": "どきどき…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:9",
    "speaker": "kumatan",
    "jp": "どうおもう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:10",
    "speaker": "rabitan",
    "jp": "え～っと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:11",
    "speaker": "rabitan",
    "kind": "variant 1",
    "jp": "やる気満々ですわね[n]少し分けてほしいですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:12",
    "speaker": "rabitan",
    "kind": "variant 2",
    "jp": "まあ大丈夫そうですわね[n]とくにもんだいないですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:13",
    "speaker": "rabitan",
    "kind": "variant 3",
    "jp": "そこそこですわね[n]まだまだ上はありますわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:14",
    "speaker": "rabitan",
    "kind": "variant 4",
    "jp": "もう少し気合を入れたら[n]いかがかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:15",
    "speaker": "rabitan",
    "kind": "variant 5",
    "jp": "・・・・・・[n]だらけきってますわねえ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:18",
    "speaker": "rabitan",
    "jp": "おほほほ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:19",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:20",
    "speaker": "rabitan",
    "jp": "そろそろあがりましょうか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a06:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

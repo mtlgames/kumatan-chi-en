@@ -4,139 +4,162 @@
    "id": "eve_neko_f05:0",
    "kind": "title",
    "jp": "耳じゃなくてよかった",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_f05:1",
    "speaker": "kumatan",
    "jp": "ねこくんは　ネズミとかスキ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:2",
    "speaker": "nekokun",
    "jp": "にゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:3",
    "speaker": "nekokun",
    "jp": "食べるってことでか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:4",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:5",
    "speaker": "nekokun",
    "jp": "いや…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:6",
    "speaker": "nekokun",
    "jp": "好きというより　苦手かな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:7",
    "speaker": "kumatan",
    "jp": "ネコなのに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:8",
    "speaker": "nekokun",
    "jp": "おもちゃ　としてはいいけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:9",
    "speaker": "nekokun",
    "jp": "食いたかね～よ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:10",
    "speaker": "kumatan",
    "jp": "じゃあ[n]ネズミとったりしないんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:11",
    "speaker": "nekokun",
    "jp": "そうでもないけどな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:12",
    "speaker": "nekokun",
    "jp": "ネコの愛のヒョウゲンは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:13",
    "speaker": "nekokun",
    "jp": "好きなあいてに　ネズミを[n]プレゼントすることだしな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:14",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:15",
    "speaker": "kumatan",
    "jp": "ところで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:16",
    "speaker": "kumatan",
    "jp": "なんでニガテなの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:17",
    "speaker": "nekokun",
    "jp": "むかし寝ていたら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:18",
    "speaker": "nekokun",
    "jp": "シッポを[n]かじられたことがあるんだよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:19",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:20",
    "speaker": "kumatan",
    "jp": "これから　ねこくんは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:21",
    "speaker": "kumatan",
    "jp": "ノラえもんって[n]よぶことにしよっと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f05:22",
    "speaker": "nekokun",
    "jp": "絶対よぶなよっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

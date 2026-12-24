@@ -4,19 +4,22 @@
    "id": "eve_sumo_a77:0",
    "speaker": "sumomo",
    "jp": "あたらしい商品[n]入ったんだー",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a77:1",
    "speaker": "sumomo",
    "jp": "動物のストラップ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a77:2",
    "speaker": "sumomo",
    "jp": "わたしも携帯に[n]つけてるの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

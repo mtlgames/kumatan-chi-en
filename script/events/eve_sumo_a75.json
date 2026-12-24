@@ -4,19 +4,22 @@
    "id": "eve_sumo_a75:0",
    "speaker": "sumomo",
    "jp": "わたし[n]水族館もすき[n]なんだ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a75:1",
    "speaker": "sumomo",
    "jp": "イルカのショーが[n]見られるだけで[n]幸せ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a75:2",
    "speaker": "sumomo",
    "jp": "しろくまや[n]ペンギンも[n]かわいいなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

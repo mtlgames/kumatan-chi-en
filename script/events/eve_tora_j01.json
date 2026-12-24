@@ -4,181 +4,211 @@
    "id": "eve_tora_j01:0",
    "kind": "title",
    "jp": "誇り高きケモノ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_j01:1",
    "speaker": "kumatan",
    "jp": "モグモグ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:2",
    "speaker": "tora",
    "jp": "ん　くまたんなんやソレ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:3",
    "speaker": "kumatan",
    "jp": "ゴックン…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:4",
    "speaker": "kumatan",
    "jp": "ファンからもらった[n]プレゼントのたいやき～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:5",
    "speaker": "tora",
    "jp": "た…たいやき！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:6",
    "speaker": "kumatan",
    "jp": "ほんとうは　だれかにあげようと[n]おもっていたんだけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:7",
    "speaker": "kumatan",
    "jp": "らびたんも　うしのおねえさんも",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:8",
    "speaker": "kumatan",
    "jp": "もうなんかたべていたし…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:9",
    "speaker": "kumatan",
    "jp": "さるじぃには[n]こんな　こうカロリーなもの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:10",
    "speaker": "kumatan",
    "jp": "あげられないし～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:11",
    "speaker": "tora",
    "jp": "うちは？　うちがおるやん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:12",
    "speaker": "kumatan",
    "jp": "とらのおねえさんは[n]こんなショミンてきなの　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:13",
    "speaker": "kumatan",
    "jp": "ぜったい　たべないしね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:14",
    "speaker": "tora",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:15",
    "speaker": "kumatan",
    "jp": "おねえさんみたいな[n]カッコいいヒトは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:16",
    "speaker": "kumatan",
    "jp": "こうきゅうなモノしか[n]たべないでしょ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:17",
    "speaker": "tora",
    "jp": "！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:18",
    "speaker": "kumatan",
    "jp": "あれ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:19",
    "speaker": "kumatan",
    "jp": "もしかして　おねえさん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:20",
    "speaker": "kumatan",
    "jp": "たいやき　ほしかった？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:21",
    "speaker": "tora",
    "jp": "くっ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:22",
    "speaker": "tora",
    "jp": "だ…だ～れが　そんなん食うねん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:23",
    "speaker": "tora",
    "jp": "うちはそんな[n]ショミンキャラやないで！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:24",
    "speaker": "kumatan",
    "jp": "そうだよね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:25",
    "speaker": "tora",
    "jp": "そうや！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:26",
    "speaker": "tora",
    "jp": "うちは孤高のトラなんや～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:27",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:28",
    "speaker": "kumatan",
    "jp": "きのせいくま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j01:29",
    "speaker": "kumatan",
    "jp": "おねえさん　ないていたような…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

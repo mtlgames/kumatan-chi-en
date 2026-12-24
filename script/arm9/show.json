@@ -4,1363 +4,1590 @@
    "id": "arm9:02096214",
    "speaker": "kumatan",
    "jp": "よろしくおねがいします！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02095FA0",
    "speaker": "kumatan",
    "jp": "ダメダメだった・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02096230",
    "speaker": "kumatan",
    "jp": "よろしくおねがいします！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02096150",
    "speaker": "kumatan",
    "jp": "ちょっとダメだった・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02096188",
    "speaker": "kumatan",
    "jp": "よろしくおねがいします！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02095480",
    "speaker": "kumatan",
    "jp": "大成功～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:020961C0",
    "speaker": "kumatan",
    "jp": "よろしくおねがいします！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:0209596C",
    "speaker": "kumatan",
    "jp": "なんとか成功～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:020961F8",
    "speaker": "kumatan",
    "jp": "よろしくおねがいします！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02095B84",
    "speaker": "kumatan",
    "jp": "あれ？へんかな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "arm9:02096138",
    "speaker": "audience",
    "jp": "おもしろければいいなぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952A8",
    "speaker": "audience",
    "jp": "えー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954EC",
    "speaker": "audience",
    "jp": "失敗したね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D78",
    "speaker": "audience",
    "jp": "どんなことするんだろ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209548C",
    "speaker": "audience",
    "jp": "まだまだ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D90",
    "speaker": "audience",
    "jp": "つぎも　たのしみだね",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209584C",
    "speaker": "audience",
    "jp": "つぎがあるよ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957FC",
    "speaker": "audience",
    "jp": "またきたよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209585C",
    "speaker": "audience",
    "jp": "あきらめるな～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095DA8",
    "speaker": "audience",
    "jp": "つぎがたのしみかも…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D50",
    "speaker": "audience",
    "jp": "ちょっとざんねん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B34",
    "speaker": "audience",
    "jp": "きょうもきたよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095DC0",
    "speaker": "audience",
    "jp": "くまたん　ガンバレ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095FD0",
    "speaker": "audience",
    "jp": "くまたん　すごかったね",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095DD8",
    "speaker": "audience",
    "jp": "あとすこしなのになぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209586C",
    "speaker": "audience",
    "jp": "こっちむいて～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095BFC",
    "speaker": "audience",
    "jp": "いける　いけるよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095DF0",
    "speaker": "audience",
    "jp": "ひゃくてんまんてん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C10",
    "speaker": "audience",
    "jp": "あちゃー　ざんねん",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E08",
    "speaker": "audience",
    "jp": "きょうはなにするの？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209553C",
    "speaker": "audience",
    "jp": "あきてきた～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A30",
    "speaker": "audience",
    "jp": "つぎはちがうの～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952C8",
    "speaker": "audience",
    "jp": "はぁ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095420",
    "speaker": "audience",
    "jp": "でてきた～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A44",
    "speaker": "audience",
    "jp": "それ　あきたよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209573C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209575C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C38",
    "speaker": "audience",
    "jp": "あ　くまたんだ！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A6C",
    "speaker": "audience",
    "jp": "すごいすごい！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209587C",
    "speaker": "audience",
    "jp": "のってるね！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A80",
    "speaker": "audience",
    "jp": "…なんかつかれた",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952F4",
    "speaker": "audience",
    "jp": "わくわく",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952A0",
    "speaker": "audience",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A0C",
    "speaker": "audience",
    "jp": "ちゃんとして！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952DC",
    "speaker": "audience",
    "jp": "わくわく",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A94",
    "speaker": "audience",
    "jp": "あせっちゃだめ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958AC",
    "speaker": "audience",
    "jp": "がんばったね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958BC",
    "speaker": "audience",
    "jp": "まだまだかな～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096000",
    "speaker": "audience",
    "jp": "すこしはうまくなった？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C60",
    "speaker": "audience",
    "jp": "もうすこしガンバ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096018",
    "speaker": "audience",
    "jp": "よくなってるとおもうな",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958CC",
    "speaker": "audience",
    "jp": "まだダメかぁ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095324",
    "speaker": "audience",
    "jp": "どきどき",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209556C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E20",
    "speaker": "audience",
    "jp": "きゃー！くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095354",
    "speaker": "audience",
    "jp": "ざんねん～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209557C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209539C",
    "speaker": "audience",
    "jp": "すご～い！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C74",
    "speaker": "audience",
    "jp": "くまたんスゴ～イ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E38",
    "speaker": "audience",
    "jp": "そんなこともあるよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095ABC",
    "speaker": "audience",
    "jp": "ちがうゲイして～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955AC",
    "speaker": "audience",
    "jp": "またこれ～？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020961A4",
    "speaker": "audience",
    "jp": "そろそろちがうのみたい…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952B0",
    "speaker": "audience",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955FC",
    "speaker": "audience",
    "jp": "くまたんだ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956FC",
    "speaker": "audience",
    "jp": "つまんない…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209560C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955EC",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E68",
    "speaker": "audience",
    "jp": "きゃー　くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E80",
    "speaker": "audience",
    "jp": "いまハヤってるよ～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096030",
    "speaker": "audience",
    "jp": "ぜったい　またくるね！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209591C",
    "speaker": "audience",
    "jp": "なんかあきた…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E98",
    "speaker": "audience",
    "jp": "どんなことするんだろ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953B4",
    "speaker": "audience",
    "jp": "なにこれ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C9C",
    "speaker": "audience",
    "jp": "きたいハズレかも…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096048",
    "speaker": "audience",
    "jp": "おもしろければいいなぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096060",
    "speaker": "audience",
    "jp": "しゅうちゅうするんだ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095CC4",
    "speaker": "audience",
    "jp": "つぎがたのしみだな",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209592C",
    "speaker": "audience",
    "jp": "ざんねんだな…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956EC",
    "speaker": "audience",
    "jp": "またきたぞ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209593C",
    "speaker": "audience",
    "jp": "あきらめるな～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020961DC",
    "speaker": "audience",
    "jp": "だいぶ失敗しなくなったな",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095EB0",
    "speaker": "audience",
    "jp": "ちょっとざんねんだ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095AF8",
    "speaker": "audience",
    "jp": "きょうもきたぞ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095EC8",
    "speaker": "audience",
    "jp": "くまたん　ガンバレ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095CEC",
    "speaker": "audience",
    "jp": "くまたん　やるなぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095EE0",
    "speaker": "audience",
    "jp": "あとすこしなのになぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095EF8",
    "speaker": "audience",
    "jp": "おうえんしているぞ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B20",
    "speaker": "audience",
    "jp": "そのちょうしだ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954B0",
    "speaker": "audience",
    "jp": "さすがだ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D14",
    "speaker": "audience",
    "jp": "どんまいどんまい！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096078",
    "speaker": "audience",
    "jp": "きょうはちがうのかな？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209566C",
    "speaker": "audience",
    "jp": "またこれか～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B48",
    "speaker": "audience",
    "jp": "あきてきたなぁ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096090",
    "speaker": "audience",
    "jp": "ちがうゲイをしてくれ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209542C",
    "speaker": "audience",
    "jp": "たのむよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952E8",
    "speaker": "audience",
    "jp": "ふわぁ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209552C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209555C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F28",
    "speaker": "audience",
    "jp": "ウワサのくまたんだ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020960A8",
    "speaker": "audience",
    "jp": "テレビで見たとおりだ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020960C0",
    "speaker": "audience",
    "jp": "マジ　ファンになったよ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209598C",
    "speaker": "audience",
    "jp": "こんなものか…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095450",
    "speaker": "audience",
    "jp": "たのしみ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952C0",
    "speaker": "audience",
    "jp": "あれ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209545C",
    "speaker": "audience",
    "jp": "びみょう…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095444",
    "speaker": "audience",
    "jp": "たのしみ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953FC",
    "speaker": "audience",
    "jp": "しっかり～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209599C",
    "speaker": "audience",
    "jp": "よかったわよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959AC",
    "speaker": "audience",
    "jp": "つぎがあるよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209570C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959BC",
    "speaker": "audience",
    "jp": "がんばって～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020960D8",
    "speaker": "audience",
    "jp": "あんていしてきたわね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F40",
    "speaker": "audience",
    "jp": "おうえんしてるわよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D28",
    "speaker": "audience",
    "jp": "せいこうするかなぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959DC",
    "speaker": "audience",
    "jp": "リラックス～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095408",
    "speaker": "audience",
    "jp": "すごいわ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959EC",
    "speaker": "audience",
    "jp": "ざんねんだわ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209576C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095498",
    "speaker": "audience",
    "jp": "すご～い！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209559C",
    "speaker": "audience",
    "jp": "しびれる～♪",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D3C",
    "speaker": "audience",
    "jp": "きにしちゃダメ～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953C0",
    "speaker": "audience",
    "jp": "でてきた～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209533C",
    "speaker": "audience",
    "jp": "またこれ？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957CC",
    "speaker": "audience",
    "jp": "じょうずね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959FC",
    "speaker": "audience",
    "jp": "がんばってね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957DC",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957EC",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209580C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209581C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D64",
    "speaker": "audience",
    "jp": "きゃー　くまたん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096108",
    "speaker": "audience",
    "jp": "いま　はやってるよね！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02096120",
    "speaker": "audience",
    "jp": "また　みにこようっと！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954A4",
    "speaker": "audience",
    "jp": "…あきたな",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095BE8",
    "speaker": "audience",
    "jp": "あら…だれかに…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954D4",
    "speaker": "audience",
    "jp": "あらあら…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953D8",
    "speaker": "audience",
    "jp": "なにこれ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095FB8",
    "speaker": "audience",
    "jp": "だれかさんにそっくり…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095330",
    "speaker": "audience",
    "jp": "がんばれ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B98",
    "speaker": "audience",
    "jp": "みどころがあるわ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209562C",
    "speaker": "audience",
    "jp": "ざんねんね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209550C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954E0",
    "speaker": "audience",
    "jp": "いっけー！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095FE8",
    "speaker": "audience",
    "jp": "失敗しないだけいいわ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C24",
    "speaker": "audience",
    "jp": "なにやってるのよ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209577C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A58",
    "speaker": "audience",
    "jp": "がんばるのよー！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209554C",
    "speaker": "audience",
    "jp": "さいこー！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957BC",
    "speaker": "audience",
    "jp": "もー！！！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952D0",
    "speaker": "audience",
    "jp": "きゃー！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209588C",
    "speaker": "audience",
    "jp": "きゃーきゃー！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209589C",
    "speaker": "audience",
    "jp": "はぁはぁはぁ！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955BC",
    "speaker": "audience",
    "jp": "ぜーぜーぜー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095414",
    "speaker": "audience",
    "jp": "でてきた～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209536C",
    "speaker": "audience",
    "jp": "またこれ？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954FC",
    "speaker": "audience",
    "jp": "じょうずね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958DC",
    "speaker": "audience",
    "jp": "がんばってね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209565C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209558C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209563C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209583C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958EC",
    "speaker": "audience",
    "jp": "きゃー　きゃー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955DC",
    "speaker": "audience",
    "jp": "さいこう！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020958FC",
    "speaker": "audience",
    "jp": "またこよっと！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C88",
    "speaker": "audience",
    "jp": "まぁ　こんなものね",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095AD0",
    "speaker": "audience",
    "jp": "あ…にているわ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095300",
    "speaker": "audience",
    "jp": "ええ！？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953CC",
    "speaker": "audience",
    "jp": "あらあら…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095AE4",
    "speaker": "audience",
    "jp": "あ…にているわ…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209594C",
    "speaker": "audience",
    "jp": "がんばって～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209595C",
    "speaker": "audience",
    "jp": "かわいかった～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B0C",
    "speaker": "audience",
    "jp": "おちこまないでね",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095D00",
    "speaker": "audience",
    "jp": "ほんとよくにてる…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209561C",
    "speaker": "audience",
    "jp": "くまたん～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095378",
    "speaker": "audience",
    "jp": "またくるね",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209564C",
    "speaker": "audience",
    "jp": "かわいそう…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209567C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209597C",
    "speaker": "audience",
    "jp": "がんばってね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209568C",
    "speaker": "audience",
    "jp": "すごいわ～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095438",
    "speaker": "audience",
    "jp": "あらあら…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956AC",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956CC",
    "speaker": "audience",
    "jp": "がんばれ～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B5C",
    "speaker": "audience",
    "jp": "かんどうしたわ♪",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095B70",
    "speaker": "audience",
    "jp": "つぎがんばって！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953E4",
    "speaker": "audience",
    "jp": "でてきた～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095468",
    "speaker": "audience",
    "jp": "またこれ？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209572C",
    "speaker": "audience",
    "jp": "じょうずね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020959CC",
    "speaker": "audience",
    "jp": "がんばってね…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209574C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209578C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209579C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020957AC",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095318",
    "speaker": "audience",
    "jp": "らぶりー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F88",
    "speaker": "audience",
    "jp": "はやっているのよね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095BC0",
    "speaker": "audience",
    "jp": "すごいニンキね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209582C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095BD4",
    "speaker": "audience",
    "jp": "ああ…くまたん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954C8",
    "speaker": "audience",
    "jp": "がんばれ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209530C",
    "speaker": "audience",
    "jp": "ありゃ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095A1C",
    "speaker": "audience",
    "jp": "ああ…くまたん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953A8",
    "speaker": "audience",
    "jp": "がんばれ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020952B8",
    "speaker": "audience",
    "jp": "おおー",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020954BC",
    "speaker": "audience",
    "jp": "ざ～んねん",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209616C",
    "speaker": "audience",
    "jp": "かわいいいよ　くまたん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095474",
    "speaker": "audience",
    "jp": "くまた～ん",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095C4C",
    "speaker": "audience",
    "jp": "うはっうはっうはっ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095384",
    "speaker": "audience",
    "jp": "おしいな～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209551C",
    "speaker": "audience",
    "jp": "すももさん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095AA8",
    "speaker": "audience",
    "jp": "アイしてま～す！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095E50",
    "speaker": "audience",
    "jp": "あれ？　おわってる…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020955CC",
    "speaker": "audience",
    "jp": "ぎょぎょっ？",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095390",
    "speaker": "audience",
    "jp": "すきだ！！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209590C",
    "speaker": "audience",
    "jp": "すももさ～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095CB0",
    "speaker": "audience",
    "jp": "せいちょうしたね～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095CD8",
    "speaker": "audience",
    "jp": "あいかわらずだなぁ",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095360",
    "speaker": "audience",
    "jp": "くまたん～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020953F0",
    "speaker": "audience",
    "jp": "おいおい…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F10",
    "speaker": "audience",
    "jp": "あきられてきてるよ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095348",
    "speaker": "audience",
    "jp": "ざんねん…",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209569C",
    "speaker": "audience",
    "jp": "くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956BC",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020956DC",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:0209571C",
    "speaker": "audience",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F58",
    "speaker": "audience",
    "jp": "うはぁ　くまた～ん！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095BAC",
    "speaker": "audience",
    "jp": "メチャにんきだ～",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:02095F70",
    "speaker": "audience",
    "jp": "まだまだいけるぞ～！",
-   "en": ""
+   "en": "",
+   "box": "shout"
   },
   {
    "id": "arm9:020960F0",
    "speaker": "audience",
    "jp": "フィーバーもこれまでか",
-   "en": ""
+   "en": "",
+   "box": "shout"
   }
  ]
 }

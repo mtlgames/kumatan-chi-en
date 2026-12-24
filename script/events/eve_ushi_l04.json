@@ -4,169 +4,197 @@
    "id": "eve_ushi_l04:0",
    "kind": "title",
    "jp": "普通がいちばん",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_l04:1",
    "speaker": "kumatan",
    "jp": "セレブのみちは[n]きびしいですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:2",
    "speaker": "kumatan",
    "jp": "でも　くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:3",
    "speaker": "kumatan",
    "jp": "ガンバリますわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:4",
    "speaker": "ushi",
    "jp": "ねえ[n]くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:5",
    "speaker": "kumatan",
    "jp": "なんですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:6",
    "speaker": "ushi",
    "jp": "気になったんだけど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:7",
    "speaker": "ushi",
    "jp": "どうしてセレブになりたいの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:8",
    "speaker": "kumatan",
    "jp": "ちやほや　されるからですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:9",
    "speaker": "ushi",
    "jp": "ちやほや？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:10",
    "speaker": "kumatan",
    "jp": "おむこさんも[n]むこうからくるし…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:11",
    "speaker": "kumatan",
    "jp": "モテモテですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:12",
    "speaker": "ushi",
    "jp": "あらあらまあまあ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:13",
    "speaker": "ushi",
    "jp": "そのあとは？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:14",
    "speaker": "kumatan",
    "jp": "あとは　タマのコシに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:15",
    "speaker": "ushi",
    "jp": "ほほう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:16",
    "speaker": "ushi",
    "jp": "そんなにうまくいくと[n]おもってるんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:18",
    "speaker": "ushi",
    "jp": "利用されるだけされて…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:19",
    "speaker": "ushi",
    "jp": "あとは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:20",
    "speaker": "ushi",
    "jp": "ポイッ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:21",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:22",
    "speaker": "ushi",
    "jp": "あら～[n]わたしったら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:23",
    "speaker": "ushi",
    "jp": "よけいなことを　言ったわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:24",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:25",
    "speaker": "ushi",
    "jp": "がんばってね！[n]くまたん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:26",
    "speaker": "kumatan",
    "jp": "くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l04:27",
    "speaker": "kumatan",
    "jp": "ふつうの　レンアイでいいや！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

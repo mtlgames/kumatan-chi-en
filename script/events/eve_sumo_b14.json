@@ -4,43 +4,50 @@
    "id": "eve_sumo_b14:0",
    "speaker": "sumomo",
    "jp": "ねえ　テレビゲーム[n]とか遊ぶ方？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:1",
    "speaker": "sumomo",
    "jp": "わたし…[n]恐いモノが好きなの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:2",
    "speaker": "sumomo",
    "jp": "いままでゲームに[n]キョウミなかったん[n]だけど…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:3",
    "speaker": "sumomo",
    "jp": "さいきんは[n]こわいのが多いって[n]聞いてね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:4",
    "speaker": "sumomo",
    "jp": "ユウレイを写真に[n]とってコウゲキする[n]のとか",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:5",
    "speaker": "sumomo",
    "jp": "写真に写った[n]レイをさがして[n]ジョレイするのとか",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b14:6",
    "speaker": "sumomo",
    "jp": "面白そうだよね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

@@ -4,199 +4,232 @@
    "id": "eve_epil_a03:0",
    "kind": "title",
    "jp": "ばいばい♪",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_epil_a03:1",
    "speaker": "encho",
    "jp": "くまたんや…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:2",
    "speaker": "kumatan",
    "jp": "あれ　えんちょうさん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:3",
    "speaker": "kumatan",
    "jp": "ひさしぶりくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:4",
    "speaker": "encho",
    "jp": "そうじゃな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:5",
    "speaker": "encho",
    "jp": "ところで　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:6",
    "speaker": "encho",
    "jp": "きょうが　なんの日か[n]知っておるかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:7",
    "speaker": "kumatan",
    "jp": "しってるくま",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:8",
    "speaker": "kumatan",
    "jp": "かえるひだよね？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:9",
    "speaker": "encho",
    "jp": "そうじゃよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:10",
    "speaker": "encho",
    "jp": "昨日　まぐろうくんから[n]カイソウが終わったという",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:11",
    "speaker": "encho",
    "jp": "レンラクがあってのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:12",
    "speaker": "encho",
    "jp": "むかえの車がきておるのじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:13",
    "speaker": "kumatan",
    "jp": "ほんとに！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:14",
    "speaker": "encho",
    "jp": "みんなにお別れを言って[n]くるかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:15",
    "speaker": "kumatan",
    "jp": "う～ん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:16",
    "speaker": "kumatan",
    "jp": "あとでテガミをだすよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:17",
    "speaker": "encho",
    "jp": "そうか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:18",
    "speaker": "encho",
    "jp": "ここでの二週間は[n]どうじゃったかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:19",
    "speaker": "kumatan",
    "jp": "う～ん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:20",
    "speaker": "kumatan",
    "jp": "ふつうくま",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:21",
    "speaker": "encho",
    "jp": "ふつう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:22",
    "speaker": "kumatan",
    "jp": "そうくま",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:23",
    "speaker": "kumatan",
    "jp": "おんぼろどうぶつえん[n]のほうがたのしかったなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:24",
    "speaker": "encho",
    "jp": "ふむ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:25",
    "speaker": "encho",
    "jp": "%1くんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:26",
    "speaker": "encho",
    "jp": "これがおぬしの評価じゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:27",
    "speaker": "encho",
    "jp": "飼育員としての自覚が[n]足らんようじゃな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:28",
    "speaker": "encho",
    "jp": "…と叱ってもしかたがない",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:29",
    "speaker": "encho",
    "jp": "わしとしては　このままでは[n]納得がいかんのじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:30",
    "speaker": "encho",
    "jp": "後少し時間をやろう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:31",
    "speaker": "encho",
    "jp": "次こそ　くまたんを[n]きちんと送り出してやるんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a03:32",
    "speaker": "encho",
    "jp": "わかったかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

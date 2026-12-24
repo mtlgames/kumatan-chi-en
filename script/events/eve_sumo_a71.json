@@ -4,13 +4,15 @@
    "id": "eve_sumo_a71:0",
    "speaker": "sumomo",
    "jp": "くまたんの[n]調子はどう？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a71:1",
    "speaker": "sumomo",
    "jp": "あまり無理[n]させないようにね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

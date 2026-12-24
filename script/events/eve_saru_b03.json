@@ -4,133 +4,155 @@
    "id": "eve_saru_b03:0",
    "kind": "title",
    "jp": "ねてました",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_b03:1",
    "speaker": "saruji",
    "jp": "くまたんよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:2",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:3",
    "speaker": "saruji",
    "jp": "どんな　ゼツボウにも[n]立ち向かうのじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:5",
    "speaker": "saruji",
    "jp": "思い出すのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:6",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:7",
    "speaker": "saruji",
    "jp": "むかし[n]サルジバル戦線でのことじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:8",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:9",
    "speaker": "saruji",
    "jp": "前線でたたかっていた[n]ワシら第一小隊は",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:10",
    "speaker": "saruji",
    "jp": "後方とブンダンされてしまい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:11",
    "speaker": "saruji",
    "jp": "しえん無しで戦ったのじゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:12",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:13",
    "speaker": "saruji",
    "jp": "たおれゆく仲間を横目に",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:14",
    "speaker": "saruji",
    "jp": "ワシは[n]なんとしても生き抜こうと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:15",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:16",
    "speaker": "saruji",
    "jp": "くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:18",
    "speaker": "saruji",
    "jp": "く…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:19",
    "speaker": "kumatan",
    "jp": "ぐう～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:20",
    "speaker": "saruji",
    "jp": "うむむ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b03:21",
    "speaker": "saruji",
    "jp": "しんぱいゾンかの！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

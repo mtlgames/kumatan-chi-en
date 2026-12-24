@@ -4,85 +4,99 @@
    "id": "eve_magu_a14:0",
    "kind": "title",
    "jp": "またふられたのか",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a14:1",
    "speaker": "maguro",
    "jp": "まぐろうです…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:2",
    "speaker": "maguro",
    "jp": "え　元気がない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:3",
    "speaker": "maguro",
    "jp": "そうですよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:4",
    "speaker": "maguro",
    "jp": "また　ふられましたよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:5",
    "speaker": "maguro",
    "jp": "それがなにか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:6",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:7",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:8",
    "speaker": "maguro",
    "jp": "わたしのどこが[n]ダメなんですかね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:9",
    "speaker": "maguro",
    "jp": "このひきしまった体…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:10",
    "speaker": "maguro",
    "jp": "つぶらなヒトミ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:11",
    "speaker": "maguro",
    "jp": "世間の女性は見る目がないなぁ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:12",
    "speaker": "maguro",
    "jp": "魚だったら[n]モテモテだったろうに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a14:13",
    "speaker": "maguro",
    "jp": "シツレイですよ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

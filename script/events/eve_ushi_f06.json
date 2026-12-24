@@ -4,145 +4,169 @@
    "id": "eve_ushi_f06:0",
    "kind": "title",
    "jp": "うらない",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_f06:1",
    "speaker": "kumatan",
    "jp": "きょうもとっても[n]きぶんがいいな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:2",
    "speaker": "ushi",
    "jp": "あ～ら～　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:3",
    "speaker": "ushi",
    "jp": "たのしそうね～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:4",
    "speaker": "kumatan",
    "jp": "あ　おねえさん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:5",
    "speaker": "kumatan",
    "jp": "きょうはいいきもちだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:6",
    "speaker": "kumatan",
    "jp": "なんか[n]ステキなことおこりそうくま～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:7",
    "speaker": "ushi",
    "jp": "そうね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:8",
    "speaker": "ushi",
    "jp": "そうだったら　良かったのにね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:9",
    "speaker": "ushi",
    "jp": "くまたん　かわいそう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:10",
    "speaker": "kumatan",
    "jp": "え！？　なに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:11",
    "speaker": "ushi",
    "jp": "きょうの　うらない…[n]見てないの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:12",
    "speaker": "kumatan",
    "jp": "みてないけど！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:13",
    "speaker": "ushi",
    "jp": "や　やっぱり…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:14",
    "speaker": "kumatan",
    "jp": "なに！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:15",
    "speaker": "kumatan",
    "jp": "そのかおは！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:16",
    "speaker": "ushi",
    "jp": "いいの…忘れて",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:17",
    "speaker": "ushi",
    "jp": "忘れた方がいいこともあるのよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:18",
    "speaker": "kumatan",
    "jp": "き…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:19",
    "speaker": "kumatan",
    "jp": "きになる！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:20",
    "speaker": "ushi",
    "jp": "あら～　もうこんな時間～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:21",
    "speaker": "ushi",
    "jp": "またね～　くまたん～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:22",
    "speaker": "kumatan",
    "jp": "く…くまー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f06:23",
    "speaker": "kumatan",
    "jp": "やなきぶんに　されたー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

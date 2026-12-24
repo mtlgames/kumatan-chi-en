@@ -4,307 +4,358 @@
    "id": "eve_rabi_a02:0",
    "kind": "title",
    "jp": "プレゼント？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_a02:1",
    "speaker": "rabitan",
    "jp": "あら　くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:2",
    "speaker": "kumatan",
    "jp": "うわぁ…[n]らびたんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:3",
    "speaker": "rabitan",
    "jp": "まあ　なんですのその顔は",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:4",
    "speaker": "rabitan",
    "jp": "プレゼントを[n]持ってきたというのに！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:5",
    "speaker": "kumatan",
    "jp": "えっ　プレゼント！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:6",
    "speaker": "rabitan",
    "jp": "極上のにんじんですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:7",
    "speaker": "kumatan",
    "jp": "わぁ[n]らびたんいいひと！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:8",
    "speaker": "rabitan",
    "jp": "あらあら　やっぱり",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:9",
    "speaker": "rabitan",
    "jp": "本当の事を言われると[n]照れますわね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:10",
    "speaker": "kumatan",
    "jp": "せいかくは[n]あまりよくないっぽいけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:11",
    "speaker": "rabitan",
    "jp": "ナニかおっしゃいましたかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:12",
    "speaker": "kumatan",
    "jp": "べつに～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:13",
    "speaker": "kumatan",
    "jp": "そうだ！　らびたんうちにくる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:14",
    "speaker": "rabitan",
    "jp": "よろしいのかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:15",
    "speaker": "kumatan",
    "jp": "うん　いいクマ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:16",
    "speaker": "kumatan",
    "jp": "なにもないけど　どうぞどうぞ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:17",
    "speaker": "rabitan",
    "jp": "あら本当に　ナニもない",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:18",
    "speaker": "rabitan",
    "jp": "つまらな～い部屋ですわね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:19",
    "speaker": "kumatan",
    "jp": "むかっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:20",
    "speaker": "rabitan",
    "jp": "私の部屋は[n]もっとおしゃれですわよ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:21",
    "speaker": "rabitan",
    "jp": "女の子は[n]かわいらしくエレガントに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:22",
    "speaker": "rabitan",
    "jp": "それが[n]女の子のトッケンですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:23",
    "speaker": "kumatan",
    "jp": "くまー　いいかえせない…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:24",
    "speaker": "kumatan",
    "jp": "でも　おかねがかかるクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:25",
    "speaker": "rabitan",
    "jp": "あら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:26",
    "speaker": "rabitan",
    "jp": "お金は　かせげば[n]イイじゃありませんこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:27",
    "speaker": "kumatan",
    "jp": "かせぐ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:28",
    "speaker": "rabitan",
    "jp": "そうですわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:29",
    "speaker": "rabitan",
    "jp": "この動物園で[n]人気者になれば…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:30",
    "speaker": "rabitan",
    "jp": "自然とお金もふえますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:31",
    "speaker": "kumatan",
    "jp": "くまたんも[n]おかねもちになれる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:32",
    "speaker": "rabitan",
    "jp": "まあ　お金は[n]しいく員さんに渡されるので",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:33",
    "speaker": "rabitan",
    "jp": "しいく員さんに[n]いろいろ買ってもらうことに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:34",
    "speaker": "rabitan",
    "jp": "なりますわ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:35",
    "speaker": "kumatan",
    "jp": "くま～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:36",
    "speaker": "kumatan",
    "jp": "それでも　うれしいクマ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:37",
    "speaker": "rabitan",
    "jp": "わたくしが[n]くまたんにさしあげる…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:38",
    "speaker": "rabitan",
    "jp": "この極上のニンジンも",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:39",
    "speaker": "rabitan",
    "jp": "そうやって手に入れた品ですわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:40",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:41",
    "speaker": "kumatan",
    "jp": "それ　おいしいの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:42",
    "speaker": "rabitan",
    "jp": "ええ　それはもう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:43",
    "speaker": "rabitan",
    "jp": "ほっぺが　おちる　くらいに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:44",
    "speaker": "rabitan",
    "jp": "おいひいの　モグ　でふわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:45",
    "speaker": "rabitan",
    "jp": "ごっくん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:46",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:47",
    "speaker": "rabitan",
    "jp": "ふぅおいしかった",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:48",
    "speaker": "rabitan",
    "jp": "ではまた来ますわね　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:49",
    "speaker": "kumatan",
    "jp": "らびたん　[n]ニンジン　じぶんでたべて",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_a02:50",
    "speaker": "kumatan",
    "jp": "いっちゃった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

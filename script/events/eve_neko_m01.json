@@ -4,67 +4,78 @@
    "id": "eve_neko_m01:0",
    "kind": "title",
    "jp": "しっかりしろよ！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_m01:1",
    "speaker": "kumatan",
    "jp": "ねむ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:2",
    "speaker": "nekokun",
    "jp": "おいおい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:3",
    "speaker": "nekokun",
    "jp": "どうしたよ　そのザマは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:4",
    "speaker": "kumatan",
    "jp": "べつに～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:5",
    "speaker": "nekokun",
    "jp": "さいきん[n]レンシュウとかしてないだろ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:6",
    "speaker": "kumatan",
    "jp": "ま～ね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:7",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:8",
    "speaker": "nekokun",
    "jp": "だらけてんな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:9",
    "speaker": "kumatan",
    "jp": "じんせい[n]なるようにしかならないよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m01:10",
    "speaker": "nekokun",
    "jp": "今のお前がいうな！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

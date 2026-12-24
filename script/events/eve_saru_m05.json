@@ -4,283 +4,330 @@
    "id": "eve_saru_m05:0",
    "kind": "title",
    "jp": "オトコの生きざま２",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_m05:1",
    "speaker": "chibi-chobi",
    "jp": "たいさ　どのに　けいれい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:2",
    "speaker": "chibi-chobi",
    "jp": "ちび！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:3",
    "speaker": "chibi-chobi",
    "jp": "ちょび！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:4",
    "speaker": "chibi-chobi",
    "jp": "いじょうありません！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:5",
    "speaker": "saruji",
    "jp": "うむ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:6",
    "speaker": "saruji",
    "jp": "楽にせい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:7",
    "speaker": "chibi-chobi",
    "jp": "はっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:8",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:9",
    "speaker": "saruji",
    "jp": "まえはどこまで話したかのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:10",
    "speaker": "chibi-chobi",
    "jp": "はっ[n]ボスのなをすて　しんてんちへ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:11",
    "speaker": "chibi-chobi",
    "jp": "であります！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:12",
    "speaker": "saruji",
    "jp": "おお　そうじゃったそうじゃた",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:13",
    "speaker": "chibi-chobi",
    "jp": "あの～[n]しつもんがあるであります",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:14",
    "speaker": "saruji",
    "jp": "なんじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:15",
    "speaker": "chibi-chobi",
    "jp": "なぜ　ボスのなをすてたので[n]ありますか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:16",
    "speaker": "saruji",
    "jp": "ほほう…[n]ききたいかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:17",
    "speaker": "chibi-chobi",
    "jp": "さしつかえなければ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:18",
    "speaker": "saruji",
    "jp": "ふむ…[n]当時ボスザルじゃったワシは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:19",
    "speaker": "saruji",
    "jp": "サルさえよければ[n]それでよいと思っておった",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:20",
    "speaker": "chibi-chobi",
    "jp": "うき…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:21",
    "speaker": "saruji",
    "jp": "しかし　動物はサルだけではない",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:22",
    "speaker": "saruji",
    "jp": "この　かくさがある社会を[n]世直しするため…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:23",
    "speaker": "saruji",
    "jp": "みなが幸せにくらせるために[n]そのコタエを求めて",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:24",
    "speaker": "saruji",
    "jp": "サル山からたび立ったんじゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:25",
    "speaker": "saruji",
    "jp": "ひっそりとな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:26",
    "speaker": "chibi-chobi",
    "jp": "たいさ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:27",
    "speaker": "chibi-chobi",
    "jp": "かんむりょうであります！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:28",
    "speaker": "chibi-chobi",
    "jp": "おとこです[n]たいさどの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:29",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:30",
    "speaker": "saruji",
    "jp": "言えん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:31",
    "speaker": "saruji",
    "jp": "とらさんの部屋へ[n]しのびこんだ時につかまり",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:32",
    "speaker": "saruji",
    "jp": "とらさんにスマキにされて[n]川にながされ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:33",
    "speaker": "saruji",
    "jp": "なんとか帰ってきたときには[n]もう　ちがうオスが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:34",
    "speaker": "saruji",
    "jp": "ボスじゃったなんて！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:35",
    "speaker": "chibi-chobi",
    "jp": "たいさどの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:36",
    "speaker": "chibi-chobi",
    "jp": "たいさどの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:37",
    "speaker": "saruji",
    "jp": "おぬしら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:38",
    "speaker": "saruji",
    "jp": "このことは　他言無用じゃぞ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:39",
    "speaker": "chibi-chobi",
    "jp": "はっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:40",
    "speaker": "chibi-chobi",
    "jp": "ココロのなかに[n]とどめておくであります",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:41",
    "speaker": "chibi-chobi",
    "jp": "あります",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:42",
    "speaker": "saruji",
    "jp": "うむ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:43",
    "speaker": "saruji",
    "jp": "では　かいさん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:44",
    "speaker": "chibi-chobi",
    "jp": "うきっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:45",
    "speaker": "chibi-chobi",
    "jp": "うきっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m05:46",
    "speaker": "saruji",
    "jp": "ウソついたってバれたら[n]また　とらさんに流されるのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

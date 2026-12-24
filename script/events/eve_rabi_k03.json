@@ -4,103 +4,120 @@
    "id": "eve_rabi_k03:0",
    "kind": "title",
    "jp": "ごきげんよう",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_k03:1",
    "speaker": "rabitan",
    "jp": "ごきげんよう　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:2",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:3",
    "speaker": "rabitan",
    "jp": "どうしたんですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:4",
    "speaker": "kumatan",
    "jp": "ごきげんようって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:5",
    "speaker": "kumatan",
    "jp": "どんなイミ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:6",
    "speaker": "rabitan",
    "jp": "ごきげんようはごきげんよう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:7",
    "speaker": "rabitan",
    "jp": "あいさつですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:8",
    "speaker": "kumatan",
    "jp": "おはようは？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:9",
    "speaker": "rabitan",
    "jp": "ごきげんよう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:10",
    "speaker": "kumatan",
    "jp": "さようならは？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:11",
    "speaker": "rabitan",
    "jp": "もちろん　ごきげんようですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:12",
    "speaker": "kumatan",
    "jp": "…なるほど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:13",
    "speaker": "rabitan",
    "jp": "わかりました？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:14",
    "speaker": "kumatan",
    "jp": "うん　わかった！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:15",
    "speaker": "kumatan",
    "jp": "らびたんはボキャブラリーが[n]すくないってことが！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_k03:16",
    "speaker": "rabitan",
    "jp": "しっけいですわ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

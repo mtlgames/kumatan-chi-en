@@ -4,133 +4,155 @@
    "id": "eve_tora_k06:0",
    "kind": "title",
    "jp": "好き？　キライ？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_k06:1",
    "speaker": "kumatan",
    "jp": "ききたいことがあるの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:2",
    "speaker": "tora",
    "jp": "なんや？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:3",
    "speaker": "kumatan",
    "jp": "おねえさんは　らびたんのこと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:4",
    "speaker": "kumatan",
    "jp": "キライ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:5",
    "speaker": "tora",
    "jp": "へ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:6",
    "speaker": "tora",
    "jp": "べつに　キライやないけど？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:7",
    "speaker": "kumatan",
    "jp": "そうか～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:8",
    "speaker": "tora",
    "jp": "ははは　らびたんに[n]ナンか言われたんかいな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:9",
    "speaker": "kumatan",
    "jp": "う～ん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:10",
    "speaker": "tora",
    "jp": "好きもキライも好きのうちや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:11",
    "speaker": "tora",
    "jp": "キライなもんに[n]チョッカイはださへんで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:12",
    "speaker": "kumatan",
    "jp": "おくがふか～い",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:13",
    "speaker": "tora",
    "jp": "まあ　それだけやないけどな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:14",
    "speaker": "tora",
    "jp": "うちはカワイイ服着られへんし…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:15",
    "speaker": "tora",
    "jp": "ちっちゃくて　カワイイなんて…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:16",
    "speaker": "tora",
    "jp": "うらやましいっちゅーねん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:17",
    "speaker": "tora",
    "jp": "うちも[n]カワイイ言われたいわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:18",
    "speaker": "kumatan",
    "jp": "やっぱり…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:19",
    "speaker": "kumatan",
    "jp": "らびたん　キライなんだ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:20",
    "speaker": "tora",
    "jp": "あ　あれ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k06:21",
    "speaker": "tora",
    "jp": "口から出てた？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

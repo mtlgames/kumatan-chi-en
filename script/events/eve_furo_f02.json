@@ -4,90 +4,104 @@
    "id": "eve_furo_f02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_f02:1",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:2",
    "speaker": "kumatan",
    "jp": "おんせんひとりじめ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:3",
    "speaker": "kumatan",
    "jp": "きもちい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:5",
    "speaker": "kumatan",
    "jp": "そういえば　くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:6",
    "speaker": "kumatan",
    "kind": "variant 1",
    "jp": "しいくいんさんに[n]あいされてるクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:7",
    "speaker": "kumatan",
    "kind": "variant 2",
    "jp": "しいくいんさんが[n]ちょっとスキかも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:8",
    "speaker": "kumatan",
    "kind": "variant 3",
    "jp": "しいくいんさんとは[n]なかよくできるかも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:9",
    "speaker": "kumatan",
    "kind": "variant 4",
    "jp": "しいくいんさんは[n]ちょっとすきくないかも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:10",
    "speaker": "kumatan",
    "kind": "variant 5",
    "jp": "しいくいんさんの[n]カオもみたくないくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:11",
    "speaker": "kumatan",
    "jp": "ふぅ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:12",
    "speaker": "kumatan",
    "jp": "まぁ　それはコレくま",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_f02:13",
    "speaker": "kumatan",
    "jp": "あがろうっと♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

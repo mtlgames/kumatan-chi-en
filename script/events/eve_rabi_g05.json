@@ -4,259 +4,302 @@
    "id": "eve_rabi_g05:0",
    "kind": "title",
    "jp": "アイドルになりたい",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_g05:1",
    "speaker": "rabitan",
    "jp": "こまりましたわ[n]こまりましたわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:2",
    "speaker": "kumatan",
    "jp": "らびたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:3",
    "speaker": "rabitan",
    "jp": "どうしましょう[n]どうしましょう～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:4",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:5",
    "speaker": "kumatan",
    "jp": "らびたん　どうしたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:6",
    "speaker": "rabitan",
    "jp": "！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:7",
    "speaker": "rabitan",
    "jp": "…ちょっとよろしいかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:8",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:9",
    "speaker": "rabitan",
    "jp": "さっき[n]スカウトされましたの！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:10",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:11",
    "speaker": "kumatan",
    "jp": "なにに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:12",
    "speaker": "rabitan",
    "jp": "げいのうプロダクションですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:13",
    "speaker": "kumatan",
    "jp": "ゲイ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:14",
    "speaker": "rabitan",
    "jp": "へんなところで[n]切らないでくれませんこと！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:15",
    "speaker": "kumatan",
    "jp": "わわわっ　ゴメン～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:16",
    "speaker": "rabitan",
    "jp": "げいのう…[n]アイドルの会社ですわっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:17",
    "speaker": "kumatan",
    "jp": "アイドル？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:18",
    "speaker": "rabitan",
    "jp": "ジョユウへの[n]だい一歩ですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:19",
    "speaker": "kumatan",
    "jp": "それはスゴイくま！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:20",
    "speaker": "kumatan",
    "jp": "らびたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:21",
    "speaker": "kumatan",
    "jp": "アイドルになるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:22",
    "speaker": "rabitan",
    "jp": "まよってますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:23",
    "speaker": "rabitan",
    "jp": "わたくしという[n]そんざいが無くなったら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:24",
    "speaker": "rabitan",
    "jp": "この動物園の大きなそんしつに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:25",
    "speaker": "kumatan",
    "jp": "あ　そうだ　らびたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:26",
    "speaker": "rabitan",
    "jp": "なんですの！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:27",
    "speaker": "rabitan",
    "jp": "今いいところでしたのに！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:28",
    "speaker": "kumatan",
    "jp": "スカウトで　おもいだした！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:29",
    "speaker": "kumatan",
    "jp": "スカウトマンとなのる[n]ミツリョウグループが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:30",
    "speaker": "kumatan",
    "jp": "さっき　いりぐちで[n]つかまったんだって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:31",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:32",
    "speaker": "kumatan",
    "jp": "コワイはなしだよね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:33",
    "speaker": "kumatan",
    "jp": "くまたん　ビックリしたよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:34",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:35",
    "speaker": "kumatan",
    "jp": "あ　はなしのコシを[n]おってゴメンね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:36",
    "speaker": "kumatan",
    "jp": "らびたんはアイドルになるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:37",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:38",
    "speaker": "kumatan",
    "jp": "らびたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:39",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:40",
    "speaker": "kumatan",
    "jp": "どうしたの　らびたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:41",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_g05:42",
    "speaker": "kumatan",
    "jp": "きいてないくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,97 +4,113 @@
    "id": "eve_saru_l02:0",
    "kind": "title",
    "jp": "あまあまですわ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_l02:1",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:2",
    "speaker": "saruji",
    "jp": "どうしたんじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:3",
    "speaker": "kumatan",
    "jp": "さいきん　みなさん[n]たるんでいるとおもいますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:4",
    "speaker": "saruji",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:5",
    "speaker": "kumatan",
    "jp": "うかうかしていると",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:6",
    "speaker": "kumatan",
    "jp": "ほかの　どうぶつえんに[n]ぬかされますわよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:7",
    "speaker": "saruji",
    "jp": "ワシらはワシらで[n]いいんじゃないかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:8",
    "speaker": "kumatan",
    "jp": "あまいですわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:9",
    "speaker": "kumatan",
    "jp": "チョコレートのように[n]アマアマですわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:10",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:11",
    "speaker": "kumatan",
    "jp": "…チョコ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:12",
    "speaker": "kumatan",
    "jp": "たべたい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:13",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:14",
    "speaker": "saruji",
    "jp": "やはり…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l02:15",
    "speaker": "saruji",
    "jp": "セレブにはなれそうにないのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

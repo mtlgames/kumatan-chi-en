@@ -78,7 +78,7 @@ Traps:
 - 0x02096248 has 0x1084 zero bytes that look free. They are **not**: 1056 pointers lead into them (empty strings,
   one per 4 bytes).
 - Many strings are repeated (`・・・・・・`, `やるぞ～！`), each with its own copy and pointer.
-- The name entry screen says "at most 8 characters" (`最大８文字`): the name buffer limits English names too.
+- The name entry screen takes 6 characters at most and says so (`最大６文字`), English letters included.
 
 ## Banner
 

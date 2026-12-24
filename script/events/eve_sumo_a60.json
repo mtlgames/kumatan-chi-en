@@ -4,13 +4,15 @@
    "id": "eve_sumo_a60:0",
    "speaker": "sumomo",
    "jp": "うー[n]お腹が・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a60:1",
    "speaker": "sumomo",
    "jp": "食べすぎたのかな",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

@@ -4,61 +4,71 @@
    "id": "eve_sumo_b13:0",
    "speaker": "sumomo",
    "jp": "そうそう",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:1",
    "speaker": "sumomo",
    "jp": "このあいだ[n]園長さんから[n]聞かれたんだけどね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:2",
    "speaker": "sumomo",
    "jp": "キミはここに[n]すんでいるのか？[n]だって♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:3",
    "speaker": "sumomo",
    "jp": "帰ってるよ[n]当たり前じゃない",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:4",
    "speaker": "sumomo",
    "jp": "おっかしいよね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:5",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:6",
    "speaker": "sumomo",
    "jp": "え？[n]あなたもそう[n]思ってた？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:7",
    "speaker": "sumomo",
    "jp": "そうなんだ～[n]…じゃあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:8",
    "speaker": "sumomo",
    "jp": "わたしがいない時は[n]おばちゃんが店番[n]しているって",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b13:9",
    "speaker": "sumomo",
    "jp": "しらなかったでしょ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

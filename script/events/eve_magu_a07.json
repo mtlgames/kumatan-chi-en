@@ -4,139 +4,162 @@
    "id": "eve_magu_a07:0",
    "kind": "title",
    "jp": "食べ物のうらみは怖い",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a07:1",
    "speaker": "maguro",
    "jp": "アデオス！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:2",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:3",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:4",
    "speaker": "maguro",
    "jp": "え…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:5",
    "speaker": "maguro",
    "jp": "それは　お別れのあいさつ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:6",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:7",
    "speaker": "maguro",
    "jp": "どうでもいいです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:8",
    "speaker": "maguro",
    "jp": "そうそう　くまたんですね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:9",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:10",
    "speaker": "maguro",
    "jp": "ああ　そういえば[n]こんなことがありました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:11",
    "speaker": "maguro",
    "jp": "むかし[n]メザシをシャケだといって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:12",
    "speaker": "maguro",
    "jp": "くまたんに[n]あたえていたのですが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:13",
    "speaker": "maguro",
    "jp": "あるとき　バレちゃいましてね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:14",
    "speaker": "maguro",
    "jp": "はじめて[n]くまたんが肉食動物だったと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:15",
    "speaker": "maguro",
    "jp": "思いしらされましたよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:16",
    "speaker": "maguro",
    "jp": "いや～[n]ひどい目にあいました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:17",
    "speaker": "maguro",
    "jp": "え…[n]お前がヒドイ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:18",
    "speaker": "maguro",
    "jp": "まあ　そうとも言いますね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:19",
    "speaker": "maguro",
    "jp": "すべては　ビンボが悪いんです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:20",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:21",
    "speaker": "maguro",
    "jp": "え　時間…時間ね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a07:22",
    "speaker": "maguro",
    "jp": "ではでは　また～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

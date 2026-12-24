@@ -4,193 +4,225 @@
    "id": "eve_tora_i03:0",
    "kind": "title",
    "jp": "ライバルは手強い",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_i03:1",
    "speaker": "kumatan",
    "jp": "くまー♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:2",
    "speaker": "tora",
    "jp": "くまたん　キゲンが良さそうやな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:3",
    "speaker": "kumatan",
    "jp": "えへへ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:4",
    "speaker": "kumatan",
    "jp": "くまたんのしゃしん[n]うれてるって～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:5",
    "speaker": "tora",
    "jp": "だれから聞いたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:6",
    "speaker": "kumatan",
    "jp": "すももさん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:7",
    "speaker": "tora",
    "jp": "すももって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:8",
    "speaker": "tora",
    "jp": "ショップ店員の[n]すもものことかいな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:9",
    "speaker": "kumatan",
    "jp": "そう～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:10",
    "speaker": "tora",
    "jp": "くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:11",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:12",
    "speaker": "tora",
    "jp": "うちと　すもも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:13",
    "speaker": "tora",
    "jp": "どっちが　みりょくてきや！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:14",
    "speaker": "kumatan",
    "jp": "ええ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:15",
    "speaker": "tora",
    "jp": "どっちや？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:16",
    "speaker": "kumatan",
    "jp": "そんなの　くらべらんないよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:17",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:18",
    "speaker": "tora",
    "jp": "やっぱ　あいつは[n]うちのライバルやな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:19",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:20",
    "speaker": "tora",
    "jp": "ふっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:21",
    "speaker": "tora",
    "jp": "すももは[n]かなり人気があってな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:22",
    "speaker": "tora",
    "jp": "お客の中にはうちらやのーて",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:23",
    "speaker": "tora",
    "jp": "すももに会いにくる人も多いんよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:24",
    "speaker": "kumatan",
    "jp": "くま！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:25",
    "speaker": "tora",
    "jp": "どうぶつえん　裏ランキングでな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:26",
    "speaker": "tora",
    "jp": "うちと　すもも[n]同数ひょうやねん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:27",
    "speaker": "kumatan",
    "jp": "うら…ランキング？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:28",
    "speaker": "tora",
    "jp": "ふふふ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:29",
    "speaker": "tora",
    "jp": "あいてにとって[n]ふそくはないで～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:30",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_i03:31",
    "speaker": "kumatan",
    "jp": "きゃくそうが[n]きっとちがうんだろな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

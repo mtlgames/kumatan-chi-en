@@ -4,145 +4,169 @@
    "id": "eve_neko_g02:0",
    "kind": "title",
    "jp": "ヒゲをぬらさないで",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_g02:1",
    "speaker": "kumatan",
    "jp": "ねこくんねこくん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:2",
    "speaker": "nekokun",
    "jp": "ん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:3",
    "speaker": "kumatan",
    "jp": "ネコって[n]みずがキライってホント？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:4",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:5",
    "speaker": "nekokun",
    "jp": "まあ　確かにトクイじゃねーな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:6",
    "speaker": "kumatan",
    "jp": "ネコって　おさかなスキなのに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:7",
    "speaker": "nekokun",
    "jp": "それとこれとは[n]カンケイないだろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:8",
    "speaker": "kumatan",
    "jp": "わかった",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:9",
    "speaker": "nekokun",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:10",
    "speaker": "kumatan",
    "jp": "さかなは[n]ウミネコがとってくるんだね！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:11",
    "speaker": "nekokun",
    "jp": "ウミネコはネコじゃねえっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:12",
    "speaker": "nekokun",
    "jp": "鳥だよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:13",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:14",
    "speaker": "kumatan",
    "jp": "ねこじゃなかったの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:15",
    "speaker": "nekokun",
    "jp": "まったく…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:16",
    "speaker": "kumatan",
    "jp": "ねこくんも　みずはきらい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:17",
    "speaker": "nekokun",
    "jp": "ん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:18",
    "speaker": "nekokun",
    "jp": "どっちかいうとキライかな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:19",
    "speaker": "kumatan",
    "jp": "どうしてどうして～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:20",
    "speaker": "nekokun",
    "jp": "う～ん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:21",
    "speaker": "nekokun",
    "jp": "顔がぬれると[n]力がでないんだよな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:22",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g02:23",
    "speaker": "kumatan",
    "jp": "ノラえもんはやめて[n]アンパンニャンってよぼっと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

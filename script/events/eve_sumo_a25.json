@@ -4,37 +4,43 @@
    "id": "eve_sumo_a25:0",
    "speaker": "sumomo",
    "jp": "はあ…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a25:1",
    "speaker": "sumomo",
    "jp": "また来てるよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a25:2",
    "speaker": "sumomo",
    "jp": "あっ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a25:3",
    "speaker": "sumomo",
    "jp": "ごめんなさい[n]あなたのことじゃ[n]ないのよ？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a25:4",
    "speaker": "sumomo",
    "jp": "ちょっと[n]色々あって…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a25:5",
    "speaker": "sumomo",
    "jp": "気にしないでね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

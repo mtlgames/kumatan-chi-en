@@ -18,15 +18,35 @@ reaches every message, menu and bubble. Vtable 0x02093FD4, constructor 0x02027F9
 | 02028D88 | draws one character; `0A` starts a new line; `20` and `8140` draw nothing |
 | 02037984 / 020379CC | NitroSDK font calls: character to glyph, glyph to widths |
 
-What this means for English:
-- **The text buffer is 100 bytes** (`this+0x70` to `this+0xD4`), and strcpy does not check. The longest original
-  string fits; an English one can overflow into the next fields. Enlarge or move the buffer, or lint the length.
-- One-byte characters already work in the reader, so plain ASCII is possible once the font has those glyphs.
-- **Fixed advance:** every character moves the pen by the font's default width + 1 (13 px) and is centred in its cell
-  by its own width. Proportional English needs two changes: the pen step at 02028E94 (add the glyph's own width) with
-  the centring at 02028E38, and the same sum in the measuring loop at 02028B44.
-- Box sizes come from a short list (6 widths x 2 heights and special shop and show boxes), as sprites. Wider text
-  means a bigger ready-made box, up to about 15 full-width characters (195 px).
+In the original:
+- The text buffer is 100 bytes (`this+0x70` to `this+0xD4`), and strcpy does not check.
+- Every character moves the pen by the font's default width + 1 (13 px) and is centred in its cell by its own width.
+- Box sizes come from a short list (6 widths x 2 heights and special shop and show boxes), as sprites.
+- `%1` becomes the player's name (02027BD4): only the first one of a text, through a 256-byte buffer on the stack. The
+  name has 6 characters at most, 12 bytes.
+- The 7 windows (index at `this+0x64`): 0-2 have speech bubbles, 3-6 are plain fields.
+
+## The English engine (`tools/engine.py`; **verified** by `tools/box_check.py`)
+
+Every real build has it; the identity tests build without it. The `HOOKS` list names each changed instruction.
+
+- **Proportional letters:** one-byte codes and the full-width digits and letters move the pen by their own width + 1.
+  Other characters keep 13 px, so Japanese text looks as before. `—…é♥♪■×○` have one-byte codes 0E-15 (`CODES`;
+  `■` is a paw), and 01-06 are blanks of 1-32 px, used to centre lines.
+- **Text buffers:** 256 bytes for each window at 0x0218E800, outside the object. `script.misfits()` checks the length.
+- **New memory block** at 0x0218E720, an autoload block of arm9: buffers, code, and the strings that outgrew their slot.
+  The heap starts after it. With every text at full width it takes about 0x30000 bytes and all scenes still run.
+- **Lists:** a row held 20 bytes of text. Now a row holds a marker byte (17) and the text's address.
+- **Pixels instead of bytes:** the shouts of the audience, the news line and all centred windows go by the measured width.
+- **One-character fields** (drama screen, sex) are three cells wide, for "Top" or "Boy".
+- **Typing** shows 2 characters every 3 frames, not 1, as English lines have more characters.
+- **Default name:** `Keeper` (しいくいん has 5 characters, and the code pushed exactly 5).
+
+Box limits in pixels and lines: `docs/boxes.tsv`; which text goes in which box: `tools/script.py` (`BOX_OF_*`). The
+limits come from the original too: all its texts fit them but one name that the original cuts off (arm9:02094D08).
+
+Still Japanese in the code, for phase 7: the name keyboard opens on the hiragana page (`A/1` has the letters; table at
+0x0208A558, 0x348 bytes a page, page number at +0x95 or so of the keyboard object made at 0x02057FC4, **guess**).
 
 ## Fonts
 
@@ -43,9 +63,8 @@ The font holds only the kanji the game uses, so it cannot show others.
 - Static arm9 ends at 0x020B6E80; its BSS ends at 0x0218E720, which is also where the heap (arena low) starts. That
   value is stored at 0x02000BB0 (module params) and 0x02005648 (`OS_GetInitArenaLo`). **Read.**
 - Autoload blocks: ITCM 0x01FF8000 (0x1140 bytes), DTCM 0x027E0000 (0x60 + BSS 0x4A0).
-- Plan for longer arm9 text and hooks: a new autoload block at 0x0218E720, with both arena values raised past it, and
-  the string pointers repointed (platform-nds.md). Scripts and graphics are separate files and can simply grow; how
-  much memory the script loader has is still to be tested (phase 5).
+- Scripts and graphics are separate files and can simply grow. **Verified** for scripts: with every line at full width
+  the event scenes run. For arm9 text and code see The English engine.
 - Zero runs inside arm9: 0x02089FF4 (0x3B4) holds the debug warp's code and texts (`tools/debug/`), and every scene
   still runs, so it is free (**verified**; keep a patch out of it or move the warp). 0x0208CD6C (0x244) is untested;
   0x02096248 is in use (see text.md).

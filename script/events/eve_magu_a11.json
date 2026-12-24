@@ -4,85 +4,99 @@
    "id": "eve_magu_a11:0",
    "kind": "title",
    "jp": "見た目とちがって…",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a11:1",
    "speaker": "maguro",
    "jp": "どもども",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:2",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:3",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:4",
    "speaker": "maguro",
    "jp": "子供のころから…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:5",
    "speaker": "maguro",
    "jp": "泳ぐのはやそう　とか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:6",
    "speaker": "maguro",
    "jp": "水中で息ができそうとか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:7",
    "speaker": "maguro",
    "jp": "言われるぼくですが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:8",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:9",
    "speaker": "maguro",
    "jp": "じつは…[n]まったく泳げません！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:10",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:11",
    "speaker": "maguro",
    "jp": "いがいでしょ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:12",
    "speaker": "maguro",
    "jp": "そこが見た目とのギャップです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a11:13",
    "speaker": "maguro",
    "jp": "萌えヨウソですよ[n]女性のみなさん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

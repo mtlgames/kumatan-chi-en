@@ -4,103 +4,120 @@
    "id": "eve_rabi_h02:0",
    "kind": "title",
    "jp": "それ以上はいけない！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_h02:1",
    "speaker": "kumatan",
    "jp": "ねえ　らびたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:2",
    "speaker": "rabitan",
    "jp": "なんですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:3",
    "speaker": "kumatan",
    "jp": "ここのヒトたちは[n]ホントにいい　ヒトたちだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:4",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:5",
    "speaker": "kumatan",
    "jp": "くまたんの　ひいおじいちゃんは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:6",
    "speaker": "kumatan",
    "jp": "ニンゲンがきらいだったの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:7",
    "speaker": "rabitan",
    "jp": "あら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:8",
    "speaker": "kumatan",
    "jp": "むかし　ヒトとたたかって[n]ふしょうしたんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:9",
    "speaker": "rabitan",
    "jp": "それは　おかわいそうに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:10",
    "speaker": "kumatan",
    "jp": "そのキズのコウイショウで[n]カラダがおおき…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:11",
    "speaker": "rabitan",
    "jp": "お待ちなさいくまたん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:12",
    "speaker": "rabitan",
    "jp": "まさか　色が[n]お名前につきませんこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:13",
    "speaker": "kumatan",
    "jp": "なんで　しってるくま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:14",
    "speaker": "kumatan",
    "jp": "あかカブ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:15",
    "speaker": "rabitan",
    "jp": "ストーップ[n]ストーーーップ！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_h02:16",
    "speaker": "kumatan",
    "jp": "びっくりしたー！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

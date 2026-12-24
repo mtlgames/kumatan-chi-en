@@ -4,109 +4,127 @@
    "id": "eve_rabi_j02:0",
    "kind": "title",
    "jp": "ウサギの主張１",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_j02:1",
    "speaker": "rabitan",
    "jp": "そうそう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:2",
    "speaker": "rabitan",
    "jp": "くまたんに[n]言いたかったことがありますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:3",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:4",
    "speaker": "rabitan",
    "jp": "わたくしのほうが　くまたんより[n]せが高いのですから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:5",
    "speaker": "rabitan",
    "jp": "もっと　わたくしのことを[n]うやまって下さらない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:6",
    "speaker": "kumatan",
    "jp": "ええー！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:7",
    "speaker": "kumatan",
    "jp": "たいしてちがわないじゃない",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:8",
    "speaker": "kumatan",
    "jp": "むしろくまたんのほうが　うえ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:9",
    "speaker": "rabitan",
    "jp": "耳の長さを足せば　私の方が[n]あっとうてきですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:10",
    "speaker": "kumatan",
    "jp": "えーなんかずるいなぁ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:11",
    "speaker": "kumatan",
    "jp": "…えいっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:12",
    "speaker": "rabitan",
    "jp": "…えいっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:13",
    "speaker": "rabitan",
    "jp": "ふふん[n]いかがかしら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:14",
    "speaker": "kumatan",
    "jp": "そんなのみとめないもん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:15",
    "speaker": "rabitan",
    "jp": "おほほほほ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:16",
    "speaker": "rabitan",
    "jp": "負け犬のとおぼえですわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:17",
    "speaker": "kumatan",
    "jp": "サギだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,103 +4,120 @@
    "id": "eve_neko_l03:0",
    "kind": "title",
    "jp": "真のセレブ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_l03:1",
    "speaker": "nekokun",
    "jp": "よお　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:2",
    "speaker": "kumatan",
    "jp": "ねこくん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:3",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:4",
    "speaker": "nekokun",
    "jp": "セレブゴッコはやめたのか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:5",
    "speaker": "kumatan",
    "jp": "ねこくんのまえではねー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:6",
    "speaker": "nekokun",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:7",
    "speaker": "kumatan",
    "jp": "バカにされるし…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:8",
    "speaker": "nekokun",
    "jp": "そりゃそうだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:9",
    "speaker": "nekokun",
    "jp": "ホントのセレブってのは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:10",
    "speaker": "nekokun",
    "jp": "とらのおねえさんのような[n]スターをいうもんだ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:11",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:12",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:13",
    "speaker": "nekokun",
    "jp": "お前もガンバレば[n]セレブになれるかもよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:14",
    "speaker": "kumatan",
    "jp": "そうなの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:15",
    "speaker": "nekokun",
    "jp": "５％くらいは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_l03:16",
    "speaker": "kumatan",
    "jp": "少なっ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

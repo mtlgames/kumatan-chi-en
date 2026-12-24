@@ -4,31 +4,36 @@
    "id": "eve_sumo_a27:0",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a27:1",
    "speaker": "sumomo",
    "jp": "なにかようですか？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a27:2",
    "speaker": "sumomo",
    "jp": "な～んてね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a27:3",
    "speaker": "sumomo",
    "jp": "お話したかったら[n]いつでも来てね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a27:4",
    "speaker": "sumomo",
    "jp": "ついでに商品も[n]買っていってね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

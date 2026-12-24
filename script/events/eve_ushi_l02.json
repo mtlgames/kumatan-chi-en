@@ -4,115 +4,134 @@
    "id": "eve_ushi_l02:0",
    "kind": "title",
    "jp": "セレブのオーラ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_l02:1",
    "speaker": "kumatan",
    "jp": "じ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:2",
    "speaker": "ushi",
    "jp": "なになに　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:3",
    "speaker": "ushi",
    "jp": "そんなに　みつめて～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:4",
    "speaker": "kumatan",
    "jp": "おねえさんって　だまっていれば",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:5",
    "speaker": "kumatan",
    "jp": "セレブっぽいね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:6",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:7",
    "speaker": "ushi",
    "jp": "ほめてるのかしら～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:8",
    "speaker": "kumatan",
    "jp": "やっぱり　ふんいきかなぁ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:9",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:10",
    "speaker": "ushi",
    "jp": "生まれの良さが[n]でちゃってるのかモー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:11",
    "speaker": "kumatan",
    "jp": "うまれは[n]よくなさそうなんですけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:12",
    "speaker": "ushi",
    "jp": "なんじゃと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:13",
    "speaker": "kumatan",
    "jp": "はわわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:14",
    "speaker": "ushi",
    "jp": "ンモー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:15",
    "speaker": "ushi",
    "jp": "くまたん　しつれいよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:16",
    "speaker": "kumatan",
    "jp": "ご　ごめんなさい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:17",
    "speaker": "ushi",
    "jp": "わかってくれればいいの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_l02:18",
    "speaker": "kumatan",
    "jp": "クマー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

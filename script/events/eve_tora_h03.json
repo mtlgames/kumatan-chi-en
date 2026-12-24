@@ -4,109 +4,127 @@
    "id": "eve_tora_h03:0",
    "kind": "title",
    "jp": "ニートまっしぐら",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_h03:1",
    "speaker": "kumatan",
    "jp": "はるはやっぱり",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:2",
    "speaker": "kumatan",
    "jp": "つくしとか[n]たべたいものがいっぱい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:3",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:4",
    "speaker": "kumatan",
    "jp": "なつはあついから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:5",
    "speaker": "kumatan",
    "jp": "ずっと　ヒカゲでねたいし～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:6",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:7",
    "speaker": "kumatan",
    "jp": "あきはやっぱり",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:8",
    "speaker": "kumatan",
    "jp": "しょくよくだよね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:9",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:10",
    "speaker": "kumatan",
    "jp": "ふゆはやっぱり",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:11",
    "speaker": "kumatan",
    "jp": "さむいから　とうみんかな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:12",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:13",
    "speaker": "kumatan",
    "jp": "くまたんののぞむ　いちねんは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:14",
    "speaker": "kumatan",
    "jp": "こんなかんじ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:15",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:16",
    "speaker": "tora",
    "jp": "つまり[n]くっちゃねってことかいな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h03:17",
    "speaker": "kumatan",
    "jp": "あはははは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

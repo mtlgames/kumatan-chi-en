@@ -4,31 +4,36 @@
    "id": "eve_sumo_a67:0",
    "speaker": "sumomo",
    "jp": "あ～あ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a67:1",
    "speaker": "sumomo",
    "jp": "今日の占い[n]最悪だったの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a67:2",
    "speaker": "sumomo",
    "jp": "仕事にも[n]ちこくしちゃうし",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a67:3",
    "speaker": "sumomo",
    "jp": "それは自分が悪い？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a67:4",
    "speaker": "sumomo",
    "jp": "あはは[n]そうだよね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

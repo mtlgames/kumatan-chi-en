@@ -4,97 +4,113 @@
    "id": "eve_rabi_f02:0",
    "kind": "title",
    "jp": "歌ってみた",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_f02:1",
    "speaker": "kumatan",
    "jp": "く～まくまくま♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:2",
    "speaker": "kumatan",
    "jp": "くまく～ま～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:3",
    "speaker": "rabitan",
    "jp": "…それ[n]なんですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:4",
    "speaker": "kumatan",
    "jp": "くまたんが　サッキョクした[n]くまのテーマソングだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:5",
    "speaker": "rabitan",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:6",
    "speaker": "rabitan",
    "jp": "センスがみじんも[n]感じられませんわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:7",
    "speaker": "kumatan",
    "jp": "だったら[n]らびたんが　おてほんみせてよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:8",
    "speaker": "rabitan",
    "jp": "え！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:9",
    "speaker": "kumatan",
    "jp": "はやく～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:10",
    "speaker": "rabitan",
    "jp": "ら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:11",
    "speaker": "rabitan",
    "jp": "ららら[n]ら～びら～び♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:12",
    "speaker": "kumatan",
    "jp": "…くまたんと[n]たいしてかわらないじゃん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:13",
    "speaker": "rabitan",
    "jp": "きょ　今日は[n]ノドの調子がワルいですの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:14",
    "speaker": "rabitan",
    "jp": "でなおしてきますわ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_f02:15",
    "speaker": "kumatan",
    "jp": "く　くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

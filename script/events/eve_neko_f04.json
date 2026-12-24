@@ -4,91 +4,106 @@
    "id": "eve_neko_f04:0",
    "kind": "title",
    "jp": "バカにするにゃ！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_f04:1",
    "speaker": "kumatan",
    "jp": "ねーねー　ねこくん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:2",
    "speaker": "nekokun",
    "jp": "なんだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:3",
    "speaker": "kumatan",
    "jp": "なんでネコって[n]せまいトコにはいるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:4",
    "speaker": "nekokun",
    "jp": "それはだな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:5",
    "speaker": "nekokun",
    "jp": "おちつくんだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:6",
    "speaker": "kumatan",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:7",
    "speaker": "nekokun",
    "jp": "部屋のスミッコとかもいいぜ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:8",
    "speaker": "nekokun",
    "jp": "小さいとかせまいの最高だ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:9",
    "speaker": "kumatan",
    "jp": "なんでスキなんだろうね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:10",
    "speaker": "nekokun",
    "jp": "そうだな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:11",
    "speaker": "nekokun",
    "jp": "おれたちの[n]ネコ神さまの好みなんだろうな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:12",
    "speaker": "kumatan",
    "jp": "ちいさくて[n]せまいところがスキって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:13",
    "speaker": "kumatan",
    "jp": "きっと　びんぼうがみだね？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f04:14",
    "speaker": "nekokun",
    "jp": "ネコ神さまをバカにするな！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,138 +4,160 @@
    "id": "eve_furo_b08:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_b08:1",
    "speaker": "nekokun",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:2",
    "speaker": "nekokun",
    "jp": "このままねそうだぜ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:3",
    "speaker": "kumatan",
    "jp": "ねこくん…[n]ゆでネコになるよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:4",
    "speaker": "nekokun",
    "jp": "おいおい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:5",
    "speaker": "nekokun",
    "jp": "そこはタコだろ…[n]…あ　そうそう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:6",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:7",
    "speaker": "nekokun",
    "jp": "くまたんの器用さだけどさぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:8",
    "speaker": "kumatan",
    "jp": "どきどき…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:9",
    "speaker": "kumatan",
    "jp": "どうおもう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:10",
    "speaker": "nekokun",
    "jp": "おれが思うに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:11",
    "speaker": "nekokun",
    "kind": "variant 1",
    "jp": "すげーな[n]ここまでとはおもわなかったぜ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:12",
    "speaker": "nekokun",
    "kind": "variant 2",
    "jp": "意外とやるもんだなあ[n]いいかんじにゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:13",
    "speaker": "nekokun",
    "kind": "variant 3",
    "jp": "まあそこそこなんじゃねーの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:14",
    "speaker": "nekokun",
    "kind": "variant 4",
    "jp": "ちょっとレンシュウぶそくだな[n]まあがんばれよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:15",
    "speaker": "nekokun",
    "kind": "variant 5",
    "jp": "こんなブキヨウなやつは[n]はじめてだぜ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:18",
    "speaker": "nekokun",
    "jp": "にゃはは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:19",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:20",
    "speaker": "nekokun",
    "jp": "そろそろいこうかにゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_b08:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

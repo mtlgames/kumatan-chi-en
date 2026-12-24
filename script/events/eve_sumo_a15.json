@@ -4,19 +4,22 @@
    "id": "eve_sumo_a15:0",
    "speaker": "sumomo",
    "jp": "いらっらいまへ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a15:1",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a15:2",
    "speaker": "sumomo",
    "jp": "かんじゃった…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

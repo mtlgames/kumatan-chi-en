@@ -4,19 +4,22 @@
    "id": "eve_sumo_a26:0",
    "speaker": "sumomo",
    "jp": "すもももももも♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a26:1",
    "speaker": "sumomo",
    "jp": "もものうち♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a26:2",
    "speaker": "sumomo",
    "jp": "おあとが[n]よろしいようで♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

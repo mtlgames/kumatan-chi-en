@@ -4,366 +4,424 @@
    "id": "eve_epil_a02:0",
    "kind": "title",
    "jp": "くまたんの手紙",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_epil_a02:1",
    "speaker": "encho",
    "jp": "おお…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:2",
    "speaker": "encho",
    "jp": "おぬしか　おそかったの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:3",
    "speaker": "encho",
    "jp": "くまたんは帰ったぞい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:4",
    "speaker": "encho",
    "jp": "まったく…お別れの日を[n]わすれとったのか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:5",
    "speaker": "encho",
    "jp": "しかたないのう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:6",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:7",
    "speaker": "encho",
    "jp": "おお　そうじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:8",
    "speaker": "encho",
    "jp": "これを渡してほしいと[n]言われておったんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:9",
    "speaker": "encho",
    "kind": "narration",
    "jp": "（くまたんからの手紙[n]を受け取りました）",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:10",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:11",
    "speaker": "encho",
    "jp": "読んでみなさい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:12",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:13",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "%1さん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:14",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "ほんとうはおわかれを[n]いってからいきたかったけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:15",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "あえなかったので[n]テガミをかきました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:16",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "くまたんはユメのような[n]マイニチをおくりました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:17",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "いろんなであいが[n]くまたんをかえてくれました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:18",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "クマとして[n]すこしはせいちょうできたかな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:19",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "どうぶつえんのみんなと[n]おわかれするのは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:20",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "すご～く　ツライです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:21",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "でも　イッパイ[n]おもいでをもらいました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:22",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "イッパイたべものも[n]もらいました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:23",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "じゅるり…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:24",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:25",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "それはともかく…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:26",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "とてもたのしい[n]にしゅうかんでした",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:27",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "またいつかあえると[n]いいなとおもってます",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:28",
    "speaker": "kumatan",
    "kind": "narration",
    "jp": "くまたんより",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:29",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:30",
    "speaker": "encho",
    "jp": "かなしいか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:31",
    "speaker": "encho",
    "jp": "そうじゃろうなぁ[n]お前さんの気持ちもよくわかる",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:32",
    "speaker": "encho",
    "jp": "じゃがの 別れもあるが[n]出会いもあるんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:33",
    "speaker": "encho",
    "jp": "これからお前さんを待っている[n]動物もいっぱいおるんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:34",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:35",
    "speaker": "encho",
    "jp": "…と　いろいろ話をするつもり[n]じゃったけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:36",
    "speaker": "encho",
    "jp": "実はな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:37",
    "speaker": "encho",
    "jp": "ついさっき[n]おんぼろ動物園から　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:38",
    "speaker": "encho",
    "jp": "くまたんがこちらに戻ってくる[n]とレンラクがあったんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:39",
    "speaker": "kumatan",
    "jp": "くま～　もどってきたくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:40",
    "speaker": "kumatan",
    "jp": "あっ %1さん[n]ただいま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:41",
    "speaker": "encho",
    "jp": "おお早かったのうくまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:42",
    "speaker": "encho",
    "jp": "ところで　なぜ戻って[n]くることになったんじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:43",
    "speaker": "kumatan",
    "jp": "かいそうのオカネをけずったら[n]てぬきコウジで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:44",
    "speaker": "kumatan",
    "jp": "あちこち[n]オリがこわれちゃって～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:45",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:46",
    "speaker": "kumatan",
    "jp": "みんないっせいに[n]オリをぬけだして",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:47",
    "speaker": "kumatan",
    "jp": "しいくいんさんたちで[n]さがしまわってるクマ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:48",
    "speaker": "encho",
    "jp": "まったく…[n]なにをやっとるのかのう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:49",
    "speaker": "kumatan",
    "jp": "えへへ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:50",
    "speaker": "kumatan",
    "jp": "また　おせわになってイイくま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:51",
    "speaker": "encho",
    "jp": "もちろんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:52",
    "speaker": "encho",
    "jp": "お前さんもエエの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:53",
    "speaker": "kumatan",
    "jp": "くま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:54",
    "speaker": "encho",
    "jp": "とにかく[n]今日からまたくまたんも",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:55",
    "speaker": "encho",
    "jp": "この動物園の仲間じゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:56",
    "speaker": "encho",
    "jp": "%1くん[n]よろしくたのむよ　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_epil_a02:57",
    "speaker": "kumatan",
    "jp": "これからもよろしくクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

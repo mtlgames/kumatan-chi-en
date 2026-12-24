@@ -4,181 +4,211 @@
    "id": "eve_ushi_a01:0",
    "kind": "title",
    "jp": "うしのおねえさん登場",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_a01:1",
    "speaker": "kumatan",
    "jp": "あれ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:2",
    "speaker": "kumatan",
    "jp": "くまたんのオリのうしろって[n]ぼくじょうなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:3",
    "speaker": "ushi",
    "jp": "ランランラン♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:4",
    "speaker": "kumatan",
    "jp": "あ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:5",
    "speaker": "ushi",
    "jp": "ふんふんふーん♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:6",
    "speaker": "kumatan",
    "jp": "あ　あの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:7",
    "speaker": "ushi",
    "jp": "…ん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:8",
    "speaker": "kumatan",
    "jp": "は…[n]はじめまして",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:9",
    "speaker": "ushi",
    "jp": "あら　はじめましてかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:10",
    "speaker": "kumatan",
    "jp": "くまたんっていいます",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:11",
    "speaker": "kumatan",
    "jp": "しばらくのあいだ[n]よろしくおねがいします",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:12",
    "speaker": "ushi",
    "jp": "まあまあ[n]これはごていねいかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:13",
    "speaker": "ushi",
    "jp": "わたしは　うし～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:14",
    "speaker": "ushi",
    "jp": "うしのおねえさんと[n]呼ばれているわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:15",
    "speaker": "kumatan",
    "jp": "そうなんですか～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:16",
    "speaker": "kumatan",
    "jp": "ではあらためて…[n]はじめまして！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:17",
    "speaker": "ushi",
    "jp": "はい　はじめまして[n]イヌさん～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:18",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:19",
    "speaker": "kumatan",
    "jp": "くまたんは　くま　ですよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:20",
    "speaker": "ushi",
    "jp": "あら　ゴメンなさい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:21",
    "speaker": "ushi",
    "jp": "うまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:22",
    "speaker": "kumatan",
    "jp": "く・ま・で・す！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:23",
    "speaker": "ushi",
    "jp": "…どっちでもいいじゃねーか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:24",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:25",
    "speaker": "ushi",
    "jp": "あら～[n]なにか聞こえた～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:26",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:27",
    "speaker": "ushi",
    "jp": "そうそう[n]くまたんね…くまたんっと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:28",
    "speaker": "ushi",
    "jp": "じゃあ　またね～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_a01:29",
    "speaker": "kumatan",
    "jp": "くまたんの　そらみみ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

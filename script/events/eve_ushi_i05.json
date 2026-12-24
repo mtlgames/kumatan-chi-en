@@ -4,79 +4,92 @@
    "id": "eve_ushi_i05:0",
    "kind": "title",
    "jp": "消えたタオル２",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_i05:1",
    "speaker": "ushi",
    "jp": "あら　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:2",
    "speaker": "ushi",
    "jp": "さるじぃ見なかった～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:3",
    "speaker": "kumatan",
    "jp": "みてないよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:4",
    "speaker": "ushi",
    "jp": "それはこまったかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:5",
    "speaker": "kumatan",
    "jp": "なにかあったの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:6",
    "speaker": "ushi",
    "jp": "それが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:7",
    "speaker": "ushi",
    "jp": "ぎゅうしゃで園長さんが[n]忘れていったタオルを…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:8",
    "speaker": "ushi",
    "jp": "さるじぃが[n]持っていってしまったの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:9",
    "speaker": "kumatan",
    "jp": "へえ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:10",
    "speaker": "ushi",
    "jp": "園長さんが[n]こまっていると思うから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:11",
    "speaker": "ushi",
    "jp": "さるじぃを見かけたら[n]返すよう言ってね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_i05:12",
    "speaker": "kumatan",
    "jp": "わかった～！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,67 +4,78 @@
    "id": "eve_saru_j04:0",
    "kind": "title",
    "jp": "ピュア？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_j04:1",
    "speaker": "saruji",
    "jp": "うしさんはいつ見ても[n]心が洗われるのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:2",
    "speaker": "saruji",
    "jp": "ピュアじゃなぁ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:3",
    "speaker": "kumatan",
    "jp": "ピュアにスケベだよね[n]さるじぃは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:4",
    "speaker": "saruji",
    "jp": "むむ…[n]うまい事言うのぅくまたんは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:5",
    "speaker": "kumatan",
    "jp": "さるじぃは　うしのおねえさんの[n]コトばかりいうけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:6",
    "speaker": "kumatan",
    "jp": "とらのおねえさんのコトは[n]あんまりワダイにしないよね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:7",
    "speaker": "saruji",
    "jp": "むむ…それはな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:8",
    "speaker": "saruji",
    "jp": "とらさんのナイスバデーも[n]捨てがたいんじゃが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:9",
    "speaker": "saruji",
    "jp": "命が惜しいのでな…[n]くわばらくわばら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_j04:10",
    "speaker": "kumatan",
    "jp": "コロされかけたコトがあるんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

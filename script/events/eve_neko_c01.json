@@ -4,139 +4,162 @@
    "id": "eve_neko_c01:0",
    "kind": "title",
    "jp": "たちあがれくまたん！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_c01:1",
    "speaker": "kumatan",
    "jp": "なんか　つかれがとれない～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:2",
    "speaker": "nekokun",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:3",
    "speaker": "nekokun",
    "jp": "かなり　カオが悪いにゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:4",
    "speaker": "kumatan",
    "jp": "それをいうなら[n]カオイロでしょ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:5",
    "speaker": "nekokun",
    "jp": "ははは♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:6",
    "speaker": "nekokun",
    "jp": "そんだけ　おこれりゃ　十分だぜ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:7",
    "speaker": "kumatan",
    "jp": "クマー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:8",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:9",
    "speaker": "nekokun",
    "jp": "ホント大丈夫かよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:10",
    "speaker": "kumatan",
    "jp": "だいじょうぶ…[n]じゃないクマ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:11",
    "speaker": "nekokun",
    "jp": "う～ん　しょうがね～な",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:12",
    "speaker": "nekokun",
    "jp": "元気がでるように",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:13",
    "speaker": "nekokun",
    "jp": "おれが一発ネタを[n]ヒロウしてやるぜ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:14",
    "speaker": "kumatan",
    "jp": "ネタ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:15",
    "speaker": "nekokun",
    "jp": "ねこが～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:16",
    "speaker": "nekokun",
    "jp": "ねこんだ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:18",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:19",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:20",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:21",
    "speaker": "kumatan",
    "jp": "…つまらん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c01:22",
    "speaker": "nekokun",
    "jp": "にゃんだとー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

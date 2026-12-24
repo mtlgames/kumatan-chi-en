@@ -59,6 +59,47 @@ class Arm9Text:
                 struct.pack_into("<I", out, r - BASE, a)
         return bytes(out)
 
+    def relocate(self, pool_at):
+        """(arm9, pool): like save(), but a changed string may outgrow its slot. It then moves to space that other changed
+        strings left free, or into the pool, which the caller loads at pool_at. Equal texts are stored once."""
+        out, pool = bytearray(self.arm9), bytearray()
+        changed = [a for a, s in self.strings.items() if s != self.orig[a]]
+        place, holes, big = {}, [], []
+
+        def size(s):
+            return len(s) + 4 & ~3
+
+        def free(a, n):
+            if holes and sum(holes[-1]) == a:
+                holes[-1] = (holes[-1][0], holes[-1][1] + n)
+            elif n:
+                holes.append((a, n))
+        for a in changed:
+            s = self.strings[a]
+            out[a - BASE:a - BASE + self.room[a]] = bytes(self.room[a])
+            if s not in place and size(s) <= self.room[a]:
+                place[s] = a
+                free(a + size(s), self.room[a] - size(s))
+            else:
+                free(a, self.room[a])
+                big.append(s)
+        for s in sorted(set(big) - set(place), key=lambda s: (-len(s), s)):
+            at = next((i for i, (_, n) in enumerate(holes) if n >= size(s)), None)
+            if at is None:
+                place[s] = pool_at + len(pool)
+                pool += s.ljust(size(s), b"\0")
+            else:
+                a, n = holes[at]
+                place[s] = a
+                holes[at] = (a + size(s), n - size(s))
+        for s, a in place.items():
+            if a < pool_at:
+                out[a - BASE:a - BASE + len(s)] = s
+        for a in changed:
+            for r in self.refs[a]:
+                struct.pack_into("<I", out, r - BASE, place[self.strings[a]])
+        return bytes(out), bytes(pool)
+
 
 def main():
     import ndspy.rom

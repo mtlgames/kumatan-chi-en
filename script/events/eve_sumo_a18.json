@@ -4,19 +4,22 @@
    "id": "eve_sumo_a18:0",
    "speaker": "sumomo",
    "jp": "ふぅ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a18:1",
    "speaker": "sumomo",
    "jp": "このあいだ[n]いきなり写真を[n]とられたんだ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a18:2",
    "speaker": "sumomo",
    "jp": "ほんっとに[n]しつれい！！",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

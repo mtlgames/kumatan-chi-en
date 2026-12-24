@@ -4,138 +4,160 @@
    "id": "eve_furo_c02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_c02:1",
    "speaker": "tora",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:2",
    "speaker": "tora",
    "jp": "え～きもちや…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:3",
    "speaker": "kumatan",
    "jp": "えへへ…そうだね♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:4",
    "speaker": "tora",
    "jp": "ん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:5",
    "speaker": "tora",
    "jp": "あ…そうそう",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:6",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:7",
    "speaker": "tora",
    "jp": "くまたんは飼育員さんに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:8",
    "speaker": "kumatan",
    "jp": "どきどき…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:9",
    "speaker": "kumatan",
    "jp": "どうおもう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:10",
    "speaker": "tora",
    "jp": "そうやな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:11",
    "speaker": "tora",
    "kind": "variant 1",
    "jp": "めっちゃ大切に[n]されてるみたいやな～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:12",
    "speaker": "tora",
    "kind": "variant 2",
    "jp": "なかなか気に入られてる[n]みたいや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:13",
    "speaker": "tora",
    "kind": "variant 3",
    "jp": "きらわれてはないみたいやで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:14",
    "speaker": "tora",
    "kind": "variant 4",
    "jp": "…うーん[n]ちょっと不安かな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:15",
    "speaker": "tora",
    "kind": "variant 5",
    "jp": "…ま　まあ元気だしいや[n]なんとかなるって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:18",
    "speaker": "tora",
    "jp": "あはは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:19",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:20",
    "speaker": "tora",
    "jp": "そろそろ　でるわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_c02:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,109 +4,127 @@
    "id": "eve_magu_a02:0",
    "kind": "title",
    "jp": "笑うとこわいんです",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a02:1",
    "speaker": "maguro",
    "jp": "あ　どもども",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:2",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:3",
    "speaker": "maguro",
    "jp": "前回はすみませんでした",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:4",
    "speaker": "maguro",
    "jp": "おみぐるしいところを…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:5",
    "speaker": "maguro",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:6",
    "speaker": "maguro",
    "jp": "反省しているようにみえない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:7",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:8",
    "speaker": "maguro",
    "jp": "目が死んだ魚のようだって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:9",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:10",
    "speaker": "maguro",
    "jp": "そういえば[n]全体的にマグロっぽい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:11",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:12",
    "speaker": "maguro",
    "jp": "気のせい気のせい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:13",
    "speaker": "maguro",
    "jp": "ニコッ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:14",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:15",
    "speaker": "maguro",
    "jp": "子供がこわがるから笑うな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:16",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a02:17",
    "speaker": "maguro",
    "jp": "どないせいっちゅーねん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

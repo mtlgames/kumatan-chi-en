@@ -4,151 +4,176 @@
    "id": "eve_magu_a05:0",
    "kind": "title",
    "jp": "これがねらいです",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a05:1",
    "speaker": "maguro",
    "jp": "おばんです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:2",
    "speaker": "maguro",
    "jp": "まぐろうです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:3",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:4",
    "speaker": "maguro",
    "jp": "見ているの昼か朝かも[n]しれないからヤメロ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:5",
    "speaker": "maguro",
    "jp": "いいじゃん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:6",
    "speaker": "maguro",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:7",
    "speaker": "maguro",
    "jp": "お前のコーナーつまらない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:8",
    "speaker": "maguro",
    "jp": "たしかに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:9",
    "speaker": "maguro",
    "jp": "なんで　こんなコーナーが[n]あるんでしょうかね？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:10",
    "speaker": "maguro",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:11",
    "speaker": "maguro",
    "jp": "くまたんのむかしの話を[n]するため！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:12",
    "speaker": "maguro",
    "jp": "そうだったんですか！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:13",
    "speaker": "maguro",
    "jp": "お～　ちっとも知らなかった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:14",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:15",
    "speaker": "maguro",
    "jp": "うそです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:16",
    "speaker": "maguro",
    "jp": "知ってました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:17",
    "speaker": "maguro",
    "jp": "くまたんはですねぇ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:18",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:19",
    "speaker": "maguro",
    "jp": "もう　尺がたらない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:20",
    "speaker": "maguro",
    "jp": "ざんねんざんねん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:21",
    "speaker": "maguro",
    "jp": "ギョギョ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:22",
    "speaker": "maguro",
    "jp": "お前の前フリのせいだ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:23",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a05:24",
    "speaker": "maguro",
    "jp": "ねらいどおりですよっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

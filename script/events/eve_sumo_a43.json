@@ -4,13 +4,15 @@
    "id": "eve_sumo_a43:0",
    "speaker": "sumomo",
    "jp": "え？　いつ帰って[n]るのかって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a43:1",
    "speaker": "sumomo",
    "jp": "それはヒミツだよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

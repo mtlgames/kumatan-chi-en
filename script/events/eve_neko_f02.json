@@ -4,83 +4,96 @@
    "id": "eve_neko_f02:0",
    "kind": "title",
    "jp": "おねえさんはどこ？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_f02:1",
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "お…降りれないにゃ～[n]こわいにゃ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:2",
    "speaker": "kumatan",
    "jp": "なにやってるの？ねこくん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:3",
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "木のぼりしたら[n]おりれなくなったんだよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:4",
    "speaker": "kumatan",
    "jp": "ぷっ　ダサいなぁねこくんは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:5",
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "なんとでも言え！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:6",
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "はしごでも何でもいいから[n]助けれくれよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:7",
    "speaker": "kumatan",
    "jp": "うーんどうしようかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:8",
    "speaker": "kumatan",
    "jp": "あっ！　ビキニすがたの[n]とらのおねえさんだ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:9",
    "speaker": "nekokun",
    "jp": "おねえさん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:10",
    "speaker": "nekokun",
    "jp": "えっ！？どこどこ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f02:12",
    "speaker": "nekokun",
    "jp": "どこ～っ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

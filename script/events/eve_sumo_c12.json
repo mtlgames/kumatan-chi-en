@@ -4,49 +4,57 @@
    "id": "eve_sumo_c12:0",
    "speaker": "sumomo",
    "jp": "お風呂について[n]ききたいんですね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:1",
    "speaker": "sumomo",
    "jp": "お風呂は売店で[n]温泉チケットを[n]購入してください",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:2",
    "speaker": "sumomo",
    "jp": "購入した時点で[n]チケットを",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:3",
    "speaker": "sumomo",
    "jp": "使用したことに[n]なります",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:4",
    "speaker": "sumomo",
    "jp": "お風呂には　他の[n]動物達が入っている[n]ことがあります",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:5",
    "speaker": "sumomo",
    "jp": "彼らはくまたんの[n]現在の状況を[n]教えてくれます",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:6",
    "speaker": "sumomo",
    "jp": "くまたんを育てる[n]さいの　サンコウに[n]してくださいね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c12:7",
    "speaker": "sumomo",
    "jp": "説明は以上です♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

@@ -4,157 +4,183 @@
    "id": "eve_magu_a01:0",
    "kind": "title",
    "jp": "まぐろうで～す",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a01:1",
    "speaker": "maguro",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:2",
    "speaker": "maguro",
    "jp": "なーに　話そうかな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:3",
    "speaker": "maguro",
    "jp": "くまたんとの[n]思い出かぁ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:4",
    "speaker": "maguro",
    "jp": "い～っぱいありすぎて[n]どれから…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:5",
    "speaker": "maguro",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:6",
    "speaker": "maguro",
    "jp": "はじまってる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:7",
    "speaker": "maguro",
    "jp": "うおっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:8",
    "speaker": "maguro",
    "jp": "ホントウだ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:9",
    "speaker": "maguro",
    "jp": "ゴホン…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:10",
    "speaker": "maguro",
    "jp": "えー[n]こんにちは～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:11",
    "speaker": "maguro",
    "jp": "おんぼろ動物園のクマ係",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:12",
    "speaker": "maguro",
    "jp": "しいく員のまぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:13",
    "speaker": "maguro",
    "jp": "あなたの前に[n]くまたんを育てていました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:14",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:15",
    "speaker": "maguro",
    "jp": "スンマセン",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:16",
    "speaker": "maguro",
    "jp": "はなすこと[n]まだ決まってないんだよね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:17",
    "speaker": "maguro",
    "jp": "というわけで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:18",
    "speaker": "maguro",
    "jp": "さいなら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:19",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:20",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:21",
    "speaker": "maguro",
    "jp": "ああー[n]びっくりした～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:22",
    "speaker": "maguro",
    "jp": "まさか[n]ビデオまわしてるとはなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:23",
    "speaker": "maguro",
    "jp": "ギョギョ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:24",
    "speaker": "maguro",
    "jp": "まだとってる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a01:25",
    "speaker": "maguro",
    "jp": "消してくださいよっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

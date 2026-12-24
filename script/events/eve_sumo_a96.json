@@ -4,19 +4,22 @@
    "id": "eve_sumo_a96:0",
    "speaker": "sumomo",
    "jp": "たまにマナーの悪い[n]お客さんがいて",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a96:1",
    "speaker": "sumomo",
    "jp": "園内のさくを[n]のりこえちゃうの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a96:2",
    "speaker": "sumomo",
    "jp": "こまっちゃうよね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

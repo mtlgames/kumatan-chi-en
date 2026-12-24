@@ -4,181 +4,211 @@
    "id": "eve_ushi_b03:0",
    "kind": "title",
    "jp": "誘われたけど・・・",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_b03:1",
    "speaker": "kumatan",
    "jp": "くまのく～は",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:2",
    "speaker": "kumatan",
    "jp": "くるしいの　く～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:3",
    "speaker": "kumatan",
    "jp": "くまのま～は",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:4",
    "speaker": "kumatan",
    "jp": "まけいぬの　ま～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:5",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:6",
    "speaker": "ushi",
    "jp": "くまたん　どうしたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:7",
    "speaker": "kumatan",
    "jp": "じんせいって[n]がんばったヒトのまけ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:8",
    "speaker": "kumatan",
    "jp": "ほそくみじかくが[n]いちばんいいの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:9",
    "speaker": "ushi",
    "jp": "くまたん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:10",
    "speaker": "ushi",
    "jp": "お姉さんはかなしいかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:11",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:12",
    "speaker": "ushi",
    "jp": "くまたんは　もっと[n]やる気のある子かと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:13",
    "speaker": "ushi",
    "jp": "思っていたわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:14",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:15",
    "speaker": "ushi",
    "jp": "でも　だいじょうぶ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:16",
    "speaker": "ushi",
    "jp": "そんな　くまたんに[n]イイことを教えてあげる～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:17",
    "speaker": "kumatan",
    "jp": "お姉さん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:18",
    "speaker": "ushi",
    "jp": "イイ集いがあるの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:19",
    "speaker": "kumatan",
    "jp": "く…くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:20",
    "speaker": "ushi",
    "jp": "モーモー星には　悪のそんざい[n]バルバドをたおした～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:21",
    "speaker": "ushi",
    "jp": "せいなるニューニューさまが[n]おられるの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:22",
    "speaker": "ushi",
    "jp": "その方からの力を　みんなで[n]分け合う集いなんだけど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:23",
    "speaker": "kumatan",
    "jp": "く…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:24",
    "speaker": "ushi",
    "jp": "あした　ちょうど行われるのよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:25",
    "speaker": "ushi",
    "jp": "くまたんも　いっしょに来ない～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:26",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:27",
    "speaker": "ushi",
    "jp": "やる気がみなぎるわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:28",
    "speaker": "kumatan",
    "jp": "く…くまたん　やるきでてきた！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_b03:29",
    "speaker": "kumatan",
    "jp": "いまちょうど[n]やるきでてきたなーっ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

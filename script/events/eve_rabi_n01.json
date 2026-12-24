@@ -4,127 +4,148 @@
    "id": "eve_rabi_n01:0",
    "kind": "title",
    "jp": "長いほどいいのです",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_n01:1",
    "speaker": "kumatan",
    "jp": "らびたん　らびたん　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:2",
    "speaker": "rabitan",
    "jp": "あらくまたん[n]なんですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:3",
    "speaker": "kumatan",
    "jp": "ウサギって[n]めがわるいんだよね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:4",
    "speaker": "rabitan",
    "jp": "ずいぶんいきなりですわねえ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:5",
    "speaker": "rabitan",
    "jp": "まあそうですわね[n]たしかに良くはないですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:6",
    "speaker": "rabitan",
    "jp": "でも耳はとても良いんですのよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:7",
    "speaker": "kumatan",
    "jp": "そっか～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:8",
    "speaker": "kumatan",
    "jp": "みみがながいのは[n]そのためなんだね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:9",
    "speaker": "rabitan",
    "jp": "そうですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:10",
    "speaker": "rabitan",
    "jp": "くまたんも耳を長くしたら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:11",
    "speaker": "rabitan",
    "jp": "もっとよく聞こえるように[n]なりますわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:12",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:13",
    "speaker": "kumatan",
    "jp": "でもどうやるくま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:14",
    "speaker": "rabitan",
    "jp": "力ずくにきまってますわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:15",
    "speaker": "rabitan",
    "jp": "ロープでしばって[n]引っ張れば…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:16",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:17",
    "speaker": "rabitan",
    "jp": "うーん　それとも",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:18",
    "speaker": "rabitan",
    "jp": "耳が伸びる呪いを[n]かけるほうがいいかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:19",
    "speaker": "kumatan",
    "jp": "うわーん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_n01:20",
    "speaker": "kumatan",
    "jp": "どっちもおことわりくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

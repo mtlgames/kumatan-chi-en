@@ -4,49 +4,57 @@
    "id": "eve_sumo_b22:0",
    "speaker": "sumomo",
    "jp": "ねえねえ聞いてよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:1",
    "speaker": "sumomo",
    "jp": "くまたんのおんぼろ[n]動物園のしいくいん[n]さんって…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:2",
    "speaker": "sumomo",
    "jp": "わたしに[n]ラブレターくれた人[n]らしいのよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:3",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:4",
    "speaker": "sumomo",
    "jp": "へ？[n]やさしそうな人[n]だったろって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:5",
    "speaker": "sumomo",
    "jp": "どうかなぁ…[n]あやしい人[n]だったような…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:6",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b22:7",
    "speaker": "sumomo",
    "jp": "やっぱり[n]あなたの知り合い？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

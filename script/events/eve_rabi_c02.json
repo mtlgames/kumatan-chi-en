@@ -4,91 +4,106 @@
    "id": "eve_rabi_c02:0",
    "kind": "title",
    "jp": "らびたんの部屋",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_c02:1",
    "speaker": "kumatan",
    "jp": "らびたんの へやって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:2",
    "speaker": "kumatan",
    "jp": "ちょっとマニアだよね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:3",
    "speaker": "rabitan",
    "jp": "なっ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:4",
    "speaker": "rabitan",
    "jp": "聞きずてなりませんわっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:5",
    "speaker": "rabitan",
    "jp": "てっかいを要求しますわっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:6",
    "speaker": "kumatan",
    "jp": "センスうたがう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:7",
    "speaker": "rabitan",
    "jp": "まあっ[n]こんなにラブリーで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:8",
    "speaker": "rabitan",
    "jp": "ごうかな部屋は[n]そうそうないですわよ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:9",
    "speaker": "kumatan",
    "jp": "でも　そのでっかいニンギョウは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:10",
    "speaker": "kumatan",
    "jp": "かわいくないと　おもうけど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:11",
    "speaker": "rabitan",
    "jp": "むきーっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:12",
    "speaker": "rabitan",
    "jp": "大モッコス様の悪口は[n]ゆるしませんことよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:14",
    "speaker": "kumatan",
    "jp": "そのなまえも[n]どうかとおもうクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

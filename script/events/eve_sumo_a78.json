@@ -4,19 +4,22 @@
    "id": "eve_sumo_a78:0",
    "speaker": "sumomo",
    "jp": "最近　雨が[n]ふらないなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a78:1",
    "speaker": "sumomo",
    "jp": "雨の日はホント[n]ひまになるから",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a78:2",
    "speaker": "sumomo",
    "jp": "いやなんだけどね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

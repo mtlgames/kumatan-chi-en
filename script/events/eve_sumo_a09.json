@@ -4,37 +4,43 @@
    "id": "eve_sumo_a09:0",
    "speaker": "sumomo",
    "jp": "ああ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a09:1",
    "speaker": "sumomo",
    "jp": "もしかしてサボリ？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a09:2",
    "speaker": "sumomo",
    "jp": "いっけないんだ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a09:3",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a09:4",
    "speaker": "sumomo",
    "jp": "うそよ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a09:5",
    "speaker": "sumomo",
    "jp": "言ってみただけ[n]だからね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

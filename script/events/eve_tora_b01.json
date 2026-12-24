@@ -4,163 +4,190 @@
    "id": "eve_tora_b01:0",
    "kind": "title",
    "jp": "だるだるな日",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_b01:1",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:2",
    "speaker": "tora",
    "jp": "くまたん…どないしたんや？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:3",
    "speaker": "kumatan",
    "jp": "からだがおもい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:4",
    "speaker": "tora",
    "jp": "かぜか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:5",
    "speaker": "tora",
    "jp": "ねていた方がええんちゃう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:6",
    "speaker": "kumatan",
    "jp": "よくねてるくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:7",
    "speaker": "kumatan",
    "jp": "だけど　つかれるの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:8",
    "speaker": "tora",
    "jp": "ホームシック…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:9",
    "speaker": "tora",
    "jp": "かもしれへんなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:10",
    "speaker": "kumatan",
    "jp": "ホームシック？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:11",
    "speaker": "tora",
    "jp": "そうや！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:12",
    "speaker": "tora",
    "jp": "前の動物園にかえりたいとか[n]そういうもんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:14",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:15",
    "speaker": "kumatan",
    "jp": "まぐろうさん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:16",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:17",
    "speaker": "kumatan",
    "jp": "まぐろうさんに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:18",
    "speaker": "kumatan",
    "jp": "あいたいな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:19",
    "speaker": "tora",
    "jp": "くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:20",
    "speaker": "kumatan",
    "jp": "それはそれとして",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:21",
    "speaker": "tora",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:22",
    "speaker": "kumatan",
    "jp": "ひぞうのハチミツなめてくる～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:23",
    "speaker": "tora",
    "jp": "きりかえ早っ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:24",
    "speaker": "kumatan",
    "jp": "おなか　すいたくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:25",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_b01:26",
    "speaker": "tora",
    "jp": "しいく員さん[n]かまってくれるとええね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

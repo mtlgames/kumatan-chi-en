@@ -4,181 +4,211 @@
    "id": "eve_sumo_c05:0",
    "speaker": "sumomo",
    "jp": "くまたんの[n]気持ちについて[n]ききたいんですね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:1",
    "speaker": "sumomo",
    "jp": "くまたんには全部で[n]７つの気分があるの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:2",
    "speaker": "sumomo",
    "jp": "「たのしい」は[n]普通のくまたんです",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:3",
    "speaker": "sumomo",
    "jp": "「うれしい」は[n]やる気が上がって[n]とてもいい気分",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:4",
    "speaker": "sumomo",
    "jp": "「かなしい」や[n]「いかり」はやる気[n]がダウンします",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:5",
    "speaker": "sumomo",
    "jp": "この３つの気分は[n]１５分～３０分[n]くらいで戻るけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:6",
    "speaker": "sumomo",
    "jp": "早く気分を変えたい[n]場合は",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:7",
    "speaker": "sumomo",
    "jp": "なでなでやデコピン[n]でチョッカイを出し[n]てみましょう",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:8",
    "speaker": "sumomo",
    "jp": "１回ではムリでも[n]何度かチョッカイを[n]出すと",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:9",
    "speaker": "sumomo",
    "jp": "くまたんの気分が[n]変化するかもしれま[n]せん",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:10",
    "speaker": "sumomo",
    "jp": "「やるきなし」は[n]くまたんがお腹ぺこ[n]ぺこな状態なので",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:11",
    "speaker": "sumomo",
    "jp": "しっかりごはんを[n]あげれば大丈夫です",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:12",
    "speaker": "sumomo",
    "jp": "注意しないといけな[n]いのは…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:13",
    "speaker": "sumomo",
    "jp": "「どんぞこ」と[n]「なまいき」です！",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:14",
    "speaker": "sumomo",
    "jp": "くまたんは[n]ちゃんとお世話して[n]もらえなかったり",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:15",
    "speaker": "sumomo",
    "jp": "ショーで何度も失敗[n]すると　どんどんフ[n]コウになっちゃうの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:16",
    "speaker": "sumomo",
    "jp": "これが「どんぞこ」[n]状態です",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:17",
    "speaker": "sumomo",
    "jp": "「どんぞこ」をなお[n]すにはくまたんを[n]シアワセにするの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:18",
    "speaker": "sumomo",
    "jp": "好物のハチミツや[n]シャケやステーキを[n]食べさせたり",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:19",
    "speaker": "sumomo",
    "jp": "なでてあげるのも[n]効果があるから[n]あきらめないでね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:20",
    "speaker": "sumomo",
    "jp": "「なまいき」は[n]「どんぞこ」の[n]逆パターンで…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:21",
    "speaker": "sumomo",
    "jp": "くまたんを[n]甘やかしすぎると[n]なっちゃいます",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:22",
    "speaker": "sumomo",
    "jp": "そうなった場合は[n]くまたんから食事を[n]取り上げたり",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:23",
    "speaker": "sumomo",
    "jp": "デコピンでキビシク[n]しつけるといい[n]みたい",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:24",
    "speaker": "sumomo",
    "jp": "フコウすぎても[n]シアワセすぎても[n]ダメになるって",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:25",
    "speaker": "sumomo",
    "jp": "なんだか考えさせら[n]れるよね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:26",
    "speaker": "sumomo",
    "jp": "そうそう…[n]トクテイの条件で",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:27",
    "speaker": "sumomo",
    "jp": "いかり状態でもくま[n]たんがやる気をだす[n]ことがあるみたい",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:28",
    "speaker": "sumomo",
    "jp": "…ハンコツセイシン[n]って大事よね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_c05:29",
    "speaker": "sumomo",
    "jp": "説明は以上です♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

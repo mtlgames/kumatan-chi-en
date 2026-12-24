@@ -4,151 +4,176 @@
    "id": "eve_tora_l01:0",
    "kind": "title",
    "jp": "セレブになる！！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_l01:1",
    "speaker": "tora",
    "jp": "おお？[n]どないしたんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:2",
    "speaker": "tora",
    "jp": "しかめっつら　して？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:3",
    "speaker": "kumatan",
    "jp": "くまたん　しかめっつらなんか[n]してないですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:4",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:5",
    "speaker": "tora",
    "jp": "なんや…[n]らびたんゴッコかいな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:6",
    "speaker": "tora",
    "jp": "くまたんも[n]へんな遊びしよるな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:7",
    "speaker": "kumatan",
    "jp": "おねえさん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:8",
    "speaker": "tora",
    "jp": "うわっ！？[n]なになに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:9",
    "speaker": "kumatan",
    "jp": "くまたんは　これから[n]セレブとしていきます！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:10",
    "speaker": "tora",
    "jp": "セ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:11",
    "speaker": "tora",
    "jp": "セレブ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:12",
    "speaker": "kumatan",
    "jp": "そうくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:13",
    "speaker": "kumatan",
    "jp": "くまたんは　いま[n]ノリにのってるの！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:14",
    "speaker": "kumatan",
    "jp": "いままでとは[n]いきかたがちがうの！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:15",
    "speaker": "tora",
    "jp": "くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:16",
    "speaker": "tora",
    "jp": "それはちがうで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:17",
    "speaker": "kumatan",
    "jp": "ちがわないよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:18",
    "speaker": "kumatan",
    "jp": "そうしないと[n]いつまでたっても　",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:19",
    "speaker": "kumatan",
    "jp": "おねえさんには[n]ちかづけないんだよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:20",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:21",
    "speaker": "tora",
    "jp": "くまたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:22",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:23",
    "speaker": "tora",
    "jp": "すこし　あたまを冷やし…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_l01:24",
    "speaker": "kumatan",
    "jp": "くまたんは　まちがってないよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

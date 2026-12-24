@@ -34,7 +34,12 @@ function D.tree()  -- {address = class}: the scene task and all under it (first 
   return out
 end
 
-function D.find(class)  -- address of a live task of that class, or nil
+function D.text(w, k)  -- address of the text of window w, number k: inside it, or in engine.py's BUFFERS on our builds
+  if memory.readdword(0x2005648) == 0x218E720 then return w + 0x70 end
+  return 0x218E800 + 256 * k
+end
+
+function D.find(class) -- address of a live task of that class, or nil
   for a, v in pairs(D.tree()) do if v == class then return a end end
 end
 

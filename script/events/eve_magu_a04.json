@@ -4,127 +4,148 @@
    "id": "eve_magu_a04:0",
    "kind": "title",
    "jp": "聞いてません",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a04:1",
    "speaker": "maguro",
    "jp": "くまたん　どうしているかなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:2",
    "speaker": "maguro",
    "jp": "あ…[n]どもども",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:3",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:4",
    "speaker": "maguro",
    "jp": "ちなみに[n]お嫁さんぼしゅう中です！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:5",
    "speaker": "maguro",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:6",
    "speaker": "maguro",
    "jp": "かってに広告するな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:7",
    "speaker": "maguro",
    "jp": "いいじゃん…[n]ちょっとぐらい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:8",
    "speaker": "maguro",
    "jp": "どんな人が好みかって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:9",
    "speaker": "maguro",
    "jp": "あれれ？[n]気になる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:10",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:11",
    "speaker": "maguro",
    "jp": "はやく言え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:12",
    "speaker": "maguro",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:13",
    "speaker": "maguro",
    "jp": "せっかちだなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:14",
    "speaker": "maguro",
    "jp": "あ…[n]はいはい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:15",
    "speaker": "maguro",
    "jp": "ん～っとですねぇ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:16",
    "speaker": "maguro",
    "jp": "ブリっぽい人がいいです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:17",
    "speaker": "maguro",
    "jp": "脂もいっぱいのっている感じで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:18",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:19",
    "speaker": "maguro",
    "jp": "わかりにくい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a04:20",
    "speaker": "maguro",
    "jp": "言葉で説明するのって[n]むずかしいですね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

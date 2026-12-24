@@ -4,97 +4,113 @@
    "id": "eve_magu_a15:0",
    "kind": "title",
    "jp": "においがたまらんです",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a15:1",
    "speaker": "maguro",
    "jp": "ども！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:2",
    "speaker": "maguro",
    "jp": "まぐろうです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:3",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:4",
    "speaker": "maguro",
    "jp": "今日は元気？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:5",
    "speaker": "maguro",
    "jp": "うだうだ考えるのはやめました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:6",
    "speaker": "maguro",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:7",
    "speaker": "maguro",
    "jp": "くまたん以外に好かれる動物？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:8",
    "speaker": "maguro",
    "jp": "そうですねぇ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:9",
    "speaker": "maguro",
    "jp": "しいていえば　ネコですかね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:10",
    "speaker": "maguro",
    "jp": "なぜか　ボクのあとを[n]ついて歩くんですよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:11",
    "speaker": "maguro",
    "jp": "かわいいですね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:12",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:13",
    "speaker": "maguro",
    "jp": "好かれるのイミがちがう？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:14",
    "speaker": "maguro",
    "jp": "はっはっはっは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a15:15",
    "speaker": "maguro",
    "jp": "イミがわかりませんね！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

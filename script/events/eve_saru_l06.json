@@ -4,37 +4,43 @@
    "id": "eve_saru_l06:0",
    "kind": "title",
    "jp": "持ちネタなんですね",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_l06:1",
    "speaker": "saruji",
    "jp": "ゴフッ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l06:2",
    "speaker": "saruji",
    "jp": "持病のコプルニコス症候群が[n]発症したようじゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l06:3",
    "speaker": "saruji",
    "jp": "体内の活力が失われて次第に…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l06:4",
    "speaker": "kumatan",
    "jp": "それは　まえにやったでしょ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l06:5",
    "speaker": "saruji",
    "jp": "…そうじゃったかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

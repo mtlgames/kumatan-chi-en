@@ -4,19 +4,22 @@
    "id": "eve_sumo_b24:0",
    "speaker": "sumomo",
    "jp": "く～まくまくま",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b24:1",
    "speaker": "sumomo",
    "jp": "え？　この歌？[n]くまたんが[n]歌ってたの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b24:2",
    "speaker": "sumomo",
    "jp": "かわいいよね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

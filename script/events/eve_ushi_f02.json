@@ -4,73 +4,85 @@
    "id": "eve_ushi_f02:0",
    "kind": "title",
    "jp": "一歩間違うとキケン",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_f02:1",
    "speaker": "kumatan",
    "jp": "ジロジロ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:2",
    "speaker": "ushi",
    "jp": "な　なにかな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:3",
    "speaker": "kumatan",
    "jp": "うう～ん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:4",
    "speaker": "kumatan",
    "jp": "うしのおねえさんは[n]ナイスバディーだね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:5",
    "speaker": "ushi",
    "jp": "やだ[n]くまたんはずかしいわ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:6",
    "speaker": "kumatan",
    "jp": "くまたんも[n]おねえさんみたいになりたい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:7",
    "speaker": "kumatan",
    "jp": "どうしたら　そんなに[n]ボインボインになれるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:8",
    "speaker": "ushi",
    "jp": "そうね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:9",
    "speaker": "ushi",
    "jp": "毎日　ギュウニュウを[n]飲むといいわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:10",
    "speaker": "kumatan",
    "jp": "そりゃ　せっとくりょくある[n]…っていうか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f02:11",
    "speaker": "kumatan",
    "jp": "じきゅうじそく！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

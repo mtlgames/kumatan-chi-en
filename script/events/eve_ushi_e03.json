@@ -4,67 +4,78 @@
    "id": "eve_ushi_e03:0",
    "kind": "title",
    "jp": "ちがいますって",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_e03:1",
    "speaker": "ushi",
    "jp": "くまたん　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:2",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:3",
    "speaker": "ushi",
    "jp": "くまって…いぬ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:5",
    "speaker": "kumatan",
    "jp": "くまは　くまです…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:6",
    "speaker": "ushi",
    "jp": "あらあらまあまあ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:7",
    "speaker": "ushi",
    "jp": "くまたんは　太った犬だと[n]思っていたかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:8",
    "speaker": "ushi",
    "jp": "ごめんなさいね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:9",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:10",
    "speaker": "kumatan",
    "jp": "なにげにヒドイこと[n]いうヒトだな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

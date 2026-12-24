@@ -4,138 +4,160 @@
    "id": "eve_furo_a03:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_a03:1",
    "speaker": "rabitan",
    "jp": "ふぅ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:2",
    "speaker": "rabitan",
    "jp": "生きかえりますわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:4",
    "speaker": "rabitan",
    "jp": "あら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:5",
    "speaker": "rabitan",
    "jp": "わすれるところでしたわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:6",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:7",
    "speaker": "rabitan",
    "jp": "くまたんの人気度のことですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:8",
    "speaker": "kumatan",
    "jp": "どんなヒョウカなんだろ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:9",
    "speaker": "kumatan",
    "jp": "きになるクマ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:10",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:11",
    "speaker": "rabitan",
    "kind": "variant 1",
    "jp": "大人気みたいですわ[n]よかったですわね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:12",
    "speaker": "rabitan",
    "kind": "variant 2",
    "jp": "注目されているようですわ[n]あまり目立たないでくださる？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:13",
    "speaker": "rabitan",
    "kind": "variant 3",
    "jp": "う～ん[n]まあ悪くはないみたいですわね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:14",
    "speaker": "rabitan",
    "kind": "variant 4",
    "jp": "ちょっとよろしくないですわね[n]がんばってくださいな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:15",
    "speaker": "rabitan",
    "kind": "variant 5",
    "jp": "やっぱりくまたんは[n]知らないほうがいいですわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:18",
    "speaker": "rabitan",
    "jp": "おほほほ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:19",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:20",
    "speaker": "rabitan",
    "jp": "そろそろあがりましょうか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_a03:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

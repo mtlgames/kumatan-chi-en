@@ -4,25 +4,29 @@
    "id": "eve_sumo_a49:0",
    "speaker": "sumomo",
    "jp": "ここってちょっと[n]変わったものも[n]売ってるでしょ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a49:1",
    "speaker": "sumomo",
    "jp": "いろんな家具とか[n]食べ物とか",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a49:2",
    "speaker": "sumomo",
    "jp": "なんでかって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a49:3",
    "speaker": "sumomo",
    "jp": "園長さんのシュミよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

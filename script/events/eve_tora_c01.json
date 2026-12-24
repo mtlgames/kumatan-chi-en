@@ -4,193 +4,225 @@
    "id": "eve_tora_c01:0",
    "kind": "title",
    "jp": "ちゃうねんって！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_c01:1",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:2",
    "speaker": "tora",
    "jp": "きいたで　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:3",
    "speaker": "tora",
    "jp": "さいきん　おきゃくさんに[n]アピールしてへんねんって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:4",
    "speaker": "kumatan",
    "jp": "かんけいないくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:5",
    "speaker": "tora",
    "jp": "くまたん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:6",
    "speaker": "kumatan",
    "jp": "どうせ　みんなくまたんのこと[n]キライくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:7",
    "speaker": "tora",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:8",
    "speaker": "kumatan",
    "jp": "ひっく…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:9",
    "speaker": "tora",
    "jp": "くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:10",
    "speaker": "kumatan",
    "jp": "ふえええ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:11",
    "speaker": "tora",
    "jp": "な　ないたらアカン",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:12",
    "speaker": "tora",
    "jp": "うちは…好きや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:13",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:14",
    "speaker": "tora",
    "jp": "はじめて　くまたん見たときから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:15",
    "speaker": "tora",
    "jp": "かわいいっておもってたんよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:16",
    "speaker": "kumatan",
    "jp": "く　くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:17",
    "speaker": "tora",
    "jp": "くまたんのためなら　命はれる！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:18",
    "speaker": "kumatan",
    "jp": "お　おねえさん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:19",
    "speaker": "kumatan",
    "jp": "おねえさんは[n]メスにもきょうみがあるヒト？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:20",
    "speaker": "tora",
    "jp": "へ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:21",
    "speaker": "kumatan",
    "jp": "きもちは[n]とってもうれしいくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:22",
    "speaker": "kumatan",
    "jp": "だけど　くまたんは[n]そっちのシュミは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:23",
    "speaker": "tora",
    "jp": "ちゃ　ちゃうで！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:24",
    "speaker": "tora",
    "jp": "そんなんちゃうで～！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:25",
    "speaker": "kumatan",
    "jp": "だいじょうぶくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:26",
    "speaker": "kumatan",
    "jp": "だれにも　いわないくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:27",
    "speaker": "tora",
    "jp": "ちゃう　ちゃうねんって～！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:28",
    "speaker": "kumatan",
    "jp": "じゃ　じゃあくまたんはコレで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:29",
    "speaker": "tora",
    "jp": "ち　ちがうんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:30",
    "speaker": "tora",
    "jp": "つーか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c01:31",
    "speaker": "tora",
    "jp": "なんで　うちが泣いてんねんやろ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

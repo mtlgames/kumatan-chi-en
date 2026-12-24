@@ -4,91 +4,106 @@
    "id": "eve_neko_m02:0",
    "kind": "title",
    "jp": "だめかもしれん・・・",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_m02:1",
    "speaker": "kumatan",
    "jp": "すごくひまだな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:2",
    "speaker": "nekokun",
    "jp": "ひまだったら[n]芸のレンシュウしろよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:3",
    "speaker": "kumatan",
    "jp": "ええー[n]めんどくさ～い",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:4",
    "speaker": "nekokun",
    "jp": "お前さぁ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:5",
    "speaker": "nekokun",
    "jp": "ちょっとだらけすぎてねぇ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:6",
    "speaker": "kumatan",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:7",
    "speaker": "kumatan",
    "jp": "そうなのかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:8",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:9",
    "speaker": "nekokun",
    "jp": "ん…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:10",
    "speaker": "kumatan",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:11",
    "speaker": "nekokun",
    "jp": "かんがえてみたら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:12",
    "speaker": "nekokun",
    "jp": "おれさまが　な～んで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:13",
    "speaker": "nekokun",
    "jp": "くまたんの[n]心配しないといけないのかと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_m02:14",
    "speaker": "kumatan",
    "jp": "ねこたん…[n]つめたい！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

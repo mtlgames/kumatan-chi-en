@@ -4,25 +4,29 @@
    "id": "eve_sumo_a57:0",
    "speaker": "sumomo",
    "jp": "ちょっと歯が[n]いたいかも",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a57:1",
    "speaker": "sumomo",
    "jp": "虫歯かなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a57:2",
    "speaker": "sumomo",
    "jp": "歯医者？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a57:3",
    "speaker": "sumomo",
    "jp": "うーん[n]だ　大丈夫よ[n]これくらい…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

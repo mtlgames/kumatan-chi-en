@@ -4,109 +4,127 @@
    "id": "eve_saru_b02:0",
    "kind": "title",
    "jp": "すべった？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_b02:1",
    "speaker": "kumatan",
    "jp": "いいテンキだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:2",
    "speaker": "saruji",
    "jp": "そうじゃな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:3",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:4",
    "speaker": "kumatan",
    "jp": "だけど[n]くまたんのココロは　アメ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:5",
    "speaker": "saruji",
    "jp": "うむむむ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:6",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:7",
    "speaker": "saruji",
    "jp": "ここは　ワシが[n]なんとかしてやらんとのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:8",
    "speaker": "saruji",
    "jp": "くまたん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:9",
    "speaker": "kumatan",
    "jp": "くま～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:10",
    "speaker": "saruji",
    "jp": "いっしょに[n]トゥギャ　ザル　しようぜぃ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:12",
    "speaker": "kumatan",
    "jp": "つまらん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:13",
    "speaker": "saruji",
    "jp": "！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:14",
    "speaker": "kumatan",
    "jp": "かえる…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:15",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:16",
    "speaker": "saruji",
    "jp": "女の子一人笑わせられんとは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_b02:17",
    "speaker": "saruji",
    "jp": "ワシの時代は終わったかの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

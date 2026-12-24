@@ -4,37 +4,43 @@
    "id": "eve_sumo_a20:0",
    "speaker": "sumomo",
    "jp": "えっ　なに？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a20:1",
    "speaker": "sumomo",
    "jp": "よくしゃべるって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a20:2",
    "speaker": "sumomo",
    "jp": "しゃべらないほうが[n]おしとやかに[n]見えるって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a20:3",
    "speaker": "sumomo",
    "jp": "じゃあ明日から…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a20:4",
    "speaker": "sumomo",
    "jp": "…て　ムリムリ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a20:5",
    "speaker": "sumomo",
    "jp": "わたし[n]おしゃべりだもんね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

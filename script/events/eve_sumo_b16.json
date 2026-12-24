@@ -4,49 +4,57 @@
    "id": "eve_sumo_b16:0",
    "speaker": "sumomo",
    "jp": "この前　たのまれて[n]牧場に牛乳を取りに[n]行ったんだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:1",
    "speaker": "sumomo",
    "jp": "へんな光景を[n]みちゃったの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:2",
    "speaker": "sumomo",
    "jp": "おどろかないでね？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:3",
    "speaker": "sumomo",
    "jp": "ウシが牧草に[n]モンヨウみたいな絵[n]を描いていたんだ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:4",
    "speaker": "sumomo",
    "jp": "それもい～っぱい…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:5",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:6",
    "speaker": "sumomo",
    "jp": "ミステリー[n]サークル？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b16:7",
    "speaker": "sumomo",
    "jp": "そうそう！[n]そんな感じ！",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

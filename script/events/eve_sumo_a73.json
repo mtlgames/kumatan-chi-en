@@ -4,31 +4,36 @@
    "id": "eve_sumo_a73:0",
    "speaker": "sumomo",
    "jp": "店にお花を[n]かざりたいんだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a73:1",
    "speaker": "sumomo",
    "jp": "なにがいいと思う？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a73:2",
    "speaker": "sumomo",
    "jp": "わたしは[n]ひまわりとか",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a73:3",
    "speaker": "sumomo",
    "jp": "チューリップが[n]すきだなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a73:4",
    "speaker": "sumomo",
    "jp": "でもたまに[n]ハチがとんで[n]くるのよね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

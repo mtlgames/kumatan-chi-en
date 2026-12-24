@@ -4,151 +4,176 @@
    "id": "eve_tora_m02:0",
    "kind": "title",
    "jp": "おきろ～！！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_m02:1",
    "speaker": "kumatan",
    "jp": "ぐー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:2",
    "speaker": "tora",
    "jp": "くまたん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:3",
    "speaker": "kumatan",
    "jp": "わわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:4",
    "speaker": "kumatan",
    "jp": "なんだ　おねえさんか～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:5",
    "speaker": "tora",
    "jp": "おねえさんかやあらへん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:6",
    "speaker": "tora",
    "jp": "ぬけきっとるで！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:7",
    "speaker": "kumatan",
    "jp": "えへへ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:8",
    "speaker": "tora",
    "jp": "なにしとんねん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:9",
    "speaker": "kumatan",
    "jp": "えーっとね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:10",
    "speaker": "kumatan",
    "jp": "たったまま　ねるレンシュウだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:11",
    "speaker": "tora",
    "jp": "たった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:12",
    "speaker": "kumatan",
    "jp": "おきているように[n]みせかけて　ねる…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:13",
    "speaker": "kumatan",
    "jp": "あたらしい　げい　なんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:14",
    "speaker": "tora",
    "jp": "くまたん！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:15",
    "speaker": "kumatan",
    "jp": "わわ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:16",
    "speaker": "tora",
    "jp": "ウデを大きく横にふる！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:17",
    "speaker": "kumatan",
    "jp": "は…はい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:18",
    "speaker": "tora",
    "jp": "せのび！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:19",
    "speaker": "kumatan",
    "jp": "んー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:20",
    "speaker": "tora",
    "jp": "め～さめたか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:21",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:22",
    "speaker": "kumatan",
    "jp": "いちおう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:23",
    "speaker": "tora",
    "jp": "そのちょうしで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_m02:24",
    "speaker": "tora",
    "jp": "ふぬけたココロも[n]覚まさしたるわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

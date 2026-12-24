@@ -4,103 +4,120 @@
    "id": "eve_magu_a08:0",
    "kind": "title",
    "jp": "激安おんぼろ食堂",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a08:1",
    "speaker": "maguro",
    "jp": "どもども",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:2",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:3",
    "speaker": "maguro",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:4",
    "speaker": "maguro",
    "jp": "あいさつに　ひねりがない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:5",
    "speaker": "maguro",
    "jp": "ほっといてよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:6",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:7",
    "speaker": "maguro",
    "jp": "そういえばですね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:8",
    "speaker": "maguro",
    "jp": "きのう　わが[n]おんぼろ動物園の中にある",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:9",
    "speaker": "maguro",
    "jp": "食堂で[n]カレーを食べたのですが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:10",
    "speaker": "maguro",
    "jp": "中の具が　たくあんだけでした",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:11",
    "speaker": "maguro",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:12",
    "speaker": "maguro",
    "jp": "具が入っているだけでも[n]マシですって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:13",
    "speaker": "maguro",
    "jp": "そういうもんですかね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:14",
    "speaker": "maguro",
    "jp": "あ　ちなみに[n]お値段は５０円です",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:15",
    "speaker": "maguro",
    "jp": "お近くにお寄りのさいは[n]ぜひどうぞ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a08:16",
    "speaker": "maguro",
    "jp": "それでは　また…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

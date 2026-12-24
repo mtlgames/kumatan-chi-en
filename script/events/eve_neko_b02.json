@@ -4,97 +4,113 @@
    "id": "eve_neko_b02:0",
    "kind": "title",
    "jp": "もうねる",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_b02:1",
    "speaker": "kumatan",
    "jp": "しょぼーん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:2",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:3",
    "speaker": "kumatan",
    "jp": "くまたん　もうトウミンしたい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:4",
    "speaker": "nekokun",
    "jp": "ほとんど　ねてるじゃん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:5",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:6",
    "speaker": "nekokun",
    "jp": "なんか食いたいものはないか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:7",
    "speaker": "kumatan",
    "jp": "あい…かな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:8",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:9",
    "speaker": "nekokun",
    "jp": "それは食いもんじゃねーだろ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:10",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:11",
    "speaker": "nekokun",
    "jp": "しょうがねーな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:12",
    "speaker": "nekokun",
    "jp": "オレ様の愛を[n]少しだけ分けてやる！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:13",
    "speaker": "kumatan",
    "jp": "すこしって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:14",
    "speaker": "nekokun",
    "jp": "一グラムほど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_b02:15",
    "speaker": "kumatan",
    "jp": "すくなっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,109 +4,127 @@
    "id": "eve_magu_a20:0",
    "kind": "title",
    "jp": "かぐわしいカオリ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a20:1",
    "speaker": "maguro",
    "jp": "そちらのしいくいんさ～ん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:2",
    "speaker": "maguro",
    "jp": "元気しちょるか～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:3",
    "speaker": "maguro",
    "jp": "まぐろーたい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:4",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:5",
    "speaker": "maguro",
    "jp": "ふつうにやれ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:6",
    "speaker": "maguro",
    "jp": "しかたがないですね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:7",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:8",
    "speaker": "maguro",
    "jp": "くまたんの話で[n]思い出したことがあります",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:9",
    "speaker": "maguro",
    "jp": "くまたんは[n]ぼくのニオイが好きでしてね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:10",
    "speaker": "maguro",
    "jp": "ぼくを見ると[n]かならずだきついてきましたよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:11",
    "speaker": "maguro",
    "jp": "でも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:12",
    "speaker": "maguro",
    "jp": "ヨダレをたらすのは[n]なんででしょうか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:13",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:14",
    "speaker": "maguro",
    "jp": "お魚のニオイがする？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:15",
    "speaker": "maguro",
    "jp": "うはっうはっうはっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:16",
    "speaker": "maguro",
    "jp": "ニンゲンから[n]魚のニオイがするわけ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a20:17",
    "speaker": "maguro",
    "jp": "ないじゃないですか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

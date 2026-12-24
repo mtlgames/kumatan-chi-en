@@ -4,25 +4,29 @@
    "id": "eve_sumo_a35:0",
    "speaker": "sumomo",
    "jp": "今日の[n]メニューは…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a35:1",
    "speaker": "sumomo",
    "jp": "カレーライスと[n]サラダと…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a35:2",
    "speaker": "sumomo",
    "jp": "あれ？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a35:3",
    "speaker": "sumomo",
    "jp": "カレーは昨日[n]食べたっけ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

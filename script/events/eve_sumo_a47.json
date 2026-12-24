@@ -4,25 +4,29 @@
    "id": "eve_sumo_a47:0",
    "speaker": "sumomo",
    "jp": "海にいきたいなあ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a47:1",
    "speaker": "sumomo",
    "jp": "とは思うんだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a47:2",
    "speaker": "sumomo",
    "jp": "日焼けとか[n]気になるから",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a47:3",
    "speaker": "sumomo",
    "jp": "なかなかいけない[n]のよね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

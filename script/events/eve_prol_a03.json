@@ -4,127 +4,148 @@
    "id": "eve_prol_a03:0",
    "kind": "title",
    "jp": "お世話について…？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_prol_a03:1",
    "speaker": "encho",
    "jp": "ところで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:2",
    "speaker": "encho",
    "jp": "くまたんのお世話について[n]じゃが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:3",
    "speaker": "encho",
    "jp": "ワシは最近モノワスレが[n]はげしくてのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:4",
    "speaker": "encho",
    "jp": "うまく教えることが[n]できんのじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:5",
    "speaker": "encho",
    "jp": "どうするかのぅ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:6",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:7",
    "speaker": "encho",
    "jp": "おお　そうじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:8",
    "speaker": "encho",
    "jp": "メニュー画面から[n]お買い物を選ぶと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:9",
    "speaker": "encho",
    "jp": "すもも君という売店の[n]女の子がおる",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:10",
    "speaker": "encho",
    "jp": "彼女はショウライ[n]動物にかかわる仕事をしたいと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:11",
    "speaker": "encho",
    "jp": "ここでアルバイトをしながら[n]ベンキョウをしておる",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:12",
    "speaker": "encho",
    "jp": "この動物園のことも[n]よ～くしっておるから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:13",
    "speaker": "encho",
    "jp": "ワシよりもずっと[n]たよりになると思うわい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:14",
    "speaker": "encho",
    "jp": "すもも君には[n]ワシから頼んでおくから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:15",
    "speaker": "encho",
    "jp": "あとで　売店へ行って[n]彼女にアイサツしてきなさい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:16",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:17",
    "speaker": "encho",
    "jp": "わかったかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:18",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:19",
    "speaker": "encho",
    "jp": "それじゃ　この二週間…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_prol_a03:20",
    "speaker": "encho",
    "jp": "くまたんのお世話を[n]がんばるんじゃぞい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

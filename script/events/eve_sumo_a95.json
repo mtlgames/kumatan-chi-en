@@ -4,43 +4,50 @@
    "id": "eve_sumo_a95:0",
    "speaker": "sumomo",
    "jp": "♪～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:1",
    "speaker": "sumomo",
    "jp": "あ　いらっしゃい",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:2",
    "speaker": "sumomo",
    "jp": "今年はどこに[n]旅行にいこうかな～[n]ってかんがえてたの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:3",
    "speaker": "sumomo",
    "jp": "去年の冬はねえ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:4",
    "speaker": "sumomo",
    "jp": "スキーにいったんだ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:5",
    "speaker": "sumomo",
    "jp": "初めてだったから[n]よく転んだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a95:6",
    "speaker": "sumomo",
    "jp": "楽しかったよ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

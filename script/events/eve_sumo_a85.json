@@ -4,25 +4,29 @@
    "id": "eve_sumo_a85:0",
    "speaker": "sumomo",
    "jp": "あ[n]ちょうどよかった",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a85:1",
    "speaker": "sumomo",
    "jp": "家でクッキー[n]つくったんだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a85:2",
    "speaker": "sumomo",
    "jp": "しっぱい[n]しちゃって・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a85:3",
    "speaker": "sumomo",
    "jp": "食べる？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

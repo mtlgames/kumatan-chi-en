@@ -45,7 +45,7 @@ local function window(g, i)                        -- the message window that ho
       for j = 0, #hex / 2 - 1 do
         local b = tonumber(hex:sub(2 * j + 1, 2 * j + 2), 16)
         if b == 0x25 or not same then break end
-        same = memory.readbyte(w + 0x70 + j) == b
+        same = memory.readbyte(D.text(w, k) + j) == b
       end
       if same then return w end
     end

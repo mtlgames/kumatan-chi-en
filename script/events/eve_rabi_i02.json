@@ -4,145 +4,169 @@
    "id": "eve_rabi_i02:0",
    "kind": "title",
    "jp": "非売品です",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_i02:1",
    "speaker": "kumatan",
    "jp": "らびたんは　どこで[n]ニンギョウをかってくるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:2",
    "speaker": "rabitan",
    "jp": "買ってくる…というより[n]プレゼントも多いですし",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:3",
    "speaker": "rabitan",
    "jp": "いちがいには言えませんわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:4",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:5",
    "speaker": "rabitan",
    "jp": "なにか気になる[n]お人形がありますの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:6",
    "speaker": "kumatan",
    "jp": "んーん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:7",
    "speaker": "kumatan",
    "jp": "どうぶつえんのおみせで[n]オニンギョウは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:8",
    "speaker": "kumatan",
    "jp": "うってないってきいたから[n]きになったクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:9",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:10",
    "speaker": "rabitan",
    "jp": "わたくしの飼育員さんは[n]フィギュア集めがシュミですし",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:11",
    "speaker": "rabitan",
    "jp": "そういうところで[n]買ってくるかもですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:12",
    "speaker": "kumatan",
    "jp": "へぇー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:13",
    "speaker": "kumatan",
    "jp": "うらやましいな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:14",
    "speaker": "rabitan",
    "jp": "ほしいですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:15",
    "speaker": "kumatan",
    "jp": "くれるのー！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:16",
    "speaker": "rabitan",
    "jp": "そうですわねー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:17",
    "speaker": "rabitan",
    "jp": "あれがいいかも！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:18",
    "speaker": "kumatan",
    "jp": "わくわく…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:19",
    "speaker": "rabitan",
    "jp": "呪いのミニモッコス人形[n]なんていかがかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:20",
    "speaker": "kumatan",
    "jp": "ノロイ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:21",
    "speaker": "rabitan",
    "jp": "持っているだけで[n]人気度をさげてくれるという",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:22",
    "speaker": "rabitan",
    "jp": "ベンリなお人形ですわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:23",
    "speaker": "kumatan",
    "jp": "いやがらせだー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -10,6 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kumatan-chi_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='menu'" --frames 900 --sheet` (names: `tools/debug/scenes.tsv`, or any script as `ev_rabi_a01`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/kumatan-chi_en.nds --warp tools/debug/warp.lua --out work/states/scenes --jobs 6` (all states + proof shots); build, viewer and scenes in one: `python -X utf8 tools/debug_check.py`
+- Boxes:    `python -X utf8 tools/box_check.py`  (marker build through all scenes: every text box holds its limit in `docs/boxes.tsv`; single lines: `tools/marker.py --set ID=TEXT`)
 - Viewer:   `python -X utf8 tools/view.py --rom build/kumatan-chi_en.nds --out work/qa/view eve_rabi_a01:1-5 arm9:0208EE88` (any string in the game's own bubble; `--all furo` a whole family)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

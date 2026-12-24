@@ -4,103 +4,120 @@
    "id": "eve_saru_l04:0",
    "kind": "title",
    "jp": "ナゾのたべもの",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_l04:1",
    "speaker": "saruji",
    "jp": "くまたんや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:2",
    "speaker": "saruji",
    "jp": "アメをやろうかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:3",
    "speaker": "kumatan",
    "jp": "ジュルル…いらないですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:4",
    "speaker": "saruji",
    "jp": "じゃあ　酢コンブをやろうか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:5",
    "speaker": "kumatan",
    "jp": "ジュルジュル…いらないですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:6",
    "speaker": "saruji",
    "jp": "せんべいを食うかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:7",
    "speaker": "kumatan",
    "jp": "ジュルリ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:8",
    "speaker": "kumatan",
    "jp": "くまたんは　もう　セレブだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:9",
    "speaker": "kumatan",
    "jp": "そんなモノは　いらないの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:10",
    "speaker": "saruji",
    "jp": "よだれたらして　よく言うわい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:11",
    "speaker": "saruji",
    "jp": "セレブはナニをたべるんじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:12",
    "speaker": "kumatan",
    "jp": "アルボンディーガス[n]…エン・サルサ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:13",
    "speaker": "kumatan",
    "jp": "かな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:14",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:15",
    "speaker": "saruji",
    "jp": "それ　なんの呪文じゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_l04:16",
    "speaker": "kumatan",
    "jp": "じつは　くまたんも[n]みたことないんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

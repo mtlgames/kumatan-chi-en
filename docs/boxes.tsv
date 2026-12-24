@@ -1,0 +1,19 @@
+# Every box text is drawn in: name, px (our own pixel lint), widest line in pixels, proof shot, note. script/ names the box of each text.
+# The width counts each letter plus the 1 px after it (engine.width). The note starts with "lines=N", then "centre" when the build
+# centres each line with blanks, as the Japanese does by hand; the game centres the others itself or not at all.
+# Shots are written by tools/box_check.py from the marker build: every line there is filled to the limit and ends in an I.
+bubble	px	195	work/qa/shots/box_bubble.png	lines=2; speech bubbles of events, lessons, thoughts; 6 ready-made widths, 15 cells the widest
+title	px	195	work/qa/shots/box_title.png	lines=1; title of an event while it plays
+shop	px	117	work/qa/shots/box_shop.png	lines=3; Sumomo's bubble in the shop
+price	px	195	work/qa/shots/box_price.png	lines=2; what a photo sells for: pieces joined with a number, and the photo's name on the first line
+sign	px	208	work/qa/shots/box_sign.png	lines=3 centre; the hanging board of the upper screen
+popup	px	195	work/qa/shots/box_popup.png	lines=2 centre; question or notice over the lower screen
+row	px	130	work/qa/shots/box_row.png	lines=1; a row of any list, and the name in an item's window
+description	px	182	work/qa/shots/box_description.png	lines=3; text in an item's window; the shop shows it in a bubble of 195
+choice	px	39	work/qa/shots/box_choice.png	lines=1 centre; option of one character: screen, sex
+audio	px	52	work/qa/shots/box_audio.png	lines=1 centre; stereo or mono
+caption	px	195	work/qa/shots/box_caption.png	lines=1 centre; help under a gallery picture
+owned	px	39	work/qa/shots/box_owned.png	lines=1; "owned" in the shop's window
+news	px	208	work/qa/shots/box_news.png	lines=1; news line of the status screen; 63 bytes at most with the numbers in it
+shout	px	156	work/qa/shots/box_shout.png	lines=1; the audience of a show; 5 ready-made widths, 12 cells the widest
+credits	px	208	work/qa/shots/box_credits.png	lines=2 centre; staff roll; each text is two lines of it

@@ -4,115 +4,134 @@
    "id": "eve_tora_f01:0",
    "kind": "title",
    "jp": "いいきぶん♪",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_f01:1",
    "speaker": "kumatan",
    "jp": "ふんふんふん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:2",
    "speaker": "tora",
    "jp": "きげん　エエなぁ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:3",
    "speaker": "kumatan",
    "jp": "えへへ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:4",
    "speaker": "tora",
    "jp": "なんかエエことあったん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:5",
    "speaker": "kumatan",
    "jp": "そういうわけじゃないけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:6",
    "speaker": "kumatan",
    "jp": "たいちょうが　いいせいか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:7",
    "speaker": "kumatan",
    "jp": "きぶんが　とてもい～の♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:8",
    "speaker": "tora",
    "jp": "そりゃなによりやで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:9",
    "speaker": "tora",
    "jp": "だいぶ　ここの動物園に[n]なれたみたいやな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:10",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:11",
    "speaker": "kumatan",
    "jp": "すごく　イイところ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:12",
    "speaker": "tora",
    "jp": "そう言ってもらえると[n]うちもうれしいわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:13",
    "speaker": "tora",
    "jp": "ごはんもオイシイやろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:14",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:15",
    "speaker": "kumatan",
    "jp": "いまのくまたんなら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:16",
    "speaker": "kumatan",
    "jp": "うさぎの　いっぴきやにひき",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:17",
    "speaker": "kumatan",
    "jp": "まるのみにできるよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_f01:18",
    "speaker": "tora",
    "jp": "らびたんには[n]聞かせられへんセリフやな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

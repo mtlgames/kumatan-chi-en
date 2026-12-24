@@ -18,3 +18,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Extract: a good coverage test asks whether every two-byte character of a candidate has a glyph in the game's own font. It told text from numbers and code with almost no exceptions.
 - pipeline.md §Extract: C++ compilers scatter string literals, so dump in the order of the pointer tables, not of the addresses; names then sit beside their descriptions and joined pieces in reading order.
 - pipeline.md §Checks: pytest prints every fixture of a failing test, 15 s for an ndspy ROM object; run with `--tb=short`.
+- pipeline.md §Width gate: calibrate the box table on the Japanese first: all 11,991 originals fitted ours but one name the game itself cuts off, which proved limits and box assignment at once.
+- pipeline.md §Marker: log the text windows from RAM (text, width, lines, canvas) while the scenes run; comparing each marker with its box catches a wrong box assignment that a look at the sheets misses.
+- pipeline.md §Marker: a font's stored step can be 1 px short of the ink (q touched the next letter). Test ink against step for every glyph.
+- emulator-qa.md §Debug tool: fixing the game's random seed in the warp moved the actors: routes tuned before it missed their button. Fix the seed first, then time the routes.
+- emulator-qa.md §Running: several projects on one machine made a 60 s scene run take 6 minutes. List the emulators with their command lines before calling it a hang, and never kill by name.

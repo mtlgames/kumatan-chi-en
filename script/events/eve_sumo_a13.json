@@ -4,49 +4,57 @@
    "id": "eve_sumo_a13:0",
    "speaker": "sumomo",
    "jp": "おなか空いたなぁ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:1",
    "speaker": "sumomo",
    "jp": "じつは…[n]ダイエット中なの♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:2",
    "speaker": "sumomo",
    "jp": "おかし食べるの[n]ちょっと　ひかえて[n]るんだ…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:3",
    "speaker": "sumomo",
    "jp": "どんなおかし[n]食べるのって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:4",
    "speaker": "sumomo",
    "jp": "そうね～[n]あまいモノよりは[n]辛いのかな…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:5",
    "speaker": "sumomo",
    "jp": "ハバネロのスナック[n]とか好きよ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:6",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a13:7",
    "speaker": "sumomo",
    "jp": "やっぱダイエットは[n]明日からに[n]しようかな～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

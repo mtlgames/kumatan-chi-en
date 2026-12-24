@@ -4,85 +4,99 @@
    "id": "eve_magu_a09:0",
    "kind": "title",
    "jp": "食べすぎが心配",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a09:1",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:2",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:3",
    "speaker": "maguro",
    "jp": "そうそう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:4",
    "speaker": "maguro",
    "jp": "くまたんは　覚えていない[n]と　おもいますが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:5",
    "speaker": "maguro",
    "jp": "コグマのころ[n]よくオリからも逃げ出したので",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:6",
    "speaker": "maguro",
    "jp": "ぼくは　いつも[n]ドキドキしてました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:7",
    "speaker": "maguro",
    "jp": "でも　ごはんが[n]一番の楽しみだったようで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:8",
    "speaker": "maguro",
    "jp": "この時間だけは[n]ぜったい　どこにいても",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:9",
    "speaker": "maguro",
    "jp": "帰ってきていましたね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:10",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:11",
    "speaker": "maguro",
    "jp": "そっちで食べすぎていないか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:12",
    "speaker": "maguro",
    "jp": "ちょっと心配ですね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a09:13",
    "speaker": "maguro",
    "jp": "金せんてきに[n]めいわくかけてないでしょうか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

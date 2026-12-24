@@ -4,91 +4,106 @@
    "id": "eve_saru_k02:0",
    "kind": "title",
    "jp": "しらないコトバ？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_k02:1",
    "speaker": "saruji",
    "jp": "ウムムー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:2",
    "speaker": "kumatan",
    "jp": "どうしたの？さるじぃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:3",
    "speaker": "kumatan",
    "jp": "なにか　なやみごと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:4",
    "speaker": "saruji",
    "jp": "ワシをみて客が言ったんじゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:5",
    "speaker": "saruji",
    "jp": "アイアイとな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:6",
    "speaker": "kumatan",
    "jp": "アイアイ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:7",
    "speaker": "saruji",
    "jp": "どういう意味じゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:8",
    "speaker": "kumatan",
    "jp": "さあ　かんがえたことないよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:9",
    "speaker": "saruji",
    "jp": "ラブラブみたいな感じかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:10",
    "speaker": "kumatan",
    "jp": "なんで？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:11",
    "speaker": "saruji",
    "jp": "愛しい愛しいおサルさんじゃろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:12",
    "speaker": "kumatan",
    "jp": "ええー！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:13",
    "speaker": "kumatan",
    "jp": "アイアイサーってことじゃない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k02:14",
    "speaker": "saruji",
    "jp": "ナゾは深まるばかりぢゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

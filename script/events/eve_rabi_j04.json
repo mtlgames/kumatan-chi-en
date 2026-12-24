@@ -4,163 +4,190 @@
    "id": "eve_rabi_j04:0",
    "kind": "title",
    "jp": "カンシャの気持ち",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_j04:1",
    "speaker": "kumatan",
    "jp": "えへへ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:2",
    "speaker": "rabitan",
    "jp": "あら　どうしましたの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:3",
    "speaker": "rabitan",
    "jp": "ゆる～いおカオをして",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:4",
    "speaker": "kumatan",
    "jp": "ダレがゆるいクマ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:5",
    "speaker": "rabitan",
    "jp": "おこることが[n]そのショウコですわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:6",
    "speaker": "kumatan",
    "jp": "そんなことないやい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:7",
    "speaker": "rabitan",
    "jp": "じょうだんですわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:8",
    "speaker": "rabitan",
    "jp": "それより　どうしましたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:9",
    "speaker": "kumatan",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:10",
    "speaker": "kumatan",
    "jp": "んーっとね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:11",
    "speaker": "kumatan",
    "jp": "くまたん　しいくいんさんが[n]すっごくすきなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:12",
    "speaker": "rabitan",
    "jp": "ふんふん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:13",
    "speaker": "kumatan",
    "jp": "ひごろの　かんしゃを[n]あらわしたいなっておもって～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:14",
    "speaker": "kumatan",
    "jp": "ナニかプレゼントないかな～って",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:15",
    "speaker": "rabitan",
    "jp": "まあっ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:16",
    "speaker": "rabitan",
    "jp": "それは　よいことですわね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:17",
    "speaker": "kumatan",
    "jp": "えへへ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:18",
    "speaker": "rabitan",
    "jp": "でも　あなたが[n]ナニかあげなくても…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:19",
    "speaker": "rabitan",
    "jp": "しいくいんさんは[n]わかっていると思いますわよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:20",
    "speaker": "kumatan",
    "jp": "そうかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:21",
    "speaker": "rabitan",
    "jp": "いちばんのプレゼントは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:22",
    "speaker": "rabitan",
    "jp": "あなたの[n]えがおじゃないかしら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:23",
    "speaker": "kumatan",
    "jp": "らびたん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:24",
    "speaker": "rabitan",
    "jp": "おほほほほ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:25",
    "speaker": "kumatan",
    "jp": "いいこともいえたんだね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_j04:26",
    "speaker": "rabitan",
    "jp": "なんですとー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

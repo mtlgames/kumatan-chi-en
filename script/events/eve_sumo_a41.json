@@ -4,49 +4,57 @@
    "id": "eve_sumo_a41:0",
    "speaker": "sumomo",
    "jp": "ねえねえ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:1",
    "speaker": "sumomo",
    "jp": "とつぜんなんだけど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:2",
    "speaker": "sumomo",
    "jp": "わたしって[n]まわりから",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:3",
    "speaker": "sumomo",
    "jp": "どんな風に[n]見られてるのかな？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:4",
    "speaker": "sumomo",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:5",
    "speaker": "sumomo",
    "jp": "おちつきがない子？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:6",
    "speaker": "sumomo",
    "jp": "・・・・",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a41:7",
    "speaker": "sumomo",
    "jp": "ばっかじゃないの？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

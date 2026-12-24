@@ -4,127 +4,148 @@
    "id": "eve_tora_c02:0",
    "kind": "title",
    "jp": "ミリョクを語る",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_c02:1",
    "speaker": "kumatan",
    "jp": "おねえさん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:2",
    "speaker": "kumatan",
    "jp": "くまたんの　ミリョクって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:3",
    "speaker": "kumatan",
    "jp": "なにかな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:4",
    "speaker": "tora",
    "jp": "えらい　とーとつやな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:5",
    "speaker": "kumatan",
    "jp": "さいきん[n]ホントにこまってるくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:6",
    "speaker": "tora",
    "jp": "そうやな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:7",
    "speaker": "tora",
    "jp": "ちっこい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:8",
    "speaker": "kumatan",
    "jp": "ちっこいってタンソクってこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:9",
    "speaker": "tora",
    "jp": "むじゃき！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:10",
    "speaker": "kumatan",
    "jp": "わがまま　ってこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:11",
    "speaker": "tora",
    "jp": "かわいい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:12",
    "speaker": "kumatan",
    "jp": "ほめごろし？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:13",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:14",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:15",
    "speaker": "tora",
    "jp": "くまたん　うちにケンカ売ってる",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:16",
    "speaker": "tora",
    "jp": "わけあらへんか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:17",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:18",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:19",
    "speaker": "kumatan",
    "jp": "やっぱ　くまたんは[n]いいとこないね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_c02:20",
    "speaker": "tora",
    "jp": "けっこう　じゅうしょうやな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

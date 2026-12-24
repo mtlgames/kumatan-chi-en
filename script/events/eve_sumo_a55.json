@@ -4,13 +4,15 @@
    "id": "eve_sumo_a55:0",
    "speaker": "sumomo",
    "jp": "ねえねえ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a55:1",
    "speaker": "sumomo",
    "jp": "なにか[n]買ってってよ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

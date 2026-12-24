@@ -4,138 +4,160 @@
    "id": "eve_furo_d04:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_furo_d04:1",
    "speaker": "ushi",
    "jp": "モー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:2",
    "speaker": "ushi",
    "jp": "ねちゃいそう～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:4",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:5",
    "speaker": "ushi",
    "jp": "忘れてた♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:6",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:7",
    "speaker": "ushi",
    "jp": "くまたんの[n]こうふく度についてなの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:8",
    "speaker": "kumatan",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:9",
    "speaker": "kumatan",
    "jp": "ドキドキ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:10",
    "speaker": "ushi",
    "jp": "え～っと～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:11",
    "speaker": "ushi",
    "kind": "variant 1",
    "jp": "調子にのってるかモ～[n]けすわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:12",
    "speaker": "ushi",
    "kind": "variant 2",
    "jp": "あらあら[n]けっこう高いかも～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:13",
    "speaker": "ushi",
    "kind": "variant 3",
    "jp": "う～ん…[n]ふつうっぽいわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:14",
    "speaker": "ushi",
    "kind": "variant 4",
    "jp": "あら…[n]まだまだいけるわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:15",
    "speaker": "ushi",
    "kind": "variant 5",
    "jp": "あらあら…[n]どんぞこね♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:18",
    "speaker": "ushi",
    "jp": "うふ♪[n]さんこうになった？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:19",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:20",
    "speaker": "ushi",
    "jp": "そろそろ　でるわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_furo_d04:21",
    "speaker": "kumatan",
    "jp": "くまたんも～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

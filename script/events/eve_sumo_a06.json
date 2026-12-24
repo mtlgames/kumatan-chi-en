@@ -4,19 +4,22 @@
    "id": "eve_sumo_a06:0",
    "speaker": "sumomo",
    "jp": "さんぽ？[n]いいなぁ～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a06:1",
    "speaker": "sumomo",
    "jp": "わたし　売店から[n]はなれられないんだ[n]よね～",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a06:2",
    "speaker": "sumomo",
    "jp": "まぁ　仕事だから[n]しかたないか…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

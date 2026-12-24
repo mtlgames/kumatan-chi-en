@@ -4,127 +4,148 @@
    "id": "eve_ushi_h03:0",
    "kind": "title",
    "jp": "すももさんも飲んでる",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_h03:1",
    "speaker": "kumatan",
    "jp": "おねえさん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:2",
    "speaker": "ushi",
    "jp": "あら～　どうしたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:3",
    "speaker": "kumatan",
    "jp": "スゴイことがわかったくま！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:4",
    "speaker": "ushi",
    "jp": "スゴイ…こと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:5",
    "speaker": "kumatan",
    "jp": "ばいてんの　てんいんさん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:6",
    "speaker": "ushi",
    "jp": "すももさんのこと～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:7",
    "speaker": "kumatan",
    "jp": "そう！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:8",
    "speaker": "kumatan",
    "jp": "すももさんも[n]ここのギュウニュウで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:9",
    "speaker": "kumatan",
    "jp": "そだったっていってた！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:10",
    "speaker": "ushi",
    "jp": "あら～　おとくい様なのね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:11",
    "speaker": "kumatan",
    "jp": "やっぱり　ここのギュウニュウは[n]きくんだね！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:12",
    "speaker": "ushi",
    "jp": "？？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:13",
    "speaker": "ushi",
    "jp": "なにに～？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:14",
    "speaker": "kumatan",
    "jp": "くまたん　いままで[n]ギュウニュウに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:15",
    "speaker": "kumatan",
    "jp": "そんな　チカラがあるなんて[n]おもわなかった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:16",
    "speaker": "ushi",
    "jp": "だから　ナニが～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:17",
    "speaker": "kumatan",
    "jp": "くまたんものむよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:18",
    "speaker": "kumatan",
    "jp": "そして　てにいれるんだ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:19",
    "speaker": "ushi",
    "jp": "なにを言っているのか[n]わからないけど～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h03:20",
    "speaker": "ushi",
    "jp": "まいどあり～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

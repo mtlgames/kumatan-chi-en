@@ -4,25 +4,29 @@
    "id": "eve_sumo_a91:0",
    "speaker": "sumomo",
    "jp": "園長さん[n]最近わたしのことを",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a91:1",
    "speaker": "sumomo",
    "jp": "よく孫と[n]まちがえるの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a91:2",
    "speaker": "sumomo",
    "jp": "そろそろ[n]ヤバいのかも",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a91:3",
    "speaker": "sumomo",
    "jp": "だいじょうぶかなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

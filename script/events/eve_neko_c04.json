@@ -4,151 +4,176 @@
    "id": "eve_neko_c04:0",
    "kind": "title",
    "jp": "生きるチカラ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_c04:1",
    "speaker": "kumatan",
    "jp": "ん？　ねこくんニオうよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:2",
    "speaker": "nekokun",
    "jp": "にゃにゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:3",
    "speaker": "nekokun",
    "jp": "ああ　このニオイか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:4",
    "speaker": "kumatan",
    "jp": "ナマぐざい～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:5",
    "speaker": "nekokun",
    "jp": "にゃはは♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:6",
    "speaker": "nekokun",
    "jp": "これはサンマのニオイだぜ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:7",
    "speaker": "kumatan",
    "jp": "おさかな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:8",
    "speaker": "nekokun",
    "jp": "ほかに[n]なんのサンマがあるってんだよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:9",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:10",
    "speaker": "kumatan",
    "jp": "ねこくんは[n]さかなつかまえるんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:11",
    "speaker": "nekokun",
    "jp": "そんなわけニャイだろ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:12",
    "speaker": "nekokun",
    "jp": "しっけいしてきたのさ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:13",
    "speaker": "kumatan",
    "jp": "しっけい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:14",
    "speaker": "nekokun",
    "jp": "きんじょの[n]イソノさんちの台所から",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:15",
    "speaker": "nekokun",
    "jp": "チョチョイとにゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:16",
    "speaker": "kumatan",
    "jp": "わ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:17",
    "speaker": "kumatan",
    "jp": "いけないことだよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:18",
    "speaker": "nekokun",
    "jp": "いけないだろうがナンだろうが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:19",
    "speaker": "nekokun",
    "jp": "生きるためには[n]ヒツヨウなこともあるぜ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:20",
    "speaker": "kumatan",
    "jp": "たしかに…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:21",
    "speaker": "kumatan",
    "jp": "いきるためには[n]キレイゴトはいえないかも…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:22",
    "speaker": "nekokun",
    "jp": "もしものときは　オレに言えよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:23",
    "speaker": "nekokun",
    "jp": "生きるすべを[n]デンジュしてやるぜ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c04:24",
    "speaker": "kumatan",
    "jp": "クマとしてみちを[n]ふみはずしたらね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

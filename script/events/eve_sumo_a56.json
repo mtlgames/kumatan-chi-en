@@ -4,19 +4,22 @@
    "id": "eve_sumo_a56:0",
    "speaker": "sumomo",
    "jp": "なぜかわからない[n]けど",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a56:1",
    "speaker": "sumomo",
    "jp": "こういう店の[n]まわりって",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a56:2",
    "speaker": "sumomo",
    "jp": "ハトがおおいのよね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

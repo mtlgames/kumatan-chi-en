@@ -93,6 +93,8 @@ local function proven(t, p)                        -- does the scene's proof hol
   return true
 end
 
+if TEXTLOG then dofile(ROOT .. "tools/debug/textlog.lua") end  -- scene_states.py takes one script: --var TEXTLOG=1
+
 local scene
 if STATE then scene = { state = STATE, event = EVENT, pokes = POKES } end
 
@@ -120,6 +122,14 @@ L.on_frame(function(n)
   end
   if scene and not seen and (scene.boot or memory.readbyte(t + 0x4C) == scene.state) then
     seen = n
+    -- the game's dice (xorshift, 0x020406A4) start from the clock: always the same numbers, so a scene always goes the same way
+    for i, v in ipairs({ 123456789, 362436069, 521288629, 88675123 }) do memory.writedword(0x218E1EC + 4 * (i - 1), v) end
+    if scene.state ~= 4 and memory.readbyte(SAVE + 0xAC) == 0 then  -- a player's name, as long and wide as they get
+      for i = 0, 11 do memory.writebyte(SAVE + 0xAC + i, i % 2 == 0 and 0x82 or 0x76) end
+    end
+    for _, r in ipairs(scene.ram or {}) do
+      for i = 0, #r[2] / 2 - 1 do memory.writebyte(r[1] + i, tonumber(r[2]:sub(2 * i + 1, 2 * i + 2), 16)) end
+    end
     L.log("WARP " .. (not STATE and SCENE or "state " .. scene.state) .. " frame " .. n)
   end
   if scene and scene.proof then memory.writebyte(PROOF, seen and proven(t, scene.proof) and 1 or 0) end

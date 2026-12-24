@@ -4,85 +4,99 @@
    "id": "eve_neko_f01:0",
    "kind": "title",
    "jp": "知ってはいけない",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_f01:1",
    "speaker": "nekokun",
    "jp": "くまたん知ってるか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:2",
    "speaker": "nekokun",
    "jp": "この動物園には[n]ひみつがある事を",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:3",
    "speaker": "kumatan",
    "jp": "え？　なんのはなし？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:4",
    "speaker": "nekokun",
    "jp": "なんでわざわざ　こんな場所に",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:5",
    "speaker": "nekokun",
    "jp": "動物をとじこめていると思う？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:6",
    "speaker": "nekokun",
    "jp": "わざわざ[n]こべつの部屋まで作って",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:7",
    "speaker": "nekokun",
    "jp": "しかも[n]たっぷり食べ物を与えて…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:8",
    "speaker": "kumatan",
    "jp": "そういえば[n]ちょっとふとってきたかも",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:9",
    "speaker": "nekokun",
    "jp": "そう　人間たちは[n]動物を太らせているんだ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:10",
    "speaker": "nekokun",
    "jp": "おいしいおいしい[n]食用肉としてな！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:11",
    "speaker": "kumatan",
    "jp": "ギャーーーーー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:12",
    "speaker": "nekokun",
    "jp": "まぁ　ウソだけど",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_f01:13",
    "speaker": "kumatan",
    "jp": "いっしゅん[n]しんじちゃったよ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

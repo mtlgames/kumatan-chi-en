@@ -4,139 +4,162 @@
    "id": "eve_saru_k04:0",
    "kind": "title",
    "jp": "消えたタオル３",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_k04:1",
    "speaker": "saruji",
    "jp": "スーハー　これが牛さんの香か…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:2",
    "speaker": "saruji",
    "jp": "さわやかで[n]かるくトキメク良い香じゃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:3",
    "speaker": "kumatan",
    "jp": "あ　いたいた…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:4",
    "speaker": "kumatan",
    "jp": "さるじぃ～！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:5",
    "speaker": "saruji",
    "jp": "な　なんじゃ？　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:6",
    "speaker": "kumatan",
    "jp": "なんじゃ…じゃないよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:7",
    "speaker": "kumatan",
    "jp": "うしさんのところからタオルを",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:8",
    "speaker": "kumatan",
    "jp": "とっていったでしょ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:9",
    "speaker": "saruji",
    "jp": "ほっほっほ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:10",
    "speaker": "saruji",
    "jp": "何のことかサッパリじゃて？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:11",
    "speaker": "kumatan",
    "jp": "だめだよ　さるじぃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:12",
    "speaker": "kumatan",
    "jp": "えんちょうさんのタオルを[n]ぬすんじゃ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:13",
    "speaker": "saruji",
    "jp": "ほっほっほ…[n]園長さんのタオルなんて知ら…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:14",
    "speaker": "saruji",
    "jp": "…園長？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:15",
    "speaker": "kumatan",
    "jp": "えんちょうさんだよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:16",
    "speaker": "kumatan",
    "jp": "うしのおねえさんの[n]ぎゅうしゃにあった！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:17",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:18",
    "speaker": "kumatan",
    "jp": "…さるじぃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:19",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:20",
    "speaker": "kumatan",
    "jp": "どうしたの　さるじぃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:21",
    "speaker": "saruji",
    "jp": "うおおぉぉぉぉぉぉぉ　ぉ　ぉ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_k04:22",
    "speaker": "kumatan",
    "jp": "さ…[n]さるじぃがまっしろに！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

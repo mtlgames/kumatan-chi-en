@@ -4,145 +4,169 @@
    "id": "eve_tora_j05:0",
    "kind": "title",
    "jp": "あのひとは今",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_j05:1",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:2",
    "speaker": "tora",
    "jp": "どないしたんや　くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:3",
    "speaker": "kumatan",
    "jp": "すきってむずかしいね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:4",
    "speaker": "tora",
    "jp": "へ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:5",
    "speaker": "kumatan",
    "jp": "まぐろうさんに[n]あいたいきもちと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:6",
    "speaker": "kumatan",
    "jp": "いまの　しいくいんさんを[n]おもうきもちで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:7",
    "speaker": "kumatan",
    "jp": "ココロがいっぱいくま～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:8",
    "speaker": "tora",
    "jp": "ああ～　なるほどね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:9",
    "speaker": "tora",
    "jp": "元カレと　今カレ[n]みたいなもんやな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:10",
    "speaker": "kumatan",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:11",
    "speaker": "kumatan",
    "jp": "カレというより",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:12",
    "speaker": "kumatan",
    "jp": "おとうさんというか[n]おかあさんというか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:13",
    "speaker": "tora",
    "jp": "なるほどな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:14",
    "speaker": "kumatan",
    "jp": "くまたん[n]ぜいたくになっちゃった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:15",
    "speaker": "tora",
    "jp": "くまたんは　まぐろうさんの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:16",
    "speaker": "tora",
    "jp": "どんなところが好きやったん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:17",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:18",
    "speaker": "kumatan",
    "jp": "においかな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:19",
    "speaker": "tora",
    "jp": "お父さんって感じのニオイ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:20",
    "speaker": "kumatan",
    "jp": "どちらかというと～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:21",
    "speaker": "kumatan",
    "jp": "いっしゅうかん[n]おフロにはいらないかんじ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:22",
    "speaker": "kumatan",
    "jp": "かな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_j05:23",
    "speaker": "tora",
    "jp": "やっばー[n]マニアや！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

@@ -4,37 +4,43 @@
    "id": "eve_sumo_a22:0",
    "speaker": "sumomo",
    "jp": "ふぁいと[n]ふぁいと～！",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a22:1",
    "speaker": "sumomo",
    "jp": "げんきげんき～♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a22:2",
    "speaker": "sumomo",
    "jp": "え…[n]なにしてんのって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a22:3",
    "speaker": "sumomo",
    "jp": "ここで　じっとして[n]いると体がかたまっ[n]ちゃうの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a22:4",
    "speaker": "sumomo",
    "jp": "たまにこうやって[n]運動しているん[n]だけど…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a22:5",
    "speaker": "sumomo",
    "jp": "やっぱ[n]おかしいかな？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

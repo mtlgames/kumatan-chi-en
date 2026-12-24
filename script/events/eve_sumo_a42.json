@@ -4,19 +4,22 @@
    "id": "eve_sumo_a42:0",
    "speaker": "sumomo",
    "jp": "さいきんよく",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a42:1",
    "speaker": "sumomo",
    "jp": "身の回りのものが[n]なくなるの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a42:2",
    "speaker": "sumomo",
    "jp": "どうしてかなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

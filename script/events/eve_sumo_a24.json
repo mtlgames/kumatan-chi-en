@@ -4,31 +4,36 @@
    "id": "eve_sumo_a24:0",
    "speaker": "sumomo",
    "jp": "え？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a24:1",
    "speaker": "sumomo",
    "jp": "わたし…[n]おなじ話を[n]よくしている？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a24:2",
    "speaker": "sumomo",
    "jp": "やっぱり…[n]よく言われるんだ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a24:3",
    "speaker": "sumomo",
    "jp": "また　するかも[n]しれないけど…",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a24:4",
    "speaker": "sumomo",
    "jp": "ゆるしてね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

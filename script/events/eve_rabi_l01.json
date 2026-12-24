@@ -4,79 +4,92 @@
    "id": "eve_rabi_l01:0",
    "kind": "title",
    "jp": "調子にのるくまたん",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_l01:1",
    "speaker": "kumatan",
    "jp": "これからは[n]くまたんも　セレブですわ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:2",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:3",
    "speaker": "rabitan",
    "jp": "ど…[n]どうしましたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:4",
    "speaker": "kumatan",
    "jp": "どうもこうもしませんわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:5",
    "speaker": "kumatan",
    "jp": "これが　ほんとうの[n]くまたんですの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:6",
    "speaker": "rabitan",
    "jp": "ほかの人たちは　なにも[n]おっしゃらなかったのですの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:7",
    "speaker": "kumatan",
    "jp": "そうですわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:8",
    "speaker": "kumatan",
    "jp": "らびたんゴッコ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:9",
    "speaker": "kumatan",
    "jp": "とかいわれましたわ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:10",
    "speaker": "rabitan",
    "jp": "うさっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:11",
    "speaker": "rabitan",
    "jp": "わたくしって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l01:12",
    "speaker": "rabitan",
    "jp": "こんな感じに[n]みられているんですの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

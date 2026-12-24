@@ -4,11 +4,13 @@
     python -X utf8 tools/view.py --out work/qa/view --all furo --jobs 4      every string of a family (or: arm9)
 
 Ids: FILE:N or FILE:N-M for script strings (0 = title), arm9:ADDR for an arm9 string (tests/test_recon.py says which
-exist). The text is read from --rom, so the same ids work on the English build while arm9 strings keep their place.
+exist). The text is read from --rom, so the same ids work on every build of ours: arm9 strings are found by their pointers.
 Writes OUT/<block>/v0001.png..., OUT/index.tsv (id, shot, text) and exits 1 when a string was not shown. A text that
 appears twice is shown once; the index then points both ids to the same shot."""
 import argparse
+import functools
 import re
+import struct
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -18,18 +20,21 @@ import ndspy.code
 import ndspy.rom
 
 import build
+import engine
 from arm9text import Arm9Text
 from kds import Kds
 from skill import SKILL
 
-BASE = 0x2000000
-MAX_BYTES = 99  # the window's own buffer, docs/re/engine.md
+MAX_BYTES = 99  # the window's own buffer, docs/re/engine.md; on our engine viewer.lua's buffer is the limit
+MAX_BYTES_ENGLISH = 159
 
 
 class Strings:
     def __init__(self, path):
         self.rom = ndspy.rom.NintendoDSRom(Path(path).read_bytes())
         self.arm9 = bytes(ndspy.code.MainCodeFile(self.rom.arm9, self.rom.arm9RamAddress).save())
+        self.max_bytes = MAX_BYTES_ENGLISH if engine.patched(self.arm9) else MAX_BYTES
+        self.read = engine.ram(self.arm9)
 
     def script(self, name):
         return Kds(bytes(self.rom.getFileByName(f"data/{name}.kds"))).strings
@@ -38,13 +43,17 @@ class Strings:
         names = [n[:-4] for n in self.rom.filenames["data"].files if n.endswith(".kds")]
         return [n for n in names if n.split("_")[1] == family]
 
+    @functools.cached_property
+    def refs(self):
+        """{address in the original: [pointer words]}: the ids of script/arm9/ on any build."""
+        return Arm9Text(ndspy.rom.NintendoDSRom(build.ROM.read_bytes()).arm9).refs
+
     def arm9_at(self, addr):
-        o = addr - BASE
-        return self.arm9[o:self.arm9.index(b"\0", o)]
+        """The text of arm9:addr, wherever the build put it."""
+        return self.read(struct.unpack_from("<I", self.arm9, self.refs[addr][0] - engine.BASE)[0])
 
     def arm9_all(self):
-        """Addresses of all strings, by the original ROM: the ids of script/arm9/ on any build."""
-        return list(Arm9Text(ndspy.rom.NintendoDSRom(build.ROM.read_bytes()).arm9).strings)
+        return list(self.refs)
 
     def resolve(self, spec):
         """[(id, bytes)] for one id, a range or a --all name."""
@@ -94,12 +103,12 @@ def main():
     a = ap.parse_args()
     src = Strings(a.rom)
     todo = [x for spec in a.ids + a.all for x in src.resolve(spec)]
-    long = [i for i, s in todo if len(s) > MAX_BYTES]
+    long = [i for i, s in todo if len(s) > src.max_bytes]
     if long:
-        print(f"{len(long)} strings do not fit the window's {MAX_BYTES} bytes: {' '.join(long[:8])}")
+        print(f"{len(long)} strings do not fit the window's {src.max_bytes} bytes: {' '.join(long[:8])}")
     owner, unique = {}, []
     for i, s in todo:
-        if s.strip() and len(s) <= MAX_BYTES and s not in owner:
+        if s.strip() and len(s) <= src.max_bytes and s not in owner:
             owner[s] = i
             unique.append((i, s))
     blocks = []
@@ -112,7 +121,7 @@ def main():
     with open(a.out / "index.tsv", "w", encoding="utf-8", newline="\n") as f:
         for i, s in todo:
             shot = shown.get(owner.get(s))
-            text = s.decode("cp932").replace("\n", "\\n")
+            text = engine.decode(s).replace("\n", "\\n")
             f.write(f"{i}\t{shot.relative_to(a.out).as_posix() if shot else '-'}\t{text}\n")
     missing = [i for i, _ in unique if i not in shown] + long
     print(f"{len(todo)} ids, {len(unique)} different texts, {len(shown)} shown, {len(missing)} missing -> {a.out}")

@@ -4,115 +4,134 @@
    "id": "eve_ushi_f04:0",
    "kind": "title",
    "jp": "仮面のウラ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_f04:1",
    "speaker": "ushi",
    "jp": "ふう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:2",
    "speaker": "ushi",
    "jp": "ぶりっこを　えんじるのも[n]つかれるぜ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:3",
    "speaker": "kumatan",
    "jp": "ええ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:4",
    "speaker": "ushi",
    "jp": "！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:5",
    "speaker": "ushi",
    "jp": "あ…あら～　くまたん　いたの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:6",
    "speaker": "kumatan",
    "jp": "い…いま　きたとこだよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:7",
    "speaker": "ushi",
    "jp": "聞いた？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:8",
    "speaker": "kumatan",
    "jp": "なにを…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:9",
    "speaker": "ushi",
    "jp": "いまの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:10",
    "speaker": "kumatan",
    "jp": "きい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:11",
    "speaker": "ushi",
    "jp": "きい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:12",
    "speaker": "kumatan",
    "jp": "…てません",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:13",
    "speaker": "ushi",
    "jp": "あら～　そうだったの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:14",
    "speaker": "ushi",
    "jp": "うふふ　あたしはてっきり～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:15",
    "speaker": "kumatan",
    "jp": "あはは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:16",
    "speaker": "kumatan",
    "jp": "きょうはかえるね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:17",
    "speaker": "ushi",
    "jp": "見られたかモ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_f04:18",
    "speaker": "ushi",
    "jp": "やっぱ　消すか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

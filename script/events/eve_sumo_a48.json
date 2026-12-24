@@ -4,25 +4,29 @@
    "id": "eve_sumo_a48:0",
    "speaker": "sumomo",
    "jp": "水泳でもはじめよう[n]かなあ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a48:1",
    "speaker": "sumomo",
    "jp": "なんでって？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a48:2",
    "speaker": "sumomo",
    "jp": "ダイエットよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a48:3",
    "speaker": "sumomo",
    "jp": "ダイエット",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

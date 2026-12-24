@@ -4,139 +4,162 @@
    "id": "eve_ushi_h02:0",
    "kind": "title",
    "jp": "成長するんですね",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_h02:1",
    "speaker": "kumatan",
    "jp": "ここのギュウニュウは[n]おいしいってきいたよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:2",
    "speaker": "ushi",
    "jp": "うふふ～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:3",
    "speaker": "ushi",
    "jp": "じつは　レアな牛乳なのよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:4",
    "speaker": "kumatan",
    "jp": "ほかのばしょでは　かえないの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:5",
    "speaker": "ushi",
    "jp": "カンリ組合があるので　そこと～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:6",
    "speaker": "ushi",
    "jp": "あとは　動物園の売店で[n]売ってるくらいね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:7",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:8",
    "speaker": "kumatan",
    "jp": "ほかの　ギュウニュウと[n]なにがちがうの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:9",
    "speaker": "ushi",
    "jp": "そうね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:10",
    "speaker": "ushi",
    "jp": "ビタミン　カルシウムが[n]多めにふくまれているの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:11",
    "speaker": "ushi",
    "jp": "でも[n]この牛乳のホントの売りは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:12",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:13",
    "speaker": "ushi",
    "jp": "大きくなるかモ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:14",
    "speaker": "kumatan",
    "jp": "なにが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:15",
    "speaker": "ushi",
    "jp": "うふふ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:16",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:17",
    "speaker": "ushi",
    "jp": "ニコニコ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:18",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:19",
    "speaker": "ushi",
    "jp": "ニコニコ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:20",
    "speaker": "kumatan",
    "jp": "はっ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:21",
    "speaker": "ushi",
    "jp": "えへ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_h02:22",
    "speaker": "kumatan",
    "jp": "かいしめだぁ～！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

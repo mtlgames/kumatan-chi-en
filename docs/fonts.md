@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/signs.txt` | drawn for this project | MIT, same as the repo | yes | signs the game's font lacks (`'`, `é`, `♥`, narrow brackets, ...) | - |
+
+The letters themselves are the game's own full-width ones (`kumafont.nftr`), moved by their real width: nothing to add
+to the patch, no licence needed.

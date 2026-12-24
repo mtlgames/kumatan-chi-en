@@ -4,49 +4,57 @@
    "id": "eve_tora_k04:0",
    "kind": "title",
    "jp": "トラになるのだ！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_k04:1",
    "speaker": "kumatan",
    "jp": "おねえさん！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:2",
    "speaker": "tora",
    "jp": "なんや　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:3",
    "speaker": "kumatan",
    "jp": "くまたんも　おねえさんみたいな[n]トラになりたい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:4",
    "speaker": "tora",
    "jp": "く　くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:5",
    "speaker": "kumatan",
    "jp": "トラになったら[n]くまたんとおねえさんで",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:6",
    "speaker": "kumatan",
    "jp": "タイガースに[n]にゅうだんしようね！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_k04:7",
    "speaker": "tora",
    "jp": "くまたん[n]なんかまちがっとるで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

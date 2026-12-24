@@ -4,115 +4,134 @@
    "id": "eve_ushi_c03:0",
    "kind": "title",
    "jp": "それはムリ！",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_ushi_c03:1",
    "speaker": "kumatan",
    "jp": "すごく　はらがたつ～！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:2",
    "speaker": "ushi",
    "jp": "あら～　なにかあれてるわね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:3",
    "speaker": "kumatan",
    "jp": "くまたん[n]かわいがられていないきがする！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:4",
    "speaker": "ushi",
    "jp": "あらまあ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:5",
    "speaker": "ushi",
    "jp": "ちゃんと　ごはん出てるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:6",
    "speaker": "kumatan",
    "jp": "いちおう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:7",
    "speaker": "kumatan",
    "jp": "まあ　ごはんがなくても",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:8",
    "speaker": "kumatan",
    "jp": "ヒゾウのハチミツを[n]なめればなんとか…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:9",
    "speaker": "kumatan",
    "jp": "だけど　これって[n]ギャクタイかもよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:10",
    "speaker": "ushi",
    "jp": "んん～　そうね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:11",
    "speaker": "kumatan",
    "jp": "しょんぼりくま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:12",
    "speaker": "ushi",
    "jp": "よかったら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:13",
    "speaker": "ushi",
    "jp": "わたしのうちにある[n]チーズをあげてもいいわよ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:14",
    "speaker": "kumatan",
    "jp": "ほんとに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:15",
    "speaker": "kumatan",
    "jp": "それはたすかるクマ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:16",
    "speaker": "ushi",
    "jp": "牛乳を　へやに　おいていたら",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:17",
    "speaker": "ushi",
    "jp": "かってにチーズになったの～♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_ushi_c03:18",
    "speaker": "kumatan",
    "jp": "やっぱ　ソレいらない…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

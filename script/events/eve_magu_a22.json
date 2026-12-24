@@ -4,169 +4,197 @@
    "id": "eve_magu_a22:0",
    "kind": "title",
    "jp": "夢見てる？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a22:1",
    "speaker": "maguro",
    "jp": "こんにちは～　まぐろうです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:2",
    "speaker": "maguro",
    "jp": "写真買いました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:3",
    "speaker": "maguro",
    "jp": "いいですね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:4",
    "speaker": "maguro",
    "jp": "くまたん[n]うれしそうですね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:5",
    "speaker": "maguro",
    "jp": "いいなぁ～[n]たのしそうで…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:6",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:7",
    "speaker": "maguro",
    "jp": "べつにくやしくないですよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:8",
    "speaker": "maguro",
    "jp": "そう言えば[n]すももさん元気ですか？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:9",
    "speaker": "maguro",
    "jp": "たとえば　マグロに似た[n]ナイスガイに会ったとか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:10",
    "speaker": "maguro",
    "jp": "ヒトミがステキな[n]ナイスガイに会ったとか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:11",
    "speaker": "maguro",
    "jp": "言ってませんでした？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:12",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:13",
    "speaker": "maguro",
    "jp": "言ってない？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:14",
    "speaker": "maguro",
    "jp": "夢でも見てるって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:15",
    "speaker": "maguro",
    "jp": "いつでも　僕は[n]夢をおいかけてますよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:16",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:17",
    "speaker": "maguro",
    "jp": "写真のはなしをしろ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:18",
    "speaker": "maguro",
    "jp": "くまたんのこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:19",
    "speaker": "maguro",
    "jp": "僕の夢にくらべれば[n]小さい小さい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:20",
    "speaker": "maguro",
    "jp": "そんなことより[n]すももさんです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:21",
    "speaker": "maguro",
    "jp": "今度行くときは[n]おみやげ持って行きます",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:22",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:23",
    "speaker": "maguro",
    "jp": "やめとけ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:24",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:25",
    "speaker": "maguro",
    "jp": "また写真買いに行きます",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:26",
    "speaker": "maguro",
    "jp": "がんばってくださいね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a22:27",
    "speaker": "maguro",
    "jp": "でわでわ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

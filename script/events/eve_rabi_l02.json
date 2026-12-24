@@ -4,181 +4,211 @@
    "id": "eve_rabi_l02:0",
    "kind": "title",
    "jp": "無理してません？",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_rabi_l02:1",
    "speaker": "kumatan",
    "jp": "おほほほほ♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:2",
    "speaker": "rabitan",
    "jp": "や…[n]やめてくださらないかしら！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:3",
    "speaker": "kumatan",
    "jp": "なんで？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:4",
    "speaker": "rabitan",
    "jp": "わたくしの　イメージが[n]悪くなるからですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:5",
    "speaker": "kumatan",
    "jp": "ええ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:6",
    "speaker": "kumatan",
    "jp": "これいじょう　わるくなるの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:7",
    "speaker": "rabitan",
    "jp": "うさーっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:8",
    "speaker": "rabitan",
    "jp": "どういう意味ですの！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:9",
    "speaker": "kumatan",
    "jp": "そのまんまなんだけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:10",
    "speaker": "rabitan",
    "jp": "…まあいいですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:11",
    "speaker": "rabitan",
    "jp": "くまたん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:12",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:13",
    "speaker": "rabitan",
    "jp": "ひとには　それぞれの[n]キャラクターがありますの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:14",
    "speaker": "kumatan",
    "jp": "きゃらくたー？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:15",
    "speaker": "rabitan",
    "jp": "性格のことですわ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:16",
    "speaker": "kumatan",
    "jp": "せいかく…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:17",
    "speaker": "rabitan",
    "jp": "そうですわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:18",
    "speaker": "rabitan",
    "jp": "わたくしの目には　あなたが[n]かなりムリをしている…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:19",
    "speaker": "rabitan",
    "jp": "そう見えますわよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:20",
    "speaker": "kumatan",
    "jp": "くまたん…[n]ムリなんかして…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:21",
    "speaker": "rabitan",
    "jp": "ウソおっしゃい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:22",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:23",
    "speaker": "rabitan",
    "jp": "わたくしの目を見てみなさい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:24",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:25",
    "speaker": "rabitan",
    "jp": "あなたを　うつすこのヒトミ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:26",
    "speaker": "rabitan",
    "jp": "なにが見えます？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:27",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:28",
    "speaker": "kumatan",
    "jp": "じゅうけつしてる♪",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_rabi_l02:29",
    "speaker": "rabitan",
    "jp": "あなたの目は　フシアナですわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

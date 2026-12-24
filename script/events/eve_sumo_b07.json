@@ -4,31 +4,36 @@
    "id": "eve_sumo_b07:0",
    "speaker": "sumomo",
    "jp": "写真は　できるだけ[n]くまたんが",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b07:1",
    "speaker": "sumomo",
    "jp": "真ん中にくるように[n]撮影してね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b07:2",
    "speaker": "sumomo",
    "jp": "その方が高値で[n]買い取れるよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b07:3",
    "speaker": "sumomo",
    "jp": "さらに　シャッター[n]チャンスで星マーク[n]がついたら",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b07:4",
    "speaker": "sumomo",
    "jp": "スッゴイかもよ♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

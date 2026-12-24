@@ -4,37 +4,43 @@
    "id": "eve_sumo_b02:0",
    "speaker": "sumomo",
    "jp": "くまたんの調子[n]どうかな？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b02:1",
    "speaker": "sumomo",
    "jp": "扱いがよくわから[n]ないとかない？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b02:2",
    "speaker": "sumomo",
    "jp": "動物は子供と[n]同じように接すると[n]いいと思うよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b02:3",
    "speaker": "sumomo",
    "jp": "ごはんは１日に２回[n]あげるといいかも",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b02:4",
    "speaker": "sumomo",
    "jp": "まあ　これは[n]最低限だけどね♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_b02:5",
    "speaker": "sumomo",
    "jp": "お世話をサボったら[n]キゲンを損ねちゃう[n]から気をつけて♪",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

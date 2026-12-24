@@ -4,13 +4,15 @@
    "id": "eve_sumo_a74:0",
    "speaker": "sumomo",
    "jp": "動物たちの[n]食べてるものが",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a74:1",
    "speaker": "sumomo",
    "jp": "たまに[n]すごくおいしそうに[n]見えるの",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

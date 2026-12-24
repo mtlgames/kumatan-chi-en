@@ -4,121 +4,141 @@
    "id": "eve_magu_a06:0",
    "kind": "title",
    "jp": "くまたんとの出会い",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_magu_a06:1",
    "speaker": "maguro",
    "jp": "ども[n]まぐろうです！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:2",
    "speaker": "maguro",
    "jp": "今日は[n]くまたんとの出会いをお話します",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:3",
    "speaker": "maguro",
    "jp": "え…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:4",
    "speaker": "maguro",
    "jp": "まともだって？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:5",
    "speaker": "maguro",
    "jp": "さすがに[n]スゴクおこられましたのでね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:6",
    "speaker": "maguro",
    "jp": "わたしもやるときゃや…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:7",
    "speaker": "maguro",
    "jp": "ああ　はいはい…[n]くまたんですね…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:8",
    "speaker": "maguro",
    "jp": "わすれもしません",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:9",
    "speaker": "maguro",
    "jp": "あの朝[n]園長さんに呼ばれたのですが",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:10",
    "speaker": "maguro",
    "jp": "そこには　一匹の[n]コグマがいました",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:11",
    "speaker": "maguro",
    "jp": "それが　くまたんです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:12",
    "speaker": "maguro",
    "jp": "親ばなれをして[n]すぐって感じでしたね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:13",
    "speaker": "maguro",
    "jp": "ボクがくまたんの係だと",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:14",
    "speaker": "maguro",
    "jp": "園長さんに言われた時は[n]ビックリしましたね",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:15",
    "speaker": "maguro",
    "jp": "だって当時のボクは",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:16",
    "speaker": "maguro",
    "jp": "ペンギン係でしたからね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:17",
    "speaker": "maguro",
    "jp": "え…？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:18",
    "speaker": "maguro",
    "jp": "あ　時間ですか",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_magu_a06:19",
    "speaker": "maguro",
    "jp": "それでは　また～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

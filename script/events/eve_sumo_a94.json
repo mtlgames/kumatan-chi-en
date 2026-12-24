@@ -4,25 +4,29 @@
    "id": "eve_sumo_a94:0",
    "speaker": "sumomo",
    "jp": "くまたん元気？",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a94:1",
    "speaker": "sumomo",
    "jp": "あんまりきびしく[n]しすぎないようにね",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a94:2",
    "speaker": "sumomo",
    "jp": "だからって[n]甘やかすのもダメ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   },
   {
    "id": "eve_sumo_a94:3",
    "speaker": "sumomo",
    "jp": "わがままな子に[n]なっちゃうよ",
-   "en": ""
+   "en": "",
+   "box": "shop"
   }
  ]
 }

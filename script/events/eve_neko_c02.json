@@ -4,97 +4,113 @@
    "id": "eve_neko_c02:0",
    "kind": "title",
    "jp": "絶賛やさぐれ中",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_c02:1",
    "speaker": "kumatan",
    "jp": "なんか　キゲンがわるいー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:2",
    "speaker": "nekokun",
    "jp": "つーか[n]そんな目でおれを見るなよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:3",
    "speaker": "kumatan",
    "jp": "うー　みているとハラがたつー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:4",
    "speaker": "nekokun",
    "jp": "ひでえ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:5",
    "speaker": "nekokun",
    "jp": "おれがナニしたよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:6",
    "speaker": "kumatan",
    "jp": "ナニもしていないことに[n]ハラがたつよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:7",
    "speaker": "nekokun",
    "jp": "うおっ　もしかして　あの日か？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:8",
    "speaker": "kumatan",
    "jp": "あのひ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:9",
    "speaker": "kumatan",
    "jp": "あのひってなに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:10",
    "speaker": "nekokun",
    "jp": "う　それは言い辛いな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:11",
    "speaker": "kumatan",
    "jp": "ねこくんが[n]わけのわからないこというから",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:12",
    "speaker": "kumatan",
    "jp": "よけいに　ハラがたってきたよ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:13",
    "speaker": "nekokun",
    "jp": "オレのせいかよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:14",
    "speaker": "kumatan",
    "jp": "もう　かえるクマ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_c02:15",
    "speaker": "nekokun",
    "jp": "りふじんだぜ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

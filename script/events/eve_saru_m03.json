@@ -4,157 +4,183 @@
    "id": "eve_saru_m03:0",
    "kind": "title",
    "jp": "さるじいのチュウコク",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_m03:1",
    "speaker": "kumatan",
    "jp": "んんー！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:2",
    "speaker": "kumatan",
    "jp": "ねすぎて　こしがいたいや…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:3",
    "speaker": "saruji",
    "jp": "やれやれじゃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:4",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:5",
    "speaker": "saruji",
    "jp": "おぬしは　今がたのしいかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:6",
    "speaker": "kumatan",
    "jp": "あらためて　いわれると[n]わかんないな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:7",
    "speaker": "saruji",
    "jp": "そうじゃろうなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:8",
    "speaker": "saruji",
    "jp": "ワシも昔　そんな時があった",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:9",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:10",
    "speaker": "saruji",
    "jp": "自分が[n]一番えらくなったと思った時がの",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:12",
    "speaker": "saruji",
    "jp": "しかし[n]そのあとはヒドイもんじゃったよ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:13",
    "speaker": "saruji",
    "jp": "みんなに見放されての～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:14",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:15",
    "speaker": "saruji",
    "jp": "おぬしは…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:16",
    "speaker": "saruji",
    "jp": "若いころのワシによう似ておる…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:17",
    "speaker": "kumatan",
    "jp": "く…[n]くまー！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:18",
    "speaker": "saruji",
    "jp": "な…なんじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:19",
    "speaker": "kumatan",
    "jp": "くまたん　さるじぃみたいな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:20",
    "speaker": "kumatan",
    "jp": "エログマに[n]なっちゃうんだー！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:21",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:22",
    "speaker": "saruji",
    "jp": "いや　そんなイミでわ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:23",
    "speaker": "kumatan",
    "jp": "うわーん！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:24",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_m03:25",
    "speaker": "saruji",
    "jp": "ワシが泣きたいわい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

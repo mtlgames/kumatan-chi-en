@@ -4,310 +4,361 @@
    "id": "eve_saru_a01:0",
    "kind": "title",
    "jp": "さるじい登場",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_saru_a01:1",
    "speaker": "kumatan",
    "jp": "ふぁぁ…[n]きょうはきぶんがいいなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:2",
    "speaker": "saruji",
    "kind": "narration",
    "jp": "むむ…もう少しなんじゃがなぁ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:3",
    "speaker": "kumatan",
    "jp": "ん？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:4",
    "speaker": "kumatan",
    "jp": "どこからか　こえがする",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:5",
    "speaker": "saruji",
    "kind": "narration",
    "jp": "あと　あと少しで見…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:6",
    "speaker": "kumatan",
    "jp": "ダレかいるの！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:7",
    "speaker": "saruji",
    "kind": "narration",
    "jp": "！！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:8",
    "speaker": "saruji",
    "jp": "いたたたた…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:9",
    "speaker": "kumatan",
    "jp": "わわ！[n]へんなのがふってきた！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:10",
    "speaker": "saruji",
    "jp": "変とはなんじゃ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:11",
    "speaker": "kumatan",
    "jp": "だれ？[n]それに　なにしてたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:12",
    "speaker": "saruji",
    "jp": "え…ああ[n]うしさんの…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:13",
    "speaker": "kumatan",
    "jp": "うしさんの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:14",
    "speaker": "saruji",
    "jp": "じゃないわい",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:15",
    "speaker": "kumatan",
    "jp": "？？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:16",
    "speaker": "saruji",
    "jp": "えー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:17",
    "speaker": "saruji",
    "jp": "…おぬし[n]だれじゃ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:18",
    "speaker": "kumatan",
    "jp": "くまたんのこと？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:19",
    "speaker": "saruji",
    "jp": "ほほう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:20",
    "speaker": "saruji",
    "jp": "おぬし[n]くまたんというのじゃな？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:21",
    "speaker": "kumatan",
    "jp": "よろしく～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:22",
    "speaker": "saruji",
    "jp": "じこしょうかいが[n]まだじゃったな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:23",
    "speaker": "saruji",
    "jp": "ワシの名は　さるじぃ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:24",
    "speaker": "saruji",
    "jp": "にぎわい動物園の[n]生きじびきじゃ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:25",
    "speaker": "kumatan",
    "jp": "テンションたかっ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:26",
    "speaker": "kumatan",
    "jp": "…で[n]なにしにきたの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:27",
    "speaker": "saruji",
    "jp": "うきっ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:28",
    "speaker": "saruji",
    "jp": "そ…そうじゃ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:29",
    "speaker": "saruji",
    "jp": "かわいいという　うわさの[n]くまたんに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:30",
    "speaker": "saruji",
    "jp": "わざわざ[n]あいにきたんじゃぞい！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:31",
    "speaker": "kumatan",
    "jp": "え…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:32",
    "speaker": "kumatan",
    "jp": "でも　さっき[n]くまたんのことしらな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:33",
    "speaker": "saruji",
    "jp": "そ　そうじゃったかの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:34",
    "speaker": "kumatan",
    "jp": "それに　たしか　うしさ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:35",
    "speaker": "saruji",
    "jp": "いたたたた…[n]持病のシャクが…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:36",
    "speaker": "kumatan",
    "jp": "だ…[n]だいじょうぶ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:37",
    "speaker": "saruji",
    "jp": "ふう…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:38",
    "speaker": "saruji",
    "jp": "もう大丈夫じゃ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:39",
    "speaker": "kumatan",
    "jp": "よかった～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:40",
    "speaker": "kumatan",
    "jp": "・・・・・・[n]あれ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:41",
    "speaker": "kumatan",
    "jp": "くまたん[n]なにいってたんだっけ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:42",
    "speaker": "saruji",
    "jp": "ぬ？[n]なんじゃったかのぅ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:43",
    "speaker": "kumatan",
    "jp": "まあいいや[n]これからよろしくです",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:44",
    "speaker": "saruji",
    "jp": "うむ！[n]わからないことがあれば",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:45",
    "speaker": "saruji",
    "jp": "なんでも聞くんじゃぞい？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:46",
    "speaker": "saruji",
    "jp": "さらばじゃ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:47",
    "speaker": "kumatan",
    "jp": "あれ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:48",
    "speaker": "kumatan",
    "jp": "あしもとに　なにかおちてる…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:49",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_saru_a01:50",
    "speaker": "kumatan",
    "jp": "これって　パン…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

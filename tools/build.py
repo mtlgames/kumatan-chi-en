@@ -8,6 +8,7 @@ from pathlib import Path
 import ndspy.rom
 
 import check_rom
+import engine
 import ndsrom
 import parts
 from arm9text import Arm9Text
@@ -18,14 +19,18 @@ ROM = ROOT / "rom" / "Kumatan Chi (Japan).nds"
 OUT = ROOT / "build" / "kumatan-chi_en.nds"
 
 
-def build(orig, edit=lambda name, part: None):
+def build(orig, edit=lambda name, part: None, english=False):
     """The finished image as bytes, from the original image. edit(name, part) may change each decoded part in place:
-    name is the file's path, "arm9" or "banner"."""
+    name is the file's path, "arm9" or "banner". english: with the changes of engine.py, as every real build."""
     rom = ndspy.rom.NintendoDSRom(orig)
 
     def redo(name, codec, data):
         part = codec(data)
         edit(name, part)
+        if english and name == "arm9":
+            return engine.patch(part)
+        if english and name.lower().endswith("/kumafont.nftr"):
+            engine.font(part)
         return part.save()
     for fid, path, data in parts.files(rom):
         codec = parts.codec(path)
@@ -39,7 +44,7 @@ def build(orig, edit=lambda name, part: None):
 def main():
     import script  # here, not on top: script.py imports this module
     check_rom.check()
-    data = build(ROM.read_bytes(), script.editor(script.load()))
+    data = build(ROM.read_bytes(), script.editor(script.load(), english=True), english=True)
     OUT.parent.mkdir(exist_ok=True)
     # Rewriting the same 64 MB makes the next emulator boot about 15 s slower (measured), so only write a changed image.
     same = OUT.is_file() and OUT.read_bytes() == data

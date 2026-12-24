@@ -4,73 +4,85 @@
    "id": "eve_neko_g04:0",
    "kind": "title",
    "jp": "草食くまたん",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_g04:1",
    "speaker": "nekokun",
    "jp": "なぁ　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:2",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:3",
    "speaker": "nekokun",
    "jp": "くまたんは　パンダみたいに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:4",
    "speaker": "nekokun",
    "jp": "ササとか食わねーの？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:5",
    "speaker": "kumatan",
    "jp": "んー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:6",
    "speaker": "kumatan",
    "jp": "たべる…そうだよ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:7",
    "speaker": "nekokun",
    "jp": "なんで　しらないんだ？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:8",
    "speaker": "kumatan",
    "jp": "くまは　トウミンするマエに[n]たべるみたいなんだけど…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:9",
    "speaker": "kumatan",
    "jp": "くまたん　トウミンしないから[n]わかんないや",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:10",
    "speaker": "nekokun",
    "jp": "ふ～ん…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_g04:11",
    "speaker": "nekokun",
    "jp": "おまえ[n]ねてばっかりいるのにな…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

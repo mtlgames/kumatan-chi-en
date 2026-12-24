@@ -4,97 +4,113 @@
    "id": "eve_neko_j02:0",
    "kind": "title",
    "jp": "ねこくんのホンキ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_j02:1",
    "speaker": "nekokun",
    "jp": "おっす　くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:2",
    "speaker": "kumatan",
    "jp": "あ…ねこくん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:3",
    "speaker": "nekokun",
    "jp": "さるじぃはうしのおねえさんが[n]好きみたいだな！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:4",
    "speaker": "kumatan",
    "jp": "う～ん　そうらしいね～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:5",
    "speaker": "nekokun",
    "jp": "あのじじぃにも困ったもんだな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:6",
    "speaker": "nekokun",
    "jp": "まあ　オレ的には[n]とらのおねえさんに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:7",
    "speaker": "nekokun",
    "jp": "チョッカイださなけりゃ[n]問題ないけどな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:8",
    "speaker": "kumatan",
    "jp": "おねえさんに　てをだしたら？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:9",
    "speaker": "nekokun",
    "jp": "逆さはりつけ百叩きの刑だ！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:10",
    "speaker": "kumatan",
    "jp": "ねこくん　めがホンキ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:11",
    "speaker": "nekokun",
    "jp": "彼女の敵はオレの敵！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:12",
    "speaker": "nekokun",
    "jp": "彼女のなみだは　オレのなみだ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:13",
    "speaker": "nekokun",
    "jp": "彼女は女神…[n]オレの女神ニャ！！！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:14",
    "speaker": "kumatan",
    "jp": "ねこくんって…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_j02:15",
    "speaker": "kumatan",
    "jp": "ぼうそうすると[n]きっとコワイコだ",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

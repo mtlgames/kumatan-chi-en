@@ -4,85 +4,99 @@
    "id": "eve_neko_d04:0",
    "kind": "title",
    "jp": "くまのカガミ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_neko_d04:1",
    "speaker": "nekokun",
    "jp": "よう[n]くまたん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:2",
    "speaker": "nekokun",
    "jp": "さいきん ハリキッてるじゃん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:3",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:4",
    "speaker": "kumatan",
    "jp": "でも[n]くまたんは　しいくいんさんに",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:5",
    "speaker": "kumatan",
    "jp": "あまり[n]よくおもわれてないみたい…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:6",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:7",
    "speaker": "kumatan",
    "jp": "だから[n]かわいがってもらえるように",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:8",
    "speaker": "kumatan",
    "jp": "ガンバルよ！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:9",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:10",
    "speaker": "nekokun",
    "jp": "お前…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:11",
    "speaker": "nekokun",
    "jp": "えらいにゃ～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:12",
    "speaker": "nekokun",
    "jp": "こりゃきっとあしたは大雨だな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_neko_d04:13",
    "speaker": "kumatan",
    "jp": "クマー！！どういうイミ！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }

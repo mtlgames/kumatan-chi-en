@@ -4,139 +4,162 @@
    "id": "eve_tora_h04:0",
    "kind": "title",
    "jp": "信じるオトメ",
-   "en": ""
+   "en": "",
+   "box": "title"
   },
   {
    "id": "eve_tora_h04:1",
    "speaker": "kumatan",
    "jp": "さいきん　おきゃくさんが[n]やさしいの～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:2",
    "speaker": "tora",
    "jp": "そうやろな～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:3",
    "speaker": "tora",
    "jp": "うちのところでも[n]くまたんのうわさ聞くで～",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:4",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:5",
    "speaker": "tora",
    "jp": "くまたんは　かわいいって",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:6",
    "speaker": "kumatan",
    "jp": "ほんとー！？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:7",
    "speaker": "kumatan",
    "jp": "うれしーな",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:8",
    "speaker": "tora",
    "jp": "よかったなー",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:9",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:10",
    "speaker": "tora",
    "jp": "でも　ここで[n]マンゾクしたらアカン！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:11",
    "speaker": "kumatan",
    "jp": "わっ！[n]ビックリした…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:12",
    "speaker": "tora",
    "jp": "マンゾクしたら[n]そこで終わりや！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:13",
    "speaker": "tora",
    "jp": "人生はさいごまで[n]気をぬいたらアカン！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:14",
    "speaker": "kumatan",
    "jp": "そうなんだ…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:15",
    "speaker": "tora",
    "jp": "がんばっていればいつかきっと…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:16",
    "speaker": "kumatan",
    "jp": "ふんふん",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:17",
    "speaker": "tora",
    "jp": "白馬の王子さまが[n]さらいにきてくれる！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:18",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:19",
    "speaker": "tora",
    "jp": "うちは　そう信じてる！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:20",
    "speaker": "tora",
    "jp": "ほなな　くまたん！",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:21",
    "speaker": "kumatan",
    "jp": "びっくりしたくま",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   },
   {
    "id": "eve_tora_h04:22",
    "speaker": "kumatan",
    "jp": "おねえさんの[n]めがホンキだった…",
-   "en": ""
+   "en": "",
+   "box": "bubble"
   }
  ]
 }
