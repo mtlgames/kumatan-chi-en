@@ -107,6 +107,9 @@ The font holds only the kanji the game uses, so it cannot show others.
   8 (show) at save+0x3F60: she walks off and the lesson opens about 1400 frames later.
 - The Kumatan object is at `*0x0218E2A0`; its +0x7C = 1 plays the scene where she wakes up, about 1500 frames
   without input. The warp sets 0.
+- There are two random generators: xorshift 0x020406A4 (state 0x0218E1EC) and the C library's `rand` 0x02010DD0 (state
+  0x0208E9C4), which her walks use. `rand` is seeded at boot (0x0202ED88) from console values that include the clock. The
+  warp sets both, else a scene goes a different way depending on the second it starts in.
 - The ending starts when 14 days have passed since the start time (save+0x10, seconds) and flags 0x20 (ending begun) and
   0x80 (ending seen) are clear, on the way back to state 5 (0x02047750). 0x02053310 picks the script: popularity 5000 or more `epil_a01`, later (flag 0x40)
   `a02`; below that `a03`, later `a04`.

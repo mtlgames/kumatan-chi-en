@@ -122,8 +122,10 @@ L.on_frame(function(n)
   end
   if scene and not seen and (scene.boot or memory.readbyte(t + 0x4C) == scene.state) then
     seen = n
-    -- the game's dice (xorshift, 0x020406A4) start from the clock: always the same numbers, so a scene always goes the same way
+    -- the game has two dice that start from the clock, xorshift (0x020406A4) and the C library's rand (0x02010DD0, her
+    -- walks): always the same numbers in both, so a scene always goes the same way
     for i, v in ipairs({ 123456789, 362436069, 521288629, 88675123 }) do memory.writedword(0x218E1EC + 4 * (i - 1), v) end
+    memory.writedword(0x208E9C4, 1)
     if scene.state ~= 4 and memory.readbyte(SAVE + 0xAC) == 0 then  -- a player's name, as long and wide as they get
       for i = 0, 11 do memory.writebyte(SAVE + 0xAC + i, i % 2 == 0 and 0x82 or 0x76) end
     end

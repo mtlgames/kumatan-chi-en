@@ -12,6 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 2: `tools/debug/warp.lua` enters any scene or event script about 85 frames after power-on. `scenes.tsv` has 71
     scenes with states and proof shots in `work/states/scenes/`; `tools/view.py` shows any string in the game's bubble.
     One command for all: `tools/debug_check.py`. States, screens and the save are described in `docs/re/engine.md`.
+    The warp fixes both of the game's random generators, so a scene goes the same way at any time of day.
   - Phase 3: `tools/build.py` decodes and rewrites every part it can edit (scripts, arm9 strings, fonts, tiles, palettes,
     screens, cells, textures, banner; list in `tools/parts.py`). With no edits the image is identical; `build(orig, edit)`
     is the hook for changing parts, and a test proves that edits land and nothing else moves.

@@ -22,4 +22,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Marker: log the text windows from RAM (text, width, lines, canvas) while the scenes run; comparing each marker with its box catches a wrong box assignment that a look at the sheets misses.
 - pipeline.md §Marker: a font's stored step can be 1 px short of the ink (q touched the next letter). Test ink against step for every glyph.
 - emulator-qa.md §Debug tool: fixing the game's random seed in the warp moved the actors: routes tuned before it missed their button. Fix the seed first, then time the routes.
+- emulator-qa.md §Debug tool: a game can have two random generators. With only its own one fixed, a scene failed in some runs, by the second it started in; the C library's `rand` (search arm9 for 0x41C64E6D) was seeded from the clock at boot. Prove a seed fix with 10 runs spread over several seconds, comparing a per-frame trace.
 - emulator-qa.md §Running: several projects on one machine made a 60 s scene run take 6 minutes. List the emulators with their command lines before calling it a hang, and never kill by name.
