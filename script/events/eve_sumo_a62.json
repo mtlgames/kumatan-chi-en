@@ -4,35 +4,35 @@
    "id": "eve_sumo_a62:0",
    "speaker": "sumomo",
    "jp": "え？ナップルの実？",
-   "en": "",
+   "en": "Huh?[n]The Napple fruit?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a62:1",
    "speaker": "sumomo",
    "jp": "さあ[n]どこか遠くの国で[n]とれた木の実",
-   "en": "",
+   "en": "Well, it's a fruit[n]from some faraway[n]country...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a62:2",
    "speaker": "sumomo",
    "jp": "らしいけど…",
-   "en": "",
+   "en": "...or so they say.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a62:3",
    "speaker": "sumomo",
    "jp": "ごめんね",
-   "en": "",
+   "en": "Sorry.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a62:4",
    "speaker": "sumomo",
    "jp": "わたしもくわしくは[n]わからないの",
-   "en": "",
+   "en": "I don't really know[n]much about it[n]either.",
    "box": "shop"
   }
  ]

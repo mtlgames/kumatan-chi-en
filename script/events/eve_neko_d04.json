@@ -4,98 +4,98 @@
    "id": "eve_neko_d04:0",
    "kind": "title",
    "jp": "くまのカガミ",
-   "en": "",
+   "en": "A Model Bear",
    "box": "title"
   },
   {
    "id": "eve_neko_d04:1",
    "speaker": "nekokun",
    "jp": "よう[n]くまたん",
-   "en": "",
+   "en": "Yo,[n]Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:2",
    "speaker": "nekokun",
    "jp": "さいきん ハリキッてるじゃん",
-   "en": "",
+   "en": "Ya sure are fired up lately.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:3",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": "",
+   "en": "Yep!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:4",
    "speaker": "kumatan",
    "jp": "でも[n]くまたんは　しいくいんさんに",
-   "en": "",
+   "en": "But the keeper...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:5",
    "speaker": "kumatan",
    "jp": "あまり[n]よくおもわれてないみたい…",
-   "en": "",
+   "en": "doesn't seem to like[n]Kumatan very much...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:6",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:7",
    "speaker": "kumatan",
    "jp": "だから[n]かわいがってもらえるように",
-   "en": "",
+   "en": "So to get some more love,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:8",
    "speaker": "kumatan",
    "jp": "ガンバルよ！",
-   "en": "",
+   "en": "Kumatan'll do her best!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:9",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:10",
    "speaker": "nekokun",
    "jp": "お前…",
-   "en": "",
+   "en": "Aw, bear cub...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:11",
    "speaker": "nekokun",
    "jp": "えらいにゃ～",
-   "en": "",
+   "en": "What a good girl, nya~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:12",
    "speaker": "nekokun",
    "jp": "こりゃきっとあしたは大雨だな",
-   "en": "",
+   "en": "Guess pigs'll be flyin'[n]by tomorrow.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d04:13",
    "speaker": "kumatan",
    "jp": "クマー！！どういうイミ！？",
-   "en": "",
+   "en": "Kumaaa!! What's that[n]supposed to mean!?",
    "box": "bubble"
   }
  ]

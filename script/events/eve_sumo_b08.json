@@ -4,21 +4,21 @@
    "id": "eve_sumo_b08:0",
    "speaker": "sumomo",
    "jp": "トイレ中の[n]くまたんに",
-   "en": "",
+   "en": "When Kumatan's[n]on the toilet...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b08:1",
    "speaker": "sumomo",
    "jp": "ちょっかい[n]出したりしてない？",
-   "en": "",
+   "en": "...you don't tease[n]her, do you?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b08:2",
    "speaker": "sumomo",
    "jp": "あんまり[n]やりすぎると[n]おこっちゃうよ",
-   "en": "",
+   "en": "She'll get mad[n]if you overdo it.",
    "box": "shop"
   }
  ]

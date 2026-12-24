@@ -4,77 +4,77 @@
    "id": "eve_furo_d02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_d02:1",
    "speaker": "ushi",
    "jp": "うふ～",
-   "en": "",
+   "en": "Ooohhh~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:2",
    "speaker": "ushi",
    "jp": "い～キモチかモ～",
-   "en": "",
+   "en": "This feels sooo gooood,[n]moo-ybe~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:4",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": "",
+   "en": "Oh myyy~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:5",
    "speaker": "ushi",
    "jp": "忘れてた♪",
-   "en": "",
+   "en": "I almost forgooot♪",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:6",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": "",
+   "en": "What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:7",
    "speaker": "ushi",
    "jp": "くまたんの[n]人気度についてなの～",
-   "en": "",
+   "en": "It's about your popularity,[n]Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:8",
    "speaker": "kumatan",
    "jp": "え…",
-   "en": "",
+   "en": "Oh...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:9",
    "speaker": "kumatan",
    "jp": "ドキドキ",
-   "en": "",
+   "en": "Ba-dump, ba-dump.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:10",
    "speaker": "ushi",
    "jp": "え～っと～♪",
-   "en": "",
+   "en": "Let me seeee~♪",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "ushi",
    "kind": "variant 1",
    "jp": "…ハッ[n]チョウシのりやがって…",
-   "en": "",
+   "en": "...Hah.[n]Cocky little punk...",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "ushi",
    "kind": "variant 2",
    "jp": "ちょっと人気あるわね～[n]なぜかしらね～",
-   "en": "",
+   "en": "You're a bit popular, huuuh~[n]I wonder whyyy~",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "ushi",
    "kind": "variant 3",
    "jp": "そこそこね～[n]まあいいんじゃない？",
-   "en": "",
+   "en": "It's so-sooo~[n]Well, isn't that okaaay?",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "ushi",
    "kind": "variant 4",
    "jp": "あら♪[n]あまり人気ないみたね～",
-   "en": "",
+   "en": "Oh my♪ You don't seem to[n]be very popular at aaall~",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "ushi",
    "kind": "variant 5",
    "jp": "ダメダメよ～[n]わかってるとおもうけど～",
-   "en": "",
+   "en": "Hopeless, just hopeleeess~[n]But you knew that, didn't you~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": "",
+   "en": "Thank you! Kumatan'll[n]keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:18",
    "speaker": "ushi",
    "jp": "うふ♪[n]さんこうになった？",
-   "en": "",
+   "en": "Teehee♪[n]Was that any help?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:19",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:20",
    "speaker": "ushi",
    "jp": "そろそろ　でるわね～",
-   "en": "",
+   "en": "I'd better get out soooon~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d02:21",
    "speaker": "kumatan",
    "jp": "くまたんも～",
-   "en": "",
+   "en": "Kumatan toooo~",
    "box": "bubble"
   }
  ]

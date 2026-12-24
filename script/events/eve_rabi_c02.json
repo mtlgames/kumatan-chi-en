@@ -4,105 +4,105 @@
    "id": "eve_rabi_c02:0",
    "kind": "title",
    "jp": "らびたんの部屋",
-   "en": "",
+   "en": "Rabitan's Room",
    "box": "title"
   },
   {
    "id": "eve_rabi_c02:1",
    "speaker": "kumatan",
    "jp": "らびたんの へやって",
-   "en": "",
+   "en": "You know, Rabitan,[n]your room's",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:2",
    "speaker": "kumatan",
    "jp": "ちょっとマニアだよね",
-   "en": "",
+   "en": "kind of nerdy, huh?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:3",
    "speaker": "rabitan",
    "jp": "なっ！？",
-   "en": "",
+   "en": "Wha-!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:4",
    "speaker": "rabitan",
    "jp": "聞きずてなりませんわっ",
-   "en": "",
+   "en": "I cannot let that pass!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:5",
    "speaker": "rabitan",
    "jp": "てっかいを要求しますわっ",
-   "en": "",
+   "en": "I demand that you[n]take that back!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:6",
    "speaker": "kumatan",
    "jp": "センスうたがう…",
-   "en": "",
+   "en": "Kumatan questions[n]your taste...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:7",
    "speaker": "rabitan",
    "jp": "まあっ[n]こんなにラブリーで",
-   "en": "",
+   "en": "Well! There is hardly[n]another room anywhere",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:8",
    "speaker": "rabitan",
    "jp": "ごうかな部屋は[n]そうそうないですわよ！？",
-   "en": "",
+   "en": "as lovely and luxurious[n]as this one!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:9",
    "speaker": "kumatan",
    "jp": "でも　そのでっかいニンギョウは",
-   "en": "",
+   "en": "But that great big doll",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:10",
    "speaker": "kumatan",
    "jp": "かわいくないと　おもうけど～",
-   "en": "",
+   "en": "isn't very cute,[n]if you ask Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:11",
    "speaker": "rabitan",
    "jp": "むきーっ！",
-   "en": "",
+   "en": "Grrrr!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:12",
    "speaker": "rabitan",
    "jp": "大モッコス様の悪口は[n]ゆるしませんことよ！",
-   "en": "",
+   "en": "I will not have you insult[n]the great Mokkos-sama!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_c02:14",
    "speaker": "kumatan",
    "jp": "そのなまえも[n]どうかとおもうクマ～",
-   "en": "",
+   "en": "That name's kind of iffy[n]too, kuma~",
    "box": "bubble"
   }
  ]

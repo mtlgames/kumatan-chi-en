@@ -4,56 +4,56 @@
    "id": "eve_sumo_a41:0",
    "speaker": "sumomo",
    "jp": "ねえねえ",
-   "en": "",
+   "en": "Hey, hey.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:1",
    "speaker": "sumomo",
    "jp": "とつぜんなんだけど",
-   "en": "",
+   "en": "This is a bit[n]sudden, but...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:2",
    "speaker": "sumomo",
    "jp": "わたしって[n]まわりから",
-   "en": "",
+   "en": "When people[n]look at me...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:3",
    "speaker": "sumomo",
    "jp": "どんな風に[n]見られてるのかな？",
-   "en": "",
+   "en": "...what kind of[n]girl do you think[n]they see?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:4",
    "speaker": "sumomo",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:5",
    "speaker": "sumomo",
    "jp": "おちつきがない子？",
-   "en": "",
+   "en": "One who can't[n]sit still?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:6",
    "speaker": "sumomo",
    "jp": "・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a41:7",
    "speaker": "sumomo",
    "jp": "ばっかじゃないの？",
-   "en": "",
+   "en": "What are you,[n]stupid?",
    "box": "shop"
   }
  ]

@@ -4,98 +4,98 @@
    "id": "eve_ushi_e05:0",
    "kind": "title",
    "jp": "トクギ？",
-   "en": "",
+   "en": "A Special Talent?",
    "box": "title"
   },
   {
    "id": "eve_ushi_e05:1",
    "speaker": "kumatan",
    "jp": "ねえねえ　おねえさん",
-   "en": "",
+   "en": "Hey, hey, Big Sis.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:2",
    "speaker": "ushi",
    "jp": "な～に～？",
-   "en": "",
+   "en": "What is iiit~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:3",
    "speaker": "kumatan",
    "jp": "おねえさんって[n]なにかトクギとかある？",
-   "en": "",
+   "en": "Do you have any[n]special talents?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:4",
    "speaker": "ushi",
    "jp": "もちろん～",
-   "en": "",
+   "en": "But of course~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:5",
    "speaker": "ushi",
    "jp": "すっごいのがあるかモよ～♪",
-   "en": "",
+   "en": "Moo-ybe even[n]an amazing one~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:6",
    "speaker": "kumatan",
    "jp": "そうなの！？",
-   "en": "",
+   "en": "You do!?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:7",
    "speaker": "kumatan",
    "jp": "みせてみせて～",
-   "en": "",
+   "en": "Show Kumatan, show Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:8",
    "speaker": "ushi",
    "jp": "うふっ　いくわよ～",
-   "en": "",
+   "en": "Heehee, here I go~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:9",
    "speaker": "ushi",
    "jp": "目をつぶったら～",
-   "en": "",
+   "en": "Once I close my eyes~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:10",
    "speaker": "ushi",
    "jp": "３秒で寝れます～",
-   "en": "",
+   "en": "I'm asleep in[n]three seconds~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:12",
    "speaker": "ushi",
    "jp": "ぐう…[n]むにゃむにゃ…",
-   "en": "",
+   "en": "Zzz...[n]Mumble, mumble...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e05:13",
    "speaker": "kumatan",
    "jp": "なにコレ？",
-   "en": "",
+   "en": "What even is this?",
    "box": "bubble"
   }
  ]

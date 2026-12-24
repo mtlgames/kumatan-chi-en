@@ -4,175 +4,175 @@
    "id": "eve_rabi_e02:0",
    "kind": "title",
    "jp": "オトメのたしなみ",
-   "en": "",
+   "en": "Maidenly Pursuits",
    "box": "title"
   },
   {
    "id": "eve_rabi_e02:1",
    "speaker": "kumatan",
    "jp": "らびたん～",
-   "en": "",
+   "en": "Rabitan~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:2",
    "speaker": "rabitan",
    "jp": "あら[n]ごきげんよう",
-   "en": "",
+   "en": "Oh my.[n]Good day to you.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:3",
    "speaker": "kumatan",
    "jp": "らびたんのシュミってどんなの？",
-   "en": "",
+   "en": "What are your hobbies,[n]Rabitan?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:4",
    "speaker": "rabitan",
    "jp": "うさ？",
-   "en": "",
+   "en": "Usa?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:5",
    "speaker": "rabitan",
    "jp": "そうですわね…",
-   "en": "",
+   "en": "Let me see...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:6",
    "speaker": "rabitan",
    "jp": "お人形さんを[n]集めていますわよ",
-   "en": "",
+   "en": "I collect dolls,[n]my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:7",
    "speaker": "kumatan",
    "jp": "わぁ　おんなのこっぽい～",
-   "en": "",
+   "en": "Wow, that's so girly~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:8",
    "speaker": "rabitan",
    "jp": "わたくしも　オトメですわ",
-   "en": "",
+   "en": "I too am a maiden,[n]you know.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:9",
    "speaker": "rabitan",
    "jp": "少女のたしなみですもの[n]とうぜんですわよ",
-   "en": "",
+   "en": "It is a proper pursuit for[n]a young lady, naturally.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:10",
    "speaker": "kumatan",
    "jp": "くまたんも[n]オニンギョウ　ほしい～",
-   "en": "",
+   "en": "Kumatan wants[n]a doll too~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:11",
    "speaker": "kumatan",
    "jp": "どんなのがいいかな…",
-   "en": "",
+   "en": "What kind would be good...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:12",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": "",
+   "en": "Let me see~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:13",
    "speaker": "rabitan",
    "jp": "ブードゥー人形なんて[n]いいと思いますわよ",
-   "en": "",
+   "en": "A voodoo doll would be[n]a fine choice, I dare say.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:14",
    "speaker": "kumatan",
    "jp": "ブードゥー…ニンギョウ？",
-   "en": "",
+   "en": "A voodoo... doll?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:15",
    "speaker": "rabitan",
    "jp": "こうふくの　お人形ですわ…",
-   "en": "",
+   "en": "It is a doll that[n]brings happiness...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:16",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": "",
+   "en": "Ooh, really~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:17",
    "speaker": "rabitan",
    "jp": "ノロイのワラ人形[n]みたいですけど",
-   "en": "",
+   "en": "It does look like a straw[n]doll for laying curses,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:18",
    "speaker": "kumatan",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:19",
    "speaker": "rabitan",
    "jp": "これがまた…",
-   "en": "",
+   "en": "but that is just what[n]makes it so...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:20",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": "",
+   "en": "Kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:21",
    "speaker": "kumatan",
    "jp": "くま～！",
-   "en": "",
+   "en": "Kumaaa~!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:22",
    "speaker": "rabitan",
    "jp": "かわい…",
-   "en": "",
+   "en": "ador...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:23",
    "speaker": "rabitan",
    "jp": "どうしたのかしら？",
-   "en": "",
+   "en": "Whatever is the matter?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e02:24",
    "speaker": "rabitan",
    "jp": "なにかおびえていたような…",
-   "en": "",
+   "en": "She seemed frightened[n]of something...",
    "box": "bubble"
   }
  ]

@@ -4,21 +4,21 @@
    "id": "eve_sumo_a64:0",
    "speaker": "sumomo",
    "jp": "最近このあたりで[n]魚のにおいが[n]するんだけど",
-   "en": "",
+   "en": "It's been smelling[n]of fish around[n]here lately.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a64:1",
    "speaker": "sumomo",
    "jp": "ネコがうろうろ[n]してるのも",
-   "en": "",
+   "en": "And there's a cat[n]prowling about...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a64:2",
    "speaker": "sumomo",
    "jp": "そのせいなのかなあ",
-   "en": "",
+   "en": "I wonder if the[n]smell is what[n]brings it here.",
    "box": "shop"
   }
  ]

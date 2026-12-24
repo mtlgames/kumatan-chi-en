@@ -4,77 +4,77 @@
    "id": "eve_furo_a02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_a02:1",
    "speaker": "rabitan",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "Haah...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:2",
    "speaker": "rabitan",
    "jp": "生きかえりますわ～",
-   "en": "",
+   "en": "I feel simply reborn~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:4",
    "speaker": "rabitan",
    "jp": "あら…",
-   "en": "",
+   "en": "Oh my...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:5",
    "speaker": "rabitan",
    "jp": "わすれるところでしたわ",
-   "en": "",
+   "en": "I very nearly forgot.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:6",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:7",
    "speaker": "rabitan",
    "jp": "くまたんの人気度のことですわ",
-   "en": "",
+   "en": "It is about your popularity,[n]Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:8",
    "speaker": "kumatan",
    "jp": "どんなヒョウカなんだろ…",
-   "en": "",
+   "en": "Wonder how Kumatan's doing...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:9",
    "speaker": "kumatan",
    "jp": "きになるクマ…",
-   "en": "",
+   "en": "Kumatan wants to know, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:10",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": "",
+   "en": "Let me see, my dear~",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "rabitan",
    "kind": "variant 1",
    "jp": "とても人気がありますわ[n]うらやましいですわね～",
-   "en": "",
+   "en": "You are ever so popular.[n]I am simply green with envy~",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "rabitan",
    "kind": "variant 2",
    "jp": "いいかんじですわ[n]その調子ですわよ",
-   "en": "",
+   "en": "Things look rather nice.[n]Do keep it up, my dear.",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "rabitan",
    "kind": "variant 3",
    "jp": "そこそこですわね～[n]まあ悪くはないですわ",
-   "en": "",
+   "en": "Middling, I dare say~[n]Well, it is not bad.",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "rabitan",
    "kind": "variant 4",
    "jp": "お客さん[n]ちょっと引きぎみですわよ",
-   "en": "",
+   "en": "Your audience is backing away[n]just a little, my dear.",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "rabitan",
    "kind": "variant 5",
    "jp": "はっきり言って[n]ぜんぜんダメですわ",
-   "en": "",
+   "en": "To be perfectly frank,[n]it is simply hopeless.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": "",
+   "en": "Thank you! Kumatan'll[n]keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:18",
    "speaker": "rabitan",
    "jp": "おほほほ…",
-   "en": "",
+   "en": "Ohohoho...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:19",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:20",
    "speaker": "rabitan",
    "jp": "そろそろあがりましょうか？",
-   "en": "",
+   "en": "Shall we be getting out soon?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_a02:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": "",
+   "en": "Yeah, let's~",
    "box": "bubble"
   }
  ]

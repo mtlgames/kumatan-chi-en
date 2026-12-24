@@ -4,140 +4,140 @@
    "id": "eve_saru_c01:0",
    "kind": "title",
    "jp": "気になるお肌",
-   "en": "",
+   "en": "Skin Troubles",
    "box": "title"
   },
   {
    "id": "eve_saru_c01:1",
    "speaker": "kumatan",
    "jp": "はあ…",
-   "en": "",
+   "en": "Haah...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:2",
    "speaker": "kumatan",
    "jp": "なんかイライラする～",
-   "en": "",
+   "en": "Kumatan's all cranky~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:3",
    "speaker": "saruji",
    "jp": "くまたんよ…",
-   "en": "",
+   "en": "Kumatan, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:4",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:5",
    "speaker": "saruji",
    "jp": "い　いや…",
-   "en": "",
+   "en": "N-Nothin'...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:6",
    "speaker": "saruji",
    "jp": "ちょっと[n]言いたいことがあるんじゃが…",
-   "en": "",
+   "en": "There's just somethin'[n]I'd like to say...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:7",
    "speaker": "kumatan",
    "jp": "いうなら　はやくして！",
-   "en": "",
+   "en": "If you're gonna say it,[n]hurry up!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:8",
    "speaker": "kumatan",
    "jp": "くまたん　きげんがわるいの",
-   "en": "",
+   "en": "Kumatan's in a bad mood.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:9",
    "speaker": "saruji",
    "jp": "じじぃは…",
-   "en": "",
+   "en": "This old codger only...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:10",
    "speaker": "saruji",
    "jp": "イライラは　ビヨウに悪いぞよ",
-   "en": "",
+   "en": "Crankiness is bad[n]for yer looks, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:11",
    "speaker": "saruji",
    "jp": "…と言いたいんじゃ～",
-   "en": "",
+   "en": "...wanted to tell ye that~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:12",
    "speaker": "kumatan",
    "jp": "ええ！！",
-   "en": "",
+   "en": "Whaaat!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:13",
    "speaker": "kumatan",
    "jp": "そうなの！？",
-   "en": "",
+   "en": "It is!?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:14",
    "speaker": "saruji",
    "jp": "そうじゃ！！",
-   "en": "",
+   "en": "Aye, that it is!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:15",
    "speaker": "saruji",
    "jp": "おはだがアレて　顔が",
-   "en": "",
+   "en": "Yer skin gets rough,[n]and yer face turns",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:16",
    "speaker": "saruji",
    "jp": "アスファルトのように[n]デコボコになるぞい！",
-   "en": "",
+   "en": "as bumpy as an old[n]asphalt road, by gum!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:17",
    "speaker": "kumatan",
    "jp": "く…[n]くまたん…",
-   "en": "",
+   "en": "Ku...[n]Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:18",
    "speaker": "kumatan",
    "jp": "イライラするのやめる～",
-   "en": "",
+   "en": "Kumatan won't be[n]cranky anymore~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c01:19",
    "speaker": "saruji",
    "jp": "うむ！[n]そうせい！！",
-   "en": "",
+   "en": "Aye![n]That's the spirit, lass!!",
    "box": "bubble"
   }
  ]

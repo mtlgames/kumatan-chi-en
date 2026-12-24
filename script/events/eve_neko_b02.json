@@ -4,112 +4,112 @@
    "id": "eve_neko_b02:0",
    "kind": "title",
    "jp": "もうねる",
-   "en": "",
+   "en": "Off to Bed",
    "box": "title"
   },
   {
    "id": "eve_neko_b02:1",
    "speaker": "kumatan",
    "jp": "しょぼーん…",
-   "en": "",
+   "en": "Gloooom...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:2",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:3",
    "speaker": "kumatan",
    "jp": "くまたん　もうトウミンしたい…",
-   "en": "",
+   "en": "Kumatan just wants[n]to hibernate now...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:4",
    "speaker": "nekokun",
    "jp": "ほとんど　ねてるじゃん",
-   "en": "",
+   "en": "Ya barely wake up as it is.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:5",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": "",
+   "en": "Kumaaa.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:6",
    "speaker": "nekokun",
    "jp": "なんか食いたいものはないか？",
-   "en": "",
+   "en": "Anything ya feel like eatin'?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:7",
    "speaker": "kumatan",
    "jp": "あい…かな？",
-   "en": "",
+   "en": "Love... maybe?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:8",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:9",
    "speaker": "nekokun",
    "jp": "それは食いもんじゃねーだろ…",
-   "en": "",
+   "en": "That ain't food...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:10",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": "",
+   "en": "Kumaaa.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:11",
    "speaker": "nekokun",
    "jp": "しょうがねーな～",
-   "en": "",
+   "en": "Man, what am I[n]gonna do with ya~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:12",
    "speaker": "nekokun",
    "jp": "オレ様の愛を[n]少しだけ分けてやる！",
-   "en": "",
+   "en": "Fine, yours truly'll spare ya[n]a little of his love!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:13",
    "speaker": "kumatan",
    "jp": "すこしって？",
-   "en": "",
+   "en": "How little?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:14",
    "speaker": "nekokun",
    "jp": "一グラムほど",
-   "en": "",
+   "en": "About one gram.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b02:15",
    "speaker": "kumatan",
    "jp": "すくなっ！",
-   "en": "",
+   "en": "That's tiny!",
    "box": "bubble"
   }
  ]

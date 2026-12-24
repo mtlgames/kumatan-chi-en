@@ -4,35 +4,35 @@
    "id": "eve_sumo_b18:0",
    "speaker": "sumomo",
    "jp": "ここで売ってる[n]家具の中には",
-   "en": "",
+   "en": "Some of the[n]furniture we[n]sell here...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b18:1",
    "speaker": "sumomo",
    "jp": "服とかが付いて[n]いるものもあるよ",
-   "en": "",
+   "en": "...comes with[n]clothes and such.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b18:2",
    "speaker": "sumomo",
    "jp": "部屋だけじゃなくて",
-   "en": "",
+   "en": "So don't just think[n]about the room.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b18:3",
    "speaker": "sumomo",
    "jp": "くまたんの[n]ファッションにも",
-   "en": "",
+   "en": "Give some thought[n]to Kumatan's[n]fashion...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b18:4",
    "speaker": "sumomo",
    "jp": "気を使ってあげてね",
-   "en": "",
+   "en": "...as well, okay?",
    "box": "shop"
   }
  ]

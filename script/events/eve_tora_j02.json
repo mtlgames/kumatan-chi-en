@@ -4,175 +4,175 @@
    "id": "eve_tora_j02:0",
    "kind": "title",
    "jp": "本当の私を見て！",
-   "en": "",
+   "en": "See the Real Me!",
    "box": "title"
   },
   {
    "id": "eve_tora_j02:1",
    "speaker": "tora",
    "jp": "く～またん",
-   "en": "",
+   "en": "Kuuumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:2",
    "speaker": "kumatan",
    "jp": "あ　おねえさん",
-   "en": "",
+   "en": "Oh, Big Sis!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:3",
    "speaker": "tora",
    "jp": "ちょっとくまたんに[n]相談があるんや",
-   "en": "",
+   "en": "I got somethin'[n]to ask ya, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:4",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:5",
    "speaker": "tora",
    "jp": "今度　どうぶつえんの[n]パンフレットに",
-   "en": "",
+   "en": "Y'see, they're puttin'[n]a photo of me",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:6",
    "speaker": "tora",
    "jp": "うちの写真がのることが[n]決まったんやけど",
-   "en": "",
+   "en": "in the zoo's[n]next pamphlet.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:7",
    "speaker": "tora",
    "jp": "ちょっと[n]いけん聞かせてくれる？",
-   "en": "",
+   "en": "Mind tellin' me[n]what ya think, hon?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:8",
    "speaker": "kumatan",
    "jp": "いいよ～",
-   "en": "",
+   "en": "Sure~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:9",
    "speaker": "tora",
    "jp": "かんがえたんやけど…",
-   "en": "",
+   "en": "So here's my idea...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:10",
    "speaker": "tora",
    "jp": "こう　かわいいフリルの付いた[n]スカートでヒラ～とか",
-   "en": "",
+   "en": "Maybe twirlin' around[n]in a cute, frilly skirt,",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:11",
    "speaker": "tora",
    "jp": "ネコミミ付けて[n]ニャンニャンとかどうやろ？",
-   "en": "",
+   "en": "or goin' \"meow, meow\"[n]in a pair of cat ears?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:12",
    "speaker": "kumatan",
    "jp": "フリル…ネコ？",
-   "en": "",
+   "en": "Frills... Cat?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:13",
    "speaker": "tora",
    "jp": "うちはネコ科やねんから[n]お手のモノやし",
-   "en": "",
+   "en": "I'm in the cat family,[n]so I'd be a natural!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:14",
    "speaker": "kumatan",
    "jp": "んん～",
-   "en": "",
+   "en": "Hmmm~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:15",
    "speaker": "kumatan",
    "jp": "おねえさんには[n]にあわないとおもうくま～",
-   "en": "",
+   "en": "Kumatan doesn't think[n]it'd suit you, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:16",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:17",
    "speaker": "kumatan",
    "jp": "おねえさんには[n]カッコイイドレスとかが",
-   "en": "",
+   "en": "Kumatan thinks a cool[n]dress or something",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:18",
    "speaker": "kumatan",
    "jp": "にあうと　くまたんおもうな！",
-   "en": "",
+   "en": "would look really good[n]on you, Big Sis!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:19",
    "speaker": "tora",
    "jp": "そ　そうやな…",
-   "en": "",
+   "en": "Y-Yeah, I reckon so...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:20",
    "speaker": "tora",
    "jp": "悪いくまたん[n]ジョークやジョーク",
-   "en": "",
+   "en": "Sorry, Kumatan! I was[n]jokin', just jokin'!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:21",
    "speaker": "kumatan",
    "jp": "な～んだ そうか～♪",
-   "en": "",
+   "en": "Oh, is that all~♪",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:22",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:23",
    "speaker": "tora",
    "jp": "じゃあなくまたん！！",
-   "en": "",
+   "en": "See ya, Kumatan!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j02:24",
    "speaker": "kumatan",
    "jp": "おねえさん？",
-   "en": "",
+   "en": "Big Sis?",
    "box": "bubble"
   }
  ]

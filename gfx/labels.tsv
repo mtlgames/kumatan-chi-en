@@ -1,0 +1,87 @@
+kind	cell	jp	en
+done	22	購入しました	Bought!
+done	27	売却しました	Sold!
+done	32	設置しました	Placed!
+done	37	撤去しました	Removed!
+done	42	交換しました	Swapped!
+done	47	変更しました	Changed!
+done	52	消去しました	Deleted!
+done	57	セーブしました	Saved!
+done	62	登録しました	All set!
+done	67	外しました	Taken off!
+tag	74	設置中	Placed
+tag	76	使用中	In use
+tag	77	コンプリート！	Complete!
+tag	78	フリープレイ！	Free play!
+tag	79	おけいこ	Practice
+tag	80	くまたんショー	Kumatan Show
+tag	81	キープ	Keep
+tag	82	貧乏	Shabby
+tag	83	洋風	Western
+tag	84	和風	Japanese
+tag	85	ファンシー	Cute
+tag	86	高級	Luxury
+tag	87	民族	Folk
+tag	88	未来	Future
+value	89	所持数	Owned
+value	90	うれしい	Happy
+value	91	たのしい	Cheerful
+value	92	かなしい	Sad
+value	93	やるきなし	Unmotivated
+value	94	いかり	Angry
+value	95	びみょう	So-so
+value	96	いっぱい	Full
+value	97	まんぞく	Satisfied
+value	98	ふつう	Fine
+value	99	すいた…	Peckish
+value	100	はらぺこ	Starving
+value	101	とてもすき	Loves you
+value	102	すき	Likes you
+value	103	まぁまぁ	It's okay
+value	104	きらい	Dislikes you
+value	105	だいきらい	Hates you
+value	106	なまいき	Bratty
+value	107	どんぞこ	Rock Bottom
+button	135	買う	Buy
+button	144	写真を売る	Sell photos
+button	153	話をする	Talk
+button	162	やめる	Quit
+button	171	戻る	Back
+button	180	キャンセル	Cancel
+button	189	決定	OK
+button	198	購入	Buy
+button	207	設置	Place
+button	216	撤去	Remove
+button	225	変更	Change
+button	234	家具	Furniture
+button	243	遊具	Playthings
+button	252	リフォーム	Remodel
+button	261	アイテム	Items
+button	270	食べ物	Food
+button	279	飲み物	Drinks
+button	288	写真	Photos
+button	297	過去リスト	Past list
+button	306	おけいこ	Practice
+button	315	くまたんショー	Kumatan Show
+button	324	はい	Yes
+button	333	いいえ	No
+button	342	おけいこ道具	Practice props
+button	351	チュートリアル	Tutorials
+button	360	イメチェン	Makeover
+button	369	登録	Set
+menu	2	セーブ	Save
+menu	8	アルバム	Album
+menu	14	お買い物	Shop
+menu	20	おけいこ	Practice
+menu	26	ふれあう	Touch
+drama	1	プロローグ	Prologue
+drama	2	エピローグ	Epilogue
+drama	3	くまたんと らびたん	Kumatan & Rabitan
+drama	4	くまたんと ねこくん	Kumatan & Neko-kun
+drama	5	くまたんと とらのおねえさん	Kumatan & Big Sis Tora
+drama	6	くまたんと うしのおねえさん	Kumatan & Big Sis Ushi
+drama	7	くまたんと さるじぃ	Kumatan & Sarujii
+drama	8	さるじぃと ちび＆ちょび	Sarujii & Chibi & Chobi
+drama	9	まぐろうの ビデオレター	Maguro's Video Letters
+drama	10	くまたん	Kumatan
+drama	11	すもも	Sumomo

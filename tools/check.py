@@ -19,15 +19,25 @@ def run(path):
     return path.name, r.returncode, r.stdout
 
 
+def lint():
+    """The English of script/: every entry filled, codes kept, glossary, and the room of its box."""
+    r = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "batches.py"), "lint"], cwd=ROOT,
+                       stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8")
+    return r.returncode, r.stdout
+
+
 def main():
     files = sorted((ROOT / "tests").glob("test_*.py"))
     bad = 0
     with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+        text = pool.submit(lint)
         for name, code, out in pool.map(run, files):
             bad += code != 0
             print(out if code else f"{name}: {out.strip().splitlines()[-1]}")
-    print(f"{len(files) - bad} of {len(files)} test files passed")
-    return 1 if bad or not files else 0
+        code, out = text.result()
+    print(out if code else f"script/: {out.strip().splitlines()[-1]}")
+    print(f"{len(files) - bad} of {len(files)} test files passed" + ("; the text lint FAILED" if code else ""))
+    return 1 if bad or code or not files else 0
 
 
 if __name__ == "__main__":

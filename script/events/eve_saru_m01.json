@@ -4,119 +4,119 @@
    "id": "eve_saru_m01:0",
    "kind": "title",
    "jp": "またねてました",
-   "en": "",
+   "en": "Asleep Yet Again",
    "box": "title"
   },
   {
    "id": "eve_saru_m01:1",
    "speaker": "kumatan",
    "jp": "ねても　ねても　スゴクねむい～",
-   "en": "",
+   "en": "Kumatan sleeps and sleeps[n]and she's still sooo sleepy~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:2",
    "speaker": "saruji",
    "jp": "それは　ねすぎではないかの？",
-   "en": "",
+   "en": "Aren't ye just sleepin'[n]too much, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:3",
    "speaker": "kumatan",
    "jp": "やるきもない～",
-   "en": "",
+   "en": "Got no motivation, either~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:4",
    "speaker": "saruji",
    "jp": "五月病かの？",
-   "en": "",
+   "en": "A touch of the May[n]blues, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:5",
    "speaker": "kumatan",
    "jp": "れんしゅうなんか　したくない～",
-   "en": "",
+   "en": "Kumatan doesn't wanna[n]practice~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:6",
    "speaker": "saruji",
    "jp": "コレ！[n]くまたん！！",
-   "en": "",
+   "en": "Hey, now![n]Kumatan!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:7",
    "speaker": "kumatan",
    "jp": "ちょっとてをぬいても[n]わかんないよ～",
-   "en": "",
+   "en": "Nobody'll notice if you[n]slack off a little~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:8",
    "speaker": "saruji",
    "jp": "くまたんよ…",
-   "en": "",
+   "en": "Kumatan, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:9",
    "speaker": "saruji",
    "jp": "じじぃは悲しいぞい",
-   "en": "",
+   "en": "Ye're makin' an old codger[n]sad, I tell ye.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:10",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:11",
    "speaker": "saruji",
    "jp": "ワシの知っている　くまたんは",
-   "en": "",
+   "en": "The Kumatan I know",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:12",
    "speaker": "saruji",
    "jp": "もっと　すなおで[n]イイ子じゃったよ？",
-   "en": "",
+   "en": "was a much sweeter lass,[n]and such a good girl, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:14",
    "speaker": "saruji",
    "jp": "・・・・・・[n]このパターンは…",
-   "en": "",
+   "en": "......[n]Wait, I know this one...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:15",
    "speaker": "kumatan",
    "jp": "ぐう…",
-   "en": "",
+   "en": "Zzzzz...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m01:16",
    "speaker": "saruji",
    "jp": "やっぱり！！",
-   "en": "",
+   "en": "I knew it!!",
    "box": "bubble"
   }
  ]

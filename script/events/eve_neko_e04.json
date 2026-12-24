@@ -4,126 +4,126 @@
    "id": "eve_neko_e04:0",
    "kind": "title",
    "jp": "雨よふれ～！",
-   "en": "",
+   "en": "Come On, Rain~!",
    "box": "title"
   },
   {
    "id": "eve_neko_e04:1",
    "speaker": "kumatan",
    "jp": "あ　ねこくん　いいトコに",
-   "en": "",
+   "en": "Oh, Neko-kun![n]Just in time!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:2",
    "speaker": "nekokun",
    "jp": "ん？　なんだいクマ公",
-   "en": "",
+   "en": "Hm? What's up, bear cub?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:3",
    "speaker": "kumatan",
    "jp": "ネコがカオをあらうと[n]あめがふるって　ホント？",
-   "en": "",
+   "en": "If a cat washes its face,[n]does it really rain?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:4",
    "speaker": "nekokun",
    "jp": "…にゃ？",
-   "en": "",
+   "en": "...Nya?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:5",
    "speaker": "nekokun",
    "jp": "うーんそんな話を[n]聞いたことがあるような…",
-   "en": "",
+   "en": "Hmm, I think I've heard[n]somethin' like that...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:6",
    "speaker": "kumatan",
    "jp": "やってみて！やってみて！",
-   "en": "",
+   "en": "Try it! Try it!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:7",
    "speaker": "nekokun",
    "jp": "えー！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:8",
    "speaker": "nekokun",
    "jp": "…しゃーねーなぁ",
-   "en": "",
+   "en": "...Ugh, fine.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:9",
    "speaker": "kumatan",
    "jp": "くまー！",
-   "en": "",
+   "en": "Kumaaa!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:10",
    "speaker": "kumatan",
    "jp": "もっと！もっとあらって！",
-   "en": "",
+   "en": "More! Wash it more!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:11",
    "speaker": "nekokun",
    "jp": "んー　んー　",
-   "en": "",
+   "en": "Mmm. Mmm.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:12",
    "speaker": "kumatan",
    "jp": "まだまだ！",
-   "en": "",
+   "en": "Keep going!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:13",
    "speaker": "nekokun",
    "jp": "んんー！　",
-   "en": "",
+   "en": "Mmmmm!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:14",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:15",
    "speaker": "kumatan",
    "jp": "ふらないね",
-   "en": "",
+   "en": "It's not raining.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:16",
    "speaker": "kumatan",
    "jp": "がっかり…",
-   "en": "",
+   "en": "What a letdown...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e04:17",
    "speaker": "nekokun",
    "jp": "オレもだよ",
-   "en": "",
+   "en": "You're tellin' me.",
    "box": "bubble"
   }
  ]

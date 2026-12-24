@@ -4,77 +4,77 @@
    "id": "eve_sumo_a14:0",
    "speaker": "sumomo",
    "jp": "いらっしゃいませ～",
-   "en": "",
+   "en": "Welcome~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:1",
    "speaker": "sumomo",
    "jp": "ん～",
-   "en": "",
+   "en": "Hmm~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:2",
    "speaker": "sumomo",
    "jp": "もうちょっと[n]深めのほうが[n]いいかな？",
-   "en": "",
+   "en": "Maybe a slightly[n]deeper bow would[n]be better?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:3",
    "speaker": "sumomo",
    "jp": "いらっしゃいませ！",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:4",
    "speaker": "sumomo",
    "jp": "ん～",
-   "en": "",
+   "en": "Hmm~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:5",
    "speaker": "sumomo",
    "jp": "やっぱ　前のほうが[n]いいかも…",
-   "en": "",
+   "en": "No, maybe the[n]first one was[n]better...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:6",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:7",
    "speaker": "sumomo",
    "jp": "なにしてるのって？",
-   "en": "",
+   "en": "What am I doing?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:8",
    "speaker": "sumomo",
    "jp": "あいさつの[n]れんしゅうに[n]決まってるじゃない",
-   "en": "",
+   "en": "Practicing my[n]greeting, of course!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:9",
    "speaker": "sumomo",
    "jp": "ここが決まるとね",
-   "en": "",
+   "en": "When I get it[n]just right...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a14:10",
    "speaker": "sumomo",
    "jp": "おきゃくさんが[n]おみやげをいっぱい[n]買ってくれるんだ～",
-   "en": "",
+   "en": "...the customers[n]buy piles and piles[n]of souvenirs~",
    "box": "shop"
   }
  ]

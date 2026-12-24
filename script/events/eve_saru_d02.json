@@ -4,140 +4,140 @@
    "id": "eve_saru_d02:0",
    "kind": "title",
    "jp": "ワシの生きる道",
-   "en": "",
+   "en": "The Way I Live",
    "box": "title"
   },
   {
    "id": "eve_saru_d02:1",
    "speaker": "kumatan",
    "jp": "さるじぃは　いつもゲンキだねぇ",
-   "en": "",
+   "en": "You're always so lively,[n]Sarujii.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:2",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉ♪",
-   "en": "",
+   "en": "Hohoho♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:3",
    "speaker": "saruji",
    "jp": "ヒトのお手本となる[n]生き方をすれば",
-   "en": "",
+   "en": "Live in a way that sets[n]an example for others,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:4",
    "speaker": "saruji",
    "jp": "ジュミョウものびるんじゃよ～",
-   "en": "",
+   "en": "and ye'll live longer too,[n]I tell ye~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:5",
    "speaker": "kumatan",
    "jp": "ええ！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:6",
    "speaker": "kumatan",
    "jp": "さるじぃが　おてほん？",
-   "en": "",
+   "en": "Sarujii's an example?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:7",
    "speaker": "saruji",
    "jp": "なんでじゃ？",
-   "en": "",
+   "en": "And why not, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:8",
    "speaker": "kumatan",
    "jp": "あるひとは…",
-   "en": "",
+   "en": "Well, somebody said...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:9",
    "speaker": "kumatan",
    "jp": "ずぶとい　じじぃですわっ[n]…ていってたし",
-   "en": "",
+   "en": "\"Such a brazen old man,[n]my dear!\" ...they said.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:10",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:11",
    "speaker": "kumatan",
    "jp": "また　あるひとは…",
-   "en": "",
+   "en": "And somebody else said...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:12",
    "speaker": "kumatan",
    "jp": "ひとのはなしをきかへんって…",
-   "en": "",
+   "en": "\"He don't listen to a word[n]y'all tell him\"...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:13",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:14",
    "speaker": "kumatan",
    "jp": "ほかにも",
-   "en": "",
+   "en": "And there was also",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:15",
    "speaker": "kumatan",
    "jp": "けがらわしいかモー　とか",
-   "en": "",
+   "en": "\"He's moo-st filthy~\"[n]and stuff.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:16",
    "speaker": "kumatan",
    "jp": "どうぶつえんのクズだにゃ！[n]とか…",
-   "en": "",
+   "en": "And \"He's the scum[n]of the zoo, nya!\"...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:17",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:18",
    "speaker": "saruji",
    "jp": "ひょっとして…",
-   "en": "",
+   "en": "Could it be...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d02:19",
    "speaker": "saruji",
    "jp": "わし…[n]きらわれている？",
-   "en": "",
+   "en": "that folks...[n]don't like me?",
    "box": "bubble"
   }
  ]

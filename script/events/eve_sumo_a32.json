@@ -4,28 +4,28 @@
    "id": "eve_sumo_a32:0",
    "speaker": "sumomo",
    "jp": "いらっしゃい",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a32:1",
    "speaker": "sumomo",
    "jp": "ヒマそうねえ",
-   "en": "",
+   "en": "You look like you've[n]got time to kill.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a32:2",
    "speaker": "sumomo",
    "jp": "そんなこと[n]ないって？",
-   "en": "",
+   "en": "You don't?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a32:3",
    "speaker": "sumomo",
    "jp": "うっそだー",
-   "en": "",
+   "en": "Liar~!",
    "box": "shop"
   }
  ]

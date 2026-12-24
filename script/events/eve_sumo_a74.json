@@ -4,14 +4,14 @@
    "id": "eve_sumo_a74:0",
    "speaker": "sumomo",
    "jp": "動物たちの[n]食べてるものが",
-   "en": "",
+   "en": "You know the food[n]the animals eat?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a74:1",
    "speaker": "sumomo",
    "jp": "たまに[n]すごくおいしそうに[n]見えるの",
-   "en": "",
+   "en": "Sometimes it looks[n]really delicious[n]to me.",
    "box": "shop"
   }
  ]

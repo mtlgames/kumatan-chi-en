@@ -4,161 +4,161 @@
    "id": "eve_sumo_c06:0",
    "speaker": "sumomo",
    "jp": "おけいことショーの[n]選択について[n]ききたいんですね♪",
-   "en": "",
+   "en": "You want to know[n]about practice and[n]show setup, right♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:1",
    "speaker": "sumomo",
    "jp": "メニュー画面の[n]おけいこアイコン[n]から",
-   "en": "",
+   "en": "From the Practice[n]icon on the[n]menu screen,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:2",
    "speaker": "sumomo",
    "jp": "これら２つの[n]設定ができるの♪",
-   "en": "",
+   "en": "you can set up[n]both of these♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:3",
    "speaker": "sumomo",
    "jp": "おけいこは[n]芸アイテムが５つ",
-   "en": "",
+   "en": "For practice, you[n]can put up to five[n]trick props",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:4",
    "speaker": "sumomo",
    "jp": "スロットに[n]登録できて",
-   "en": "",
+   "en": "into the slots.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:5",
    "speaker": "sumomo",
    "jp": "くまたんショーは[n]使用する芸アイテム[n]が１つ選択できます",
-   "en": "",
+   "en": "For the Kumatan[n]Show, you choose[n]one trick prop.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:6",
    "speaker": "sumomo",
    "jp": "ショーの[n]芸アイテムは[n]最低１つ",
-   "en": "",
+   "en": "The show always[n]needs at least[n]one trick prop",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:7",
    "speaker": "sumomo",
    "jp": "登録されている[n]必要があります",
-   "en": "",
+   "en": "to be set.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:8",
    "speaker": "sumomo",
    "jp": "最初はマイクが[n]登録されている[n]はずよ",
-   "en": "",
+   "en": "The microphone[n]should be set[n]at the start.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:9",
    "speaker": "sumomo",
    "jp": "ちなみに　",
-   "en": "",
+   "en": "By the way,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:10",
    "speaker": "sumomo",
    "jp": "おけいこに登録した[n]アイテムが[n]１つだったら",
-   "en": "",
+   "en": "if only one prop[n]is set for[n]practice,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:11",
    "speaker": "sumomo",
    "jp": "重点的にその[n]アイテムの練習を[n]おこないます",
-   "en": "",
+   "en": "she'll focus on[n]practicing with[n]that prop.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:12",
    "speaker": "sumomo",
    "jp": "数がふえると[n]ある程度まんべん[n]なく行ないます",
-   "en": "",
+   "en": "With more props,[n]she'll split her[n]time fairly evenly.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:13",
    "speaker": "sumomo",
    "jp": "ここは　芸の[n]レベルの上がり方に[n]関わるので",
-   "en": "",
+   "en": "This affects how[n]her trick levels[n]go up,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:14",
    "speaker": "sumomo",
    "jp": "シンチョウに[n]してくださいね♪",
-   "en": "",
+   "en": "so please choose[n]carefully♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:15",
    "speaker": "sumomo",
    "jp": "最初はあまり登録し[n]過ぎないほうがいい[n]みたい…",
-   "en": "",
+   "en": "It seems best not[n]to set too many[n]at first...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:16",
    "speaker": "sumomo",
    "jp": "あ　そうそう",
-   "en": "",
+   "en": "Oh, that's right!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:17",
    "speaker": "sumomo",
    "jp": "くまたんは[n]けっこうモノ覚えが[n]わるいので",
-   "en": "",
+   "en": "Kumatan has[n]a pretty bad[n]memory,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:18",
    "speaker": "sumomo",
    "jp": "使っていない[n]アイテムは",
-   "en": "",
+   "en": "so if a prop[n]isn't being used,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:19",
    "speaker": "sumomo",
    "jp": "芸を忘れちゃう[n]のです…",
-   "en": "",
+   "en": "she'll forget[n]the trick...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:20",
    "speaker": "sumomo",
    "jp": "だけど　スロットに[n]登録しておけば[n]忘れません…",
-   "en": "",
+   "en": "But if it's set[n]in a slot, she[n]won't forget...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:21",
    "speaker": "sumomo",
    "jp": "そのことを[n]覚えておいて[n]くださいね",
-   "en": "",
+   "en": "Please remember[n]that, okay?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c06:22",
    "speaker": "sumomo",
    "jp": "説明は以上です♪",
-   "en": "",
+   "en": "And that's all[n]there is to it♪",
    "box": "shop"
   }
  ]

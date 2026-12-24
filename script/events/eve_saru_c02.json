@@ -4,91 +4,91 @@
    "id": "eve_saru_c02:0",
    "kind": "title",
    "jp": "ワシのシメイじゃ！",
-   "en": "",
+   "en": "It's My Mission!",
    "box": "title"
   },
   {
    "id": "eve_saru_c02:1",
    "speaker": "kumatan",
    "jp": "グスン…",
-   "en": "",
+   "en": "Sniffle...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:2",
    "speaker": "saruji",
    "jp": "くまたん[n]かわいそうにのう…",
-   "en": "",
+   "en": "Ah, Kumatan,[n]ye poor little thing...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:3",
    "speaker": "kumatan",
    "jp": "クマ～",
-   "en": "",
+   "en": "Kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:4",
    "speaker": "saruji",
    "jp": "ワシしか　この子をすくって[n]やれんのかもしれんのう",
-   "en": "",
+   "en": "Could be I'm the only one[n]who can save this lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:5",
    "speaker": "kumatan",
    "jp": "く～ま～",
-   "en": "",
+   "en": "Kuuumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:6",
    "speaker": "saruji",
    "jp": "これは天があたえた[n]しめいかもしれん！",
-   "en": "",
+   "en": "Why, it might be a mission[n]from the heavens, by gum!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:7",
    "speaker": "kumatan",
    "jp": "クマ…",
-   "en": "",
+   "en": "Kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:8",
    "speaker": "saruji",
    "jp": "おさな子を助ける[n]その名はさるじぃ",
-   "en": "",
+   "en": "Savior of little ones,[n]and his name is Sarujii!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:9",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:10",
    "speaker": "saruji",
    "jp": "わしのことじゃ！！",
-   "en": "",
+   "en": "And that's me!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:11",
    "speaker": "kumatan",
    "jp": "さるじい　うるさい！！",
-   "en": "",
+   "en": "Sarujii, you're too loud!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c02:12",
    "speaker": "saruji",
    "jp": "はんせい～",
-   "en": "",
+   "en": "Beg pardon~",
    "box": "bubble"
   }
  ]

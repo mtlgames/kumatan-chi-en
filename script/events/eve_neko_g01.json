@@ -4,126 +4,126 @@
    "id": "eve_neko_g01:0",
    "kind": "title",
    "jp": "ねこくんやる気無し",
-   "en": "",
+   "en": "Neko-kun in a Funk",
    "box": "title"
   },
   {
    "id": "eve_neko_g01:1",
    "speaker": "kumatan",
    "jp": "ねこくん　どうしたの～",
-   "en": "",
+   "en": "What's wrong, Neko-kun~?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:2",
    "speaker": "nekokun",
    "jp": "ん～",
-   "en": "",
+   "en": "Mmm~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:3",
    "speaker": "nekokun",
    "jp": "なんか[n]なんにもやる気おきなくてなぁ",
-   "en": "",
+   "en": "I dunno, I just don't feel[n]like doin' anything.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:4",
    "speaker": "kumatan",
    "jp": "くまたんとあそぶ？",
-   "en": "",
+   "en": "Wanna play with Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:5",
    "speaker": "nekokun",
    "jp": "あそばねーよ",
-   "en": "",
+   "en": "No way.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:6",
    "speaker": "nekokun",
    "jp": "ママゴトとかゴメンだしな",
-   "en": "",
+   "en": "I ain't playin' house.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:7",
    "speaker": "kumatan",
    "jp": "くまたん　ママゴトなんか[n]しないよ！？",
-   "en": "",
+   "en": "Kumatan does NOT[n]play house!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:8",
    "speaker": "nekokun",
    "jp": "どうだかな…",
-   "en": "",
+   "en": "Yeah, sure ya don't...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:9",
    "speaker": "kumatan",
    "jp": "う～",
-   "en": "",
+   "en": "Grrr~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:10",
    "speaker": "nekokun",
    "jp": "…で[n]どんな遊びをする気だったんだ？",
-   "en": "",
+   "en": "...So, what game[n]did ya have in mind?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:11",
    "speaker": "kumatan",
    "jp": "すもう",
-   "en": "",
+   "en": "Sumo.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:12",
    "speaker": "nekokun",
    "jp": "すもうって…",
-   "en": "",
+   "en": "Sumo...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:13",
    "speaker": "nekokun",
    "jp": "女の子なんだから",
-   "en": "",
+   "en": "You're a girl, ya know?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:14",
    "speaker": "nekokun",
    "jp": "もうちっとちがう[n]遊びにしたらどうだ…",
-   "en": "",
+   "en": "How 'bout pickin' a game[n]that's a li'l different...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:15",
    "speaker": "kumatan",
    "jp": "じゃあ　じょしプロレス…",
-   "en": "",
+   "en": "Women's wrestling, then...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:16",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_g01:17",
    "speaker": "nekokun",
    "jp": "金太郎でもあいてにしてろ…",
-   "en": "",
+   "en": "Go wrestle Kintaro[n]or somethin'...",
    "box": "bubble"
   }
  ]

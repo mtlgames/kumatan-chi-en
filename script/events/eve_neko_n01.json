@@ -4,112 +4,112 @@
    "id": "eve_neko_n01:0",
    "kind": "title",
    "jp": "すみつき",
-   "en": "",
+   "en": "Squatter's Rights",
    "box": "title"
   },
   {
    "id": "eve_neko_n01:1",
    "speaker": "kumatan",
    "jp": "ねこくんは",
-   "en": "",
+   "en": "Say, Neko-kun...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:2",
    "speaker": "kumatan",
    "jp": "どうして　どうぶつえんに[n]すみついてるの？",
-   "en": "",
+   "en": "Why did you settle in[n]at the zoo?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:3",
    "speaker": "nekokun",
    "jp": "住み着いてる[n]って…",
-   "en": "",
+   "en": "Whaddaya mean,[n]\"settle in\"...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:4",
    "speaker": "nekokun",
    "jp": "まあいいや",
-   "en": "",
+   "en": "Ah, whatever.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:5",
    "speaker": "nekokun",
    "jp": "そうだなあ",
-   "en": "",
+   "en": "Well, lemme see.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:6",
    "speaker": "nekokun",
    "jp": "ここには爪をとぐのに[n]ちょうどいい木が",
-   "en": "",
+   "en": "This place is full of trees",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:7",
    "speaker": "nekokun",
    "jp": "いっぱいあるからな",
-   "en": "",
+   "en": "that are just right[n]for sharpenin' my claws.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:8",
    "speaker": "kumatan",
    "jp": "くまたんちの[n]まわりで…",
-   "en": "",
+   "en": "Not around[n]Kumatan's house...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:9",
    "speaker": "kumatan",
    "jp": "やめてほしいくまー",
-   "en": "",
+   "en": "Please don't, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:10",
    "speaker": "nekokun",
    "jp": "食料にも[n]こまらねーし",
-   "en": "",
+   "en": "And I'm never[n]short on grub.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:11",
    "speaker": "kumatan",
    "jp": "ぬすんでるん[n]だもんねえ",
-   "en": "",
+   "en": "That's because[n]you steal it, huh.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:12",
    "speaker": "nekokun",
    "jp": "なんてったって[n]おねえさんがいるしな！",
-   "en": "",
+   "en": "And best of all,[n]Big Sis is here!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:13",
    "speaker": "kumatan",
    "jp": "けっきょく[n]ねこくんって",
-   "en": "",
+   "en": "So in the end,[n]Neko-kun, you're just",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:14",
    "speaker": "kumatan",
    "jp": "どうぶつえんにとって[n]じゃまなソンザイだよね",
-   "en": "",
+   "en": "a big nuisance[n]to the zoo, right?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_n01:15",
    "speaker": "nekokun",
    "jp": "にゃんだとー！！",
-   "en": "",
+   "en": "Say meow what!?",
    "box": "bubble"
   }
  ]

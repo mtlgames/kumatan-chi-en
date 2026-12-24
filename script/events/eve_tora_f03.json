@@ -4,133 +4,133 @@
    "id": "eve_tora_f03:0",
    "kind": "title",
    "jp": "クマ出没注意",
-   "en": "",
+   "en": "Beware of Bears",
    "box": "title"
   },
   {
    "id": "eve_tora_f03:1",
    "speaker": "tora",
    "jp": "ふんふんふーん",
-   "en": "",
+   "en": "Hm-hm-hmmm~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:2",
    "speaker": "kumatan",
    "jp": "おねえさん[n]すごくキゲンがいいねぇ",
-   "en": "",
+   "en": "Big Sis, you're in[n]a really good mood~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:3",
    "speaker": "tora",
    "jp": "お　わかるか？",
-   "en": "",
+   "en": "Ooh, can ya tell?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:4",
    "speaker": "kumatan",
    "jp": "ナニかいいことあったの？",
-   "en": "",
+   "en": "Did something[n]nice happen?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:5",
    "speaker": "tora",
    "jp": "よう聞いてくれたな　くまたん",
-   "en": "",
+   "en": "So glad ya asked,[n]Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:6",
    "speaker": "tora",
    "jp": "うちな　今年のベストズーニスト[n]に　えらばれてん！！",
-   "en": "",
+   "en": "They picked me as this[n]year's Best Zoonist!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:7",
    "speaker": "kumatan",
    "jp": "ズーニスト？",
-   "en": "",
+   "en": "Zoonist?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:8",
    "speaker": "tora",
    "jp": "そうや　今年もっとも　動物園で",
-   "en": "",
+   "en": "Yep! It's for the animal",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:9",
    "speaker": "tora",
    "jp": "かつやくした動物ってことや",
-   "en": "",
+   "en": "who did the most[n]for zoos this year.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:10",
    "speaker": "kumatan",
    "jp": "すご～い！！",
-   "en": "",
+   "en": "Wooow!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:11",
    "speaker": "tora",
    "jp": "えへへ",
-   "en": "",
+   "en": "Heheh!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:12",
    "speaker": "kumatan",
    "jp": "くまたんも[n]ナニかショウがほしい！",
-   "en": "",
+   "en": "Kumatan wants[n]an award, too!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:13",
    "speaker": "tora",
    "jp": "…と言われてもやなぁ",
-   "en": "",
+   "en": "...Well, that's easy[n]to say, but...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:14",
    "speaker": "tora",
    "jp": "くまたんが　今年動物の中で",
-   "en": "",
+   "en": "Kumatan, of all[n]the animals this year,",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:15",
    "speaker": "tora",
    "jp": "一番だったっていうのある？",
-   "en": "",
+   "en": "were ya number one[n]at anythin'?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:16",
    "speaker": "kumatan",
    "jp": "ひとざとに[n]シュツボツした！！",
-   "en": "",
+   "en": "Being sighted[n]near a village!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:17",
    "speaker": "tora",
    "jp": "それじゃアカン",
-   "en": "",
+   "en": "That won't do, hon.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f03:18",
    "speaker": "tora",
    "jp": "なまりだまが　プレゼントや…",
-   "en": "",
+   "en": "The prize for that[n]is a lead bullet...",
    "box": "bubble"
   }
  ]

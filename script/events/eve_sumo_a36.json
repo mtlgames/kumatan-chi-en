@@ -4,21 +4,21 @@
    "id": "eve_sumo_a36:0",
    "speaker": "sumomo",
    "jp": "おいしいもの[n]食べたいなあ",
-   "en": "",
+   "en": "I want to eat[n]something yummy...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a36:1",
    "speaker": "sumomo",
    "jp": "でもダイエット中[n]だし…",
-   "en": "",
+   "en": "But I'm on a diet...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a36:2",
    "speaker": "sumomo",
    "jp": "はあ…",
-   "en": "",
+   "en": "Haah...",
    "box": "shop"
   }
  ]

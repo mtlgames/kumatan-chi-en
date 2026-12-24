@@ -4,56 +4,56 @@
    "id": "eve_tora_k04:0",
    "kind": "title",
    "jp": "トラになるのだ！",
-   "en": "",
+   "en": "Kumatan the Tiger!",
    "box": "title"
   },
   {
    "id": "eve_tora_k04:1",
    "speaker": "kumatan",
    "jp": "おねえさん！！",
-   "en": "",
+   "en": "Big Sis!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:2",
    "speaker": "tora",
    "jp": "なんや　くまたん",
-   "en": "",
+   "en": "What is it, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:3",
    "speaker": "kumatan",
    "jp": "くまたんも　おねえさんみたいな[n]トラになりたい！",
-   "en": "",
+   "en": "Kumatan wants to be[n]a tiger like you!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:4",
    "speaker": "tora",
    "jp": "く　くまたん？",
-   "en": "",
+   "en": "K-Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:5",
    "speaker": "kumatan",
    "jp": "トラになったら[n]くまたんとおねえさんで",
-   "en": "",
+   "en": "Once she's a tiger,[n]Kumatan and Big Sis",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:6",
    "speaker": "kumatan",
    "jp": "タイガースに[n]にゅうだんしようね！",
-   "en": "",
+   "en": "can join the Tigers and[n]play baseball together!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_k04:7",
    "speaker": "tora",
    "jp": "くまたん[n]なんかまちがっとるで…",
-   "en": "",
+   "en": "Kumatan, I reckon ya got[n]somethin' mixed up...",
    "box": "bubble"
   }
  ]

@@ -14,6 +14,8 @@ from pathlib import Path
 
 import keystone
 
+import captions
+
 BASE = 0x02000000
 NEW = 0x0218E720          # end of the BSS, where the heap started
 BUFFERS = 0x0218E800      # window n's text is at BUFFERS + 256 n
@@ -250,6 +252,73 @@ DEFAULT_NAME:
     .word 0x8285826A
     .word 0x82908285
     .word 0x82928285
+
+; each turn of the opening movie's loop (r0 = the movie): the caption for this moment, as sprites 120-127 of the bottom
+; screen. The table and the pictures are made by captions.py. The game itself stands still during a movie.
+caption:
+    push {r0, r4, r5, r6, r7, lr}
+    ldr r0, [pc, #CLOCK]
+    ldr r0, [r0]
+    ldr r4, [pc, #TABLE]
+caption_find:
+    ldr r1, [r4]
+    add r4, r4, #8
+    cmp r1, r0
+    bls caption_find
+    ldr r5, [pc, #SHOWN_AT]
+    ldr r1, [r5]
+    cmp r1, r4
+    beq caption_end
+    str r4, [r5]
+    ldr r6, [r4, #-4]
+    ldr r1, [pc, #OAM]
+    mov r2, #0x200
+    mov r3, #8
+caption_hide:
+    str r2, [r1], #8
+    subs r3, r3, #1
+    bne caption_hide
+    cmp r6, #0
+    beq caption_end
+    ldr r7, [r6], #4
+    add r2, r6, r7, lsl #3
+    add r0, r2, #8
+    ldr r1, [pc, #TILES]
+    svc #0x100000
+    ldr r1, [pc, #PALETTE]
+    ldr r2, [pc, #COLORS0]
+    str r2, [r1]
+    ldr r2, [pc, #COLORS2]
+    str r2, [r1, #4]
+    ldr r1, [pc, #OAM]
+caption_show:
+    ldr r2, [r6], #4
+    str r2, [r1], #4
+    ldr r2, [r6], #4
+    strh r2, [r1], #4
+    subs r7, r7, #1
+    bne caption_show
+caption_end:
+    pop {r0, r4, r5, r6, r7, lr}
+    b #MOVIE_STEP
+CLOCK:
+    .word 0x0218E258
+TABLE:
+    .word CAPTIONS
+OAM:
+    .word 0x070007C0
+PALETTE:
+    .word 0x050007E0
+TILES:
+    .word CAPTION_TILES
+COLORS0:
+    .word CAPTION_COLORS0
+COLORS2:
+    .word CAPTION_COLORS2
+SHOWN_AT:
+    .word SHOWN
+SHOWN:
+    .word 0
 """
 # DEFAULT_NAME is Ｋｅｅｐｅｒ, two cp932 characters a word. Full-width, as the keyboard types: BACK takes off one at a time.
 
@@ -280,11 +349,13 @@ HOOKS = [
     (0x02053FA8, None, "field3"),
     (0x02059E34, None, "field3"),
     (0x02058EC0, None, "default_name"),   # bl 02058B0C, five pushes for しいくいん
+    (0x020445D0, None, "caption"),        # in the loop that plays the opening movie
 ]
 STRCPY, DIVIDE, MEASURE, STRLEN, OPEN = 0x02010F60, 0x020160BC, 0x02028A74, 0x02010F44, 0x02029104
-SNPRINTF, PUSH = 0x02010D7C, 0x020591E8
-CALLS = {0x02058EC0: 0x02058B0C,0x020281B0: STRCPY, 0x02028BC4: DIVIDE, 0x0204D4F4: STRLEN, 0x0205E958: SNPRINTF, 0x02053FA8: OPEN,
-         0x02059E34: OPEN}  # the calls the hooks replace
+SNPRINTF, PUSH, MOVIE_STEP = 0x02010D7C, 0x020591E8, 0x020428D4
+CALLS = {0x02058EC0: 0x02058B0C, 0x020281B0: STRCPY, 0x02028BC4: DIVIDE, 0x0204D4F4: STRLEN, 0x0205E958: SNPRINTF,
+         0x02053FA8: OPEN, 0x02059E34: OPEN, 0x020445D0: MOVIE_STEP}  # the calls the hooks replace
+CAPTION_TILES, (CAPTION_COLORS0, CAPTION_COLORS2) = captions.VRAM, captions.colors()
 WINDOW_AT = NEW - 0x20    # a window object to measure with: only its +D8 to +EF are used, zeros in the block
 LONGEST_NAME = ("あ" * 6).encode("cp932")     # the name screen takes 6 characters, 13 px at most each
 LONGEST_NUMBER = ("０" * 3).encode("cp932")   # of a photo
@@ -301,21 +372,22 @@ def code():
     ks = keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM)
     lines = [ln for ln in (ln.split(";")[0].strip() for ln in ASM.splitlines()) if ln]
     fixed = {n: globals()[n] for n in ("STRCPY", "DIVIDE", "MEASURE", "OPEN", "SNPRINTF", "PUSH", "WINDOW_AT", "NEW",
-                                          "ARENA_LO")}
+                                       "ARENA_LO", "MOVIE_STEP", "CAPTION_TILES", "CAPTION_COLORS0", "CAPTION_COLORS2")}
     labels, at = {}, CODE
     for ln in lines:
         if ln.endswith(":"):
             labels[ln[:-1]] = at
         else:
             at += 4
+    labels["CAPTIONS"] = at  # right after the code
     out = bytearray()
     for ln in lines:  # one at a time: keystone gets calls to fixed addresses wrong, so branches are done here
         if ln.endswith(":"):
             continue
         here, (op, _, arg) = CODE + len(out), ln.partition(" ")
-        if op in ("b", "bl", "blo", "bls", "bne"):
+        if op in ("b", "bl", "beq", "blo", "bls", "bne"):
             to = labels[arg] if arg in labels else fixed[arg[1:]]
-            top = {"b": 0xEA, "bl": 0xEB, "blo": 0x3A, "bls": 0x9A, "bne": 0x1A}[op]
+            top = {"b": 0xEA, "bl": 0xEB, "beq": 0x0A, "blo": 0x3A, "bls": 0x9A, "bne": 0x1A}[op]
             out += struct.pack("<I", top << 24 | (to - here - 8 >> 2) & 0xFFFFFF)
         elif op == ".word":
             out += struct.pack("<I", (fixed | labels)[arg] if arg in fixed or arg in labels else int(arg, 16))
@@ -332,6 +404,8 @@ def code():
 def patch(text):
     """The finished arm9 from an Arm9Text whose strings hold the English."""
     prog, labels = code()
+    prog += captions.block(labels["CAPTIONS"])
+    prog += bytes(-len(prog) % 4)
     pool_at = CODE + len(prog)
     arm9, pool = text.relocate(pool_at)
     if len(pool) > POOL_MAX:

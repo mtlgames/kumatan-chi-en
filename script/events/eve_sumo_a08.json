@@ -4,28 +4,28 @@
    "id": "eve_sumo_a08:0",
    "speaker": "sumomo",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a08:1",
    "speaker": "sumomo",
    "jp": "あ　なんだ～[n]あなただったの～",
-   "en": "",
+   "en": "Oh, phew~[n]It's only you~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a08:2",
    "speaker": "sumomo",
    "jp": "さっき[n]変な人がコッチみて[n]てさ…",
-   "en": "",
+   "en": "Some weirdo was[n]staring at me[n]just now...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a08:3",
    "speaker": "sumomo",
    "jp": "また来てくれると[n]助かるな♪",
-   "en": "",
+   "en": "It'd be a big help[n]if you came by[n]again♪",
    "box": "shop"
   }
  ]

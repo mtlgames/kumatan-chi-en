@@ -4,105 +4,105 @@
    "id": "eve_neko_f04:0",
    "kind": "title",
    "jp": "バカにするにゃ！",
-   "en": "",
+   "en": "Don't Mock Us, Nya!",
    "box": "title"
   },
   {
    "id": "eve_neko_f04:1",
    "speaker": "kumatan",
    "jp": "ねーねー　ねこくん？",
-   "en": "",
+   "en": "Hey, hey, Neko-kun?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:2",
    "speaker": "nekokun",
    "jp": "なんだよ",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:3",
    "speaker": "kumatan",
    "jp": "なんでネコって[n]せまいトコにはいるの？",
-   "en": "",
+   "en": "Why do cats squeeze[n]into tight places?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:4",
    "speaker": "nekokun",
    "jp": "それはだな",
-   "en": "",
+   "en": "Well, ya see,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:5",
    "speaker": "nekokun",
    "jp": "おちつくんだよ",
-   "en": "",
+   "en": "it calms us down.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:6",
    "speaker": "kumatan",
    "jp": "そうなんだ",
-   "en": "",
+   "en": "Oh, really.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:7",
    "speaker": "nekokun",
    "jp": "部屋のスミッコとかもいいぜ！",
-   "en": "",
+   "en": "The corner of a room's[n]real nice too!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:8",
    "speaker": "nekokun",
    "jp": "小さいとかせまいの最高だ…",
-   "en": "",
+   "en": "Small and cramped[n]is the best...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:9",
    "speaker": "kumatan",
    "jp": "なんでスキなんだろうね…",
-   "en": "",
+   "en": "Why do you like it so much?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:10",
    "speaker": "nekokun",
    "jp": "そうだな…",
-   "en": "",
+   "en": "Good question...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:11",
    "speaker": "nekokun",
    "jp": "おれたちの[n]ネコ神さまの好みなんだろうな…",
-   "en": "",
+   "en": "Guess that's just how our[n]great Cat God likes it...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:12",
    "speaker": "kumatan",
    "jp": "ちいさくて[n]せまいところがスキって…",
-   "en": "",
+   "en": "A god who likes[n]small, cramped places...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:13",
    "speaker": "kumatan",
    "jp": "きっと　びんぼうがみだね？",
-   "en": "",
+   "en": "must be the god of poverty!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f04:14",
    "speaker": "nekokun",
    "jp": "ネコ神さまをバカにするな！",
-   "en": "",
+   "en": "Don't mock[n]our great Cat God!",
    "box": "bubble"
   }
  ]

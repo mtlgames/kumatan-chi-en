@@ -4,21 +4,21 @@
    "id": "eve_sumo_a99:0",
    "speaker": "sumomo",
    "jp": "最近　わたしの[n]写真をとりに来る",
-   "en": "",
+   "en": "Lately it seems[n]a lot of visitors...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a99:1",
    "speaker": "sumomo",
    "jp": "お客さんが[n]多いみたい",
-   "en": "",
+   "en": "...come here just to[n]take my photo.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a99:2",
    "speaker": "sumomo",
    "jp": "うれしいんだけど[n]ちょっとね…",
-   "en": "",
+   "en": "I'm flattered,[n]but it's a bit...[n]you know...",
    "box": "shop"
   }
  ]

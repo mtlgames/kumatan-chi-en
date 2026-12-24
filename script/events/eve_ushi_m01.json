@@ -4,112 +4,112 @@
    "id": "eve_ushi_m01:0",
    "kind": "title",
    "jp": "だみんをむさぼる",
-   "en": "",
+   "en": "Lazing Away the Day",
    "box": "title"
   },
   {
    "id": "eve_ushi_m01:1",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:2",
    "speaker": "ushi",
    "jp": "どうしたの～",
-   "en": "",
+   "en": "What's the matter~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:3",
    "speaker": "kumatan",
    "jp": "やるきおこらない～",
-   "en": "",
+   "en": "Can't get motivated~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:4",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": "",
+   "en": "Oh myyy~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:5",
    "speaker": "ushi",
    "jp": "じゃあ[n]いっしょにねましょうか～",
-   "en": "",
+   "en": "Then why don't we[n]have a nap together~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:6",
    "speaker": "kumatan",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:7",
    "speaker": "ushi",
    "jp": "よっこいしょ～",
-   "en": "",
+   "en": "Upsy-daisy~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:8",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:9",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:10",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:11",
    "speaker": "ushi",
    "jp": "ぐう…",
-   "en": "",
+   "en": "Zzz...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:12",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:13",
    "speaker": "ushi",
    "jp": "ぐう…",
-   "en": "",
+   "en": "Zzz...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:14",
    "speaker": "kumatan",
    "jp": "やっぱり…",
-   "en": "",
+   "en": "Kumatan's starting to think...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_m01:15",
    "speaker": "kumatan",
    "jp": "こうなっちゃ[n]ダメなようなきがする…",
-   "en": "",
+   "en": "it'd be really bad[n]to end up like this...",
    "box": "bubble"
   }
  ]

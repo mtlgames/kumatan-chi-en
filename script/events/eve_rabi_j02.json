@@ -4,126 +4,126 @@
    "id": "eve_rabi_j02:0",
    "kind": "title",
    "jp": "ウサギの主張１",
-   "en": "",
+   "en": "A Rabbit's Case 1",
    "box": "title"
   },
   {
    "id": "eve_rabi_j02:1",
    "speaker": "rabitan",
    "jp": "そうそう",
-   "en": "",
+   "en": "Oh yes, that reminds me.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:2",
    "speaker": "rabitan",
    "jp": "くまたんに[n]言いたかったことがありますわ",
-   "en": "",
+   "en": "There is something I wish[n]to tell you, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:3",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": "",
+   "en": "Whaaat?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:4",
    "speaker": "rabitan",
    "jp": "わたくしのほうが　くまたんより[n]せが高いのですから",
-   "en": "",
+   "en": "I am taller than you,[n]Kumatan,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:5",
    "speaker": "rabitan",
    "jp": "もっと　わたくしのことを[n]うやまって下さらない？",
-   "en": "",
+   "en": "so would you kindly show me[n]a little more respect?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:6",
    "speaker": "kumatan",
    "jp": "ええー！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:7",
    "speaker": "kumatan",
    "jp": "たいしてちがわないじゃない",
-   "en": "",
+   "en": "There's hardly[n]any difference.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:8",
    "speaker": "kumatan",
    "jp": "むしろくまたんのほうが　うえ…",
-   "en": "",
+   "en": "If anything, Kumatan's[n]the tall...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:9",
    "speaker": "rabitan",
    "jp": "耳の長さを足せば　私の方が[n]あっとうてきですわ",
-   "en": "",
+   "en": "If you add the length of my[n]ears, I win by a landslide.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:10",
    "speaker": "kumatan",
    "jp": "えーなんかずるいなぁ…",
-   "en": "",
+   "en": "Hey, that's kinda sneaky...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:11",
    "speaker": "kumatan",
    "jp": "…えいっ！",
-   "en": "",
+   "en": "...Hup!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:12",
    "speaker": "rabitan",
    "jp": "…えいっ！",
-   "en": "",
+   "en": "...Hup!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:13",
    "speaker": "rabitan",
    "jp": "ふふん[n]いかがかしら～",
-   "en": "",
+   "en": "Hmhm.[n]How do you like that~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:14",
    "speaker": "kumatan",
    "jp": "そんなのみとめないもん！",
-   "en": "",
+   "en": "Kumatan won't accept that!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:15",
    "speaker": "rabitan",
    "jp": "おほほほほ",
-   "en": "",
+   "en": "Ohohohoho.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:16",
    "speaker": "rabitan",
    "jp": "負け犬のとおぼえですわ～",
-   "en": "",
+   "en": "Nothing but the howling[n]of a sore loser~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_j02:17",
    "speaker": "kumatan",
    "jp": "サギだ…",
-   "en": "",
+   "en": "What a hare-faced lie...",
    "box": "bubble"
   }
  ]

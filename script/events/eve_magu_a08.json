@@ -4,119 +4,119 @@
    "id": "eve_magu_a08:0",
    "kind": "title",
    "jp": "激安おんぼろ食堂",
-   "en": "",
+   "en": "Cheap Onboro Diner",
    "box": "title"
   },
   {
    "id": "eve_magu_a08:1",
    "speaker": "maguro",
    "jp": "どもども",
-   "en": "",
+   "en": "Hey, hey.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:2",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": "",
+   "en": "It's Maguro.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:3",
    "speaker": "maguro",
    "jp": "え…",
-   "en": "",
+   "en": "Uh...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:4",
    "speaker": "maguro",
    "jp": "あいさつに　ひねりがない？",
-   "en": "",
+   "en": "My greeting needs a twist?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:5",
    "speaker": "maguro",
    "jp": "ほっといてよ…",
-   "en": "",
+   "en": "Leave me alone...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:6",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:7",
    "speaker": "maguro",
    "jp": "そういえばですね",
-   "en": "",
+   "en": "So, like, that reminds me.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:8",
    "speaker": "maguro",
    "jp": "きのう　わが[n]おんぼろ動物園の中にある",
-   "en": "",
+   "en": "Yesterday, right here[n]at our Onboro Zoo,",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:9",
    "speaker": "maguro",
    "jp": "食堂で[n]カレーを食べたのですが…",
-   "en": "",
+   "en": "I had the curry[n]at the diner, but...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:10",
    "speaker": "maguro",
    "jp": "中の具が　たくあんだけでした",
-   "en": "",
+   "en": "the only thing in it[n]was pickled radish.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:11",
    "speaker": "maguro",
    "jp": "え…",
-   "en": "",
+   "en": "Uh...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:12",
    "speaker": "maguro",
    "jp": "具が入っているだけでも[n]マシですって？",
-   "en": "",
+   "en": "I'm lucky there was[n]anything in it at all?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:13",
    "speaker": "maguro",
    "jp": "そういうもんですかね～",
-   "en": "",
+   "en": "Is that how it works, huh?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:14",
    "speaker": "maguro",
    "jp": "あ　ちなみに[n]お値段は５０円です",
-   "en": "",
+   "en": "Oh, and, like,[n]it costs 50 yen.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:15",
    "speaker": "maguro",
    "jp": "お近くにお寄りのさいは[n]ぜひどうぞ",
-   "en": "",
+   "en": "If you're ever nearby,[n]come and give it a try.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a08:16",
    "speaker": "maguro",
    "jp": "それでは　また…",
-   "en": "",
+   "en": "Welp, till next time...",
    "box": "bubble"
   }
  ]

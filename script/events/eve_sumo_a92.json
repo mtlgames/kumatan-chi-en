@@ -4,21 +4,21 @@
    "id": "eve_sumo_a92:0",
    "speaker": "sumomo",
    "jp": "この動物園には[n]動物たちのための[n]温泉があるのよね",
-   "en": "",
+   "en": "This zoo has a[n]hot spring just for[n]the animals, right?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a92:1",
    "speaker": "sumomo",
    "jp": "いいなあ",
-   "en": "",
+   "en": "Lucky them...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a92:2",
    "speaker": "sumomo",
    "jp": "わたしだって[n]入りたいのに",
-   "en": "",
+   "en": "I want to take[n]a dip too!",
    "box": "shop"
   }
  ]

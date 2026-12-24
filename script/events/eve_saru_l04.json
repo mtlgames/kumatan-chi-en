@@ -4,119 +4,119 @@
    "id": "eve_saru_l04:0",
    "kind": "title",
    "jp": "ナゾのたべもの",
-   "en": "",
+   "en": "A Mystery Dish",
    "box": "title"
   },
   {
    "id": "eve_saru_l04:1",
    "speaker": "saruji",
    "jp": "くまたんや",
-   "en": "",
+   "en": "Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:2",
    "speaker": "saruji",
    "jp": "アメをやろうかの？",
-   "en": "",
+   "en": "Would ye like a candy?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:3",
    "speaker": "kumatan",
    "jp": "ジュルル…いらないですわ",
-   "en": "",
+   "en": "Slurrrp...[n]No, thank you, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:4",
    "speaker": "saruji",
    "jp": "じゃあ　酢コンブをやろうか？",
-   "en": "",
+   "en": "Then how about some[n]pickled seaweed?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:5",
    "speaker": "kumatan",
    "jp": "ジュルジュル…いらないですわ",
-   "en": "",
+   "en": "Slurp, slurp...[n]No, thank you, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:6",
    "speaker": "saruji",
    "jp": "せんべいを食うかの？",
-   "en": "",
+   "en": "Will ye have[n]a rice cracker, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:7",
    "speaker": "kumatan",
    "jp": "ジュルリ…",
-   "en": "",
+   "en": "Sluuurp...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:8",
    "speaker": "kumatan",
    "jp": "くまたんは　もう　セレブだよ",
-   "en": "",
+   "en": "Kumatan's a celeb now.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:9",
    "speaker": "kumatan",
    "jp": "そんなモノは　いらないの～",
-   "en": "",
+   "en": "Kumatan doesn't need[n]that stuff~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:10",
    "speaker": "saruji",
    "jp": "よだれたらして　よく言うわい…",
-   "en": "",
+   "en": "Big words from a lass[n]who's droolin'...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:11",
    "speaker": "saruji",
    "jp": "セレブはナニをたべるんじゃ？",
-   "en": "",
+   "en": "So what do celebs eat, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:12",
    "speaker": "kumatan",
    "jp": "アルボンディーガス[n]…エン・サルサ",
-   "en": "",
+   "en": "Albondigas...[n]en salsa.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:13",
    "speaker": "kumatan",
    "jp": "かな？",
-   "en": "",
+   "en": "Maybe?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:14",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:15",
    "speaker": "saruji",
    "jp": "それ　なんの呪文じゃ？",
-   "en": "",
+   "en": "What kind of magic spell[n]is that?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l04:16",
    "speaker": "kumatan",
    "jp": "じつは　くまたんも[n]みたことないんだ…",
-   "en": "",
+   "en": "Actually, Kumatan's never[n]seen it either...",
    "box": "bubble"
   }
  ]

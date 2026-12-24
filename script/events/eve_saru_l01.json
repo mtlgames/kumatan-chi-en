@@ -4,98 +4,98 @@
    "id": "eve_saru_l01:0",
    "kind": "title",
    "jp": "カレイにいきる",
-   "en": "",
+   "en": "Never in a Hurry",
    "box": "title"
   },
   {
    "id": "eve_saru_l01:1",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:2",
    "speaker": "saruji",
    "jp": "おお　くまたん",
-   "en": "",
+   "en": "Ohh, Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:3",
    "speaker": "saruji",
    "jp": "元気にしておるかの？",
-   "en": "",
+   "en": "Are ye keepin' well, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:4",
    "speaker": "kumatan",
    "jp": "そこそこですわ",
-   "en": "",
+   "en": "Tolerably so, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:5",
    "speaker": "saruji",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:6",
    "speaker": "saruji",
    "jp": "どうしたんじゃ？",
-   "en": "",
+   "en": "What's got into ye, lass?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:7",
    "speaker": "kumatan",
    "jp": "くまたんは　セレブですわ…",
-   "en": "",
+   "en": "Kumatan is a celeb,[n]my dear...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:8",
    "speaker": "kumatan",
    "jp": "うつくしく　そしてカレイに…",
-   "en": "",
+   "en": "Beautiful, elegant,[n]and never in a hurry...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:9",
    "speaker": "kumatan",
    "jp": "…カレー",
-   "en": "",
+   "en": "...Curry.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:10",
    "speaker": "kumatan",
    "jp": "たべたい…",
-   "en": "",
+   "en": "Kumatan wants some...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:11",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:12",
    "speaker": "saruji",
    "jp": "くまたん…",
-   "en": "",
+   "en": "Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l01:13",
    "speaker": "saruji",
    "jp": "セレブにはなれそうにないのぅ",
-   "en": "",
+   "en": "I don't think ye're cut out[n]to be a celeb, lass...",
    "box": "bubble"
   }
  ]

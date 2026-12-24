@@ -4,14 +4,14 @@
    "id": "eve_neko_a01:0",
    "kind": "title",
    "jp": "ねこくん登場",
-   "en": "",
+   "en": "Enter Neko-kun",
    "box": "title"
   },
   {
    "id": "eve_neko_a01:1",
    "speaker": "kumatan",
    "jp": "かぜがきもちいいなぁ～",
-   "en": "",
+   "en": "The breeze feels so nice~",
    "box": "bubble"
   },
   {
@@ -19,14 +19,14 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "おい",
-   "en": "",
+   "en": "Hey.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:3",
    "speaker": "kumatan",
    "jp": "え…[n]だれ？",
-   "en": "",
+   "en": "Huh...?[n]Who's there?",
    "box": "bubble"
   },
   {
@@ -34,7 +34,7 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "どこみてるんだよ！",
-   "en": "",
+   "en": "Where ya lookin'!?",
    "box": "bubble"
   },
   {
@@ -42,21 +42,21 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "ココだココ！",
-   "en": "",
+   "en": "Over here! Here!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:6",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:7",
    "speaker": "kumatan",
    "jp": "こえはするけど[n]すがたはみえず…",
-   "en": "",
+   "en": "A voice is heard,[n]yet no one is seen...",
    "box": "bubble"
   },
   {
@@ -64,238 +64,238 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "ああもう！[n]じれったいぜ！",
-   "en": "",
+   "en": "Argh, enough![n]You're drivin' me nuts!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:9",
    "speaker": "kumatan",
    "jp": "わわっ[n]ビックリした！！",
-   "en": "",
+   "en": "Wah![n]You scared Kumatan!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:10",
    "speaker": "nekokun",
    "jp": "・・・・・・[n]おまえ　新入りだな",
-   "en": "",
+   "en": "......[n]You're new here, ain't ya?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:11",
    "speaker": "nekokun",
    "jp": "なんて名前なんだ？",
-   "en": "",
+   "en": "What do they call ya?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:12",
    "speaker": "kumatan",
    "jp": "クマー！",
-   "en": "",
+   "en": "Kumaaa!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:13",
    "speaker": "kumatan",
    "jp": "そっちこそだれよ？",
-   "en": "",
+   "en": "Well, who are YOU?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:14",
    "speaker": "nekokun",
    "jp": "おれ？",
-   "en": "",
+   "en": "Me?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:15",
    "speaker": "nekokun",
    "jp": "ここでは[n]ねこくんと呼ばれている",
-   "en": "",
+   "en": "Around here,[n]they call me Neko-kun.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:16",
    "speaker": "nekokun",
    "jp": "この動物園を[n]ねじろにしてんだ",
-   "en": "",
+   "en": "This zoo's[n]my home turf, see?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:17",
    "speaker": "nekokun",
    "jp": "よろしくな！",
-   "en": "",
+   "en": "Nice to meet ya!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:18",
    "speaker": "kumatan",
    "jp": "ほぇー",
-   "en": "",
+   "en": "Ohhh.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:19",
    "speaker": "kumatan",
    "jp": "ネコをかっている[n]どうぶつえんってハジメテ～",
-   "en": "",
+   "en": "Kumatan's never seen[n]a zoo that keeps cats~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:20",
    "speaker": "nekokun",
    "jp": "んなわけねーだろ？",
-   "en": "",
+   "en": "As if any zoo would!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:21",
    "speaker": "nekokun",
    "jp": "おれは自由を愛するネコだぜ！",
-   "en": "",
+   "en": "I'm a cat who[n]loves his freedom!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:22",
    "speaker": "kumatan",
    "jp": "なんだ…[n]ノラネコかぁ",
-   "en": "",
+   "en": "Oh...[n]Just a stray cat.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:23",
    "speaker": "nekokun",
    "jp": "ノラってよぶな！",
-   "en": "",
+   "en": "Don't call me a stray!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:24",
    "speaker": "nekokun",
    "jp": "だいたい[n]オレのナワバリに入っている",
-   "en": "",
+   "en": "Anyway, you're the one[n]who walked onto my turf.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:25",
    "speaker": "nekokun",
    "jp": "お前は　なんだっつーの！",
-   "en": "",
+   "en": "So what the heck are you!?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:26",
    "speaker": "kumatan",
    "jp": "くまたんだよ",
-   "en": "",
+   "en": "Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:27",
    "speaker": "nekokun",
    "jp": "くまたん？",
-   "en": "",
+   "en": "Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:28",
    "speaker": "nekokun",
    "jp": "なるほど　タヌキのことだな！",
-   "en": "",
+   "en": "I get it.[n]You're a raccoon dog!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:29",
    "speaker": "kumatan",
    "jp": "ムキーッ！",
-   "en": "",
+   "en": "Grrraaah!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:30",
    "speaker": "kumatan",
    "jp": "くまたんは[n]くまだよ！！",
-   "en": "",
+   "en": "Kumatan is[n]a bear!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:31",
    "speaker": "nekokun",
    "jp": "にゃははは",
-   "en": "",
+   "en": "Nyahahaha!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:32",
    "speaker": "nekokun",
    "jp": "お前…おもしろいな",
-   "en": "",
+   "en": "You're... a funny one.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:33",
    "speaker": "kumatan",
    "jp": "？？？？",
-   "en": "",
+   "en": "????",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:34",
    "speaker": "nekokun",
    "jp": "オレはネコ科にしか[n]キョウミないんだけどな",
-   "en": "",
+   "en": "Normally I only[n]care for felines,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:35",
    "speaker": "nekokun",
    "jp": "たまにはイヌ科との[n]こうりゅうもオモシロイぜっ！",
-   "en": "",
+   "en": "but hangin' with a canine[n]now and then's fun too!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:36",
    "speaker": "kumatan",
    "jp": "はあ…",
-   "en": "",
+   "en": "Uh-huh...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:37",
    "speaker": "nekokun",
    "jp": "おっと　しゃべりが過ぎたぜっ",
-   "en": "",
+   "en": "Whoops, I've yapped too long.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:38",
    "speaker": "nekokun",
    "jp": "じゃぁな！",
-   "en": "",
+   "en": "See ya!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:39",
    "speaker": "kumatan",
    "jp": "ここの　どうぶつえんには[n]いろいろなのがいるなぁー",
-   "en": "",
+   "en": "This zoo sure has[n]all sorts in it...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:40",
    "speaker": "kumatan",
    "jp": "って…[n]あれ？",
-   "en": "",
+   "en": "Wait...[n]Huh?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_a01:41",
    "speaker": "kumatan",
    "jp": "クマって　イヌかだったっけ？",
-   "en": "",
+   "en": "Are bears canines?",
    "box": "bubble"
   }
  ]

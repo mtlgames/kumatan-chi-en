@@ -4,315 +4,315 @@
    "id": "eve_saru_m07:0",
    "kind": "title",
    "jp": "オトコの生きざま４",
-   "en": "",
+   "en": "How a Man Lives 4",
    "box": "title"
   },
   {
    "id": "eve_saru_m07:1",
    "speaker": "chibi-chobi",
    "jp": "たいさ　どのに　けいれい！",
-   "en": "",
+   "en": "Salute the Colonel!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:2",
    "speaker": "chibi-chobi",
    "jp": "ちび！",
-   "en": "",
+   "en": "Chibi!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:3",
    "speaker": "chibi-chobi",
    "jp": "ちょび！",
-   "en": "",
+   "en": "Chobi!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:4",
    "speaker": "chibi-chobi",
    "jp": "いじょうありません！",
-   "en": "",
+   "en": "Nothing to report, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:5",
    "speaker": "saruji",
    "jp": "うむ…",
-   "en": "",
+   "en": "Aye...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:6",
    "speaker": "saruji",
    "jp": "楽にせい",
-   "en": "",
+   "en": "At ease, lads.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:7",
    "speaker": "chibi-chobi",
    "jp": "はっ",
-   "en": "",
+   "en": "Sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:8",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:9",
    "speaker": "chibi-chobi",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:10",
    "speaker": "saruji",
    "jp": "ふおおおお！",
-   "en": "",
+   "en": "Hwoooooh!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:11",
    "speaker": "chibi-chobi",
    "jp": "たいさどの！",
-   "en": "",
+   "en": "Colonel, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:12",
    "speaker": "chibi-chobi",
    "jp": "どうなされました？[n]たいさどの！",
-   "en": "",
+   "en": "Whatever is the matter,[n]Colonel, sir?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:13",
    "speaker": "saruji",
    "jp": "うう…[n]前回のダメージが…",
-   "en": "",
+   "en": "Urgh... I'm still hurtin'[n]from last time...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:14",
    "speaker": "chibi-chobi",
    "jp": "それはおかわいそうに",
-   "en": "",
+   "en": "How awful for you, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:15",
    "speaker": "chibi-chobi",
    "jp": "ごじあいくださいませ！",
-   "en": "",
+   "en": "Please take care, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:16",
    "speaker": "saruji",
    "jp": "ふう…",
-   "en": "",
+   "en": "Phew...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:17",
    "speaker": "saruji",
    "jp": "もうだいじょうぶじゃ",
-   "en": "",
+   "en": "Right as rain again, lads.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:18",
    "speaker": "chibi-chobi",
    "jp": "おお　それはよかった",
-   "en": "",
+   "en": "Ooh, what a relief, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:19",
    "speaker": "chibi-chobi",
    "jp": "しんぱいしたであります！",
-   "en": "",
+   "en": "We were worried, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:20",
    "speaker": "saruji",
    "jp": "今回は[n]ワシが戦時中にえとくした",
-   "en": "",
+   "en": "Today I'll pass on to ye[n]the way of a man,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:21",
    "speaker": "saruji",
    "jp": "男の道を　でんじゅしようかの",
-   "en": "",
+   "en": "as I learned it[n]back in the war, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:22",
    "speaker": "chibi-chobi",
    "jp": "おお！",
-   "en": "",
+   "en": "Ooh!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:23",
    "speaker": "chibi-chobi",
    "jp": "おお！",
-   "en": "",
+   "en": "Ooh!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:24",
    "speaker": "saruji",
    "jp": "おぬしらは生まれて[n]どれくらいじゃ",
-   "en": "",
+   "en": "Tell me, lads,[n]how old might ye be?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:25",
    "speaker": "chibi-chobi",
    "jp": "はっ[n]半年であります！",
-   "en": "",
+   "en": "Sir![n]Half a year, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:26",
    "speaker": "chibi-chobi",
    "jp": "じぶんもであります！",
-   "en": "",
+   "en": "Same here, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:27",
    "speaker": "saruji",
    "jp": "ふむ…",
-   "en": "",
+   "en": "Hmm...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:28",
    "speaker": "saruji",
    "jp": "こわっぱどもよ[n]よ～く聞くのじゃぞい",
-   "en": "",
+   "en": "Then prick up yer ears,[n]ye little whelps.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:29",
    "speaker": "chibi-chobi",
    "jp": "はっ！",
-   "en": "",
+   "en": "Sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:30",
    "speaker": "chibi-chobi",
    "jp": "はっ！",
-   "en": "",
+   "en": "Sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:31",
    "speaker": "saruji",
    "jp": "ゴホン",
-   "en": "",
+   "en": "Ahem.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:32",
    "speaker": "saruji",
    "jp": "男とは…",
-   "en": "",
+   "en": "A man...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:33",
    "speaker": "saruji",
    "jp": "死ぬとわかっていても…",
-   "en": "",
+   "en": "even when he knows[n]it'll be the death of him...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:34",
    "speaker": "saruji",
    "jp": "戦わなければならぬ時が[n]あるのじゃ！",
-   "en": "",
+   "en": "must sometimes stand[n]his ground and fight!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:35",
    "speaker": "chibi-chobi",
    "jp": "おお！",
-   "en": "",
+   "en": "Ooh!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:36",
    "speaker": "chibi-chobi",
    "jp": "おお！",
-   "en": "",
+   "en": "Ooh!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:37",
    "speaker": "chibi-chobi",
    "jp": "キャプテンうちゅうかいぞく[n]ですな！",
-   "en": "",
+   "en": "That is from Captain[n]Space Pirate, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:38",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:39",
    "speaker": "saruji",
    "jp": "し…しってるのかの？",
-   "en": "",
+   "en": "Y... Ye know it, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:40",
    "speaker": "chibi-chobi",
    "jp": "わがせいしゅんの[n]バイブルであります！",
-   "en": "",
+   "en": "It was the bible[n]of our youth, sir!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:41",
    "speaker": "chibi-chobi",
    "jp": "あのアニメは[n]いつみてもなけますな～",
-   "en": "",
+   "en": "That anime makes us cry[n]every time, sir~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:42",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:43",
    "speaker": "saruji",
    "jp": "おぬしら…",
-   "en": "",
+   "en": "Now, lads...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_m07:44",
    "speaker": "saruji",
    "jp": "本当はいくつなんじゃ？",
-   "en": "",
+   "en": "how old are ye really?",
    "box": "bubble"
   }
  ]

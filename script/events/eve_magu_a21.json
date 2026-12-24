@@ -4,98 +4,98 @@
    "id": "eve_magu_a21:0",
    "kind": "title",
    "jp": "ナニたべてるの？",
-   "en": "",
+   "en": "What Do They Eat?",
    "box": "title"
   },
   {
    "id": "eve_magu_a21:1",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": "",
+   "en": "It's Maguro.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:2",
    "speaker": "maguro",
    "jp": "そちらは　トラを[n]しいくされているそうですね",
-   "en": "",
+   "en": "I hear you've got, like,[n]a tiger over there.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:3",
    "speaker": "maguro",
    "jp": "トラの食事って[n]ナニをあたえるんでしょうか？",
-   "en": "",
+   "en": "What do ya even[n]feed a tiger?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:4",
    "speaker": "maguro",
    "jp": "やっぱり　肉のかたまりですか？",
-   "en": "",
+   "en": "Lemme guess,[n]a big hunk of meat?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:5",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:6",
    "speaker": "maguro",
    "jp": "ええ！？[n]マジで肉なんですか！？",
-   "en": "",
+   "en": "Whaaat!?[n]It's seriously meat!?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:7",
    "speaker": "maguro",
    "jp": "ほえー",
-   "en": "",
+   "en": "Whoaaa.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:8",
    "speaker": "maguro",
    "jp": "ぼくよりも[n]いい物食べてますね～",
-   "en": "",
+   "en": "That's way better[n]than what I eat~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:9",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:10",
    "speaker": "maguro",
    "jp": "はぁ～",
-   "en": "",
+   "en": "Siiigh~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:11",
    "speaker": "maguro",
    "jp": "落ちこむなぁ…",
-   "en": "",
+   "en": "That's so depressing...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:12",
    "speaker": "maguro",
    "jp": "くまたんも[n]いいもの食ってるんでしょうね～",
-   "en": "",
+   "en": "I bet Kumatan's eating[n]good stuff too, huh~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a21:13",
    "speaker": "maguro",
    "jp": "うらやましいなぁ～",
-   "en": "",
+   "en": "I'm, like, so jealous~",
    "box": "bubble"
   }
  ]

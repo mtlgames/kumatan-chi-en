@@ -4,14 +4,14 @@
    "id": "eve_sumo_a80:0",
    "speaker": "sumomo",
    "jp": "なにか[n]なやみ事とかない？",
-   "en": "",
+   "en": "Is anything[n]troubling you?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a80:1",
    "speaker": "sumomo",
    "jp": "そうだんにのるよ",
-   "en": "",
+   "en": "You can always[n]talk to me.",
    "box": "shop"
   }
  ]

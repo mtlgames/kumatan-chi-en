@@ -4,35 +4,35 @@
    "id": "eve_sumo_a73:0",
    "speaker": "sumomo",
    "jp": "店にお花を[n]かざりたいんだけど",
-   "en": "",
+   "en": "I'd like to put[n]some flowers in[n]the shop.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a73:1",
    "speaker": "sumomo",
    "jp": "なにがいいと思う？",
-   "en": "",
+   "en": "What kind do you[n]think I should get?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a73:2",
    "speaker": "sumomo",
    "jp": "わたしは[n]ひまわりとか",
-   "en": "",
+   "en": "Me, I like[n]sunflowers...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a73:3",
    "speaker": "sumomo",
    "jp": "チューリップが[n]すきだなあ",
-   "en": "",
+   "en": "...and tulips,[n]things like that.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a73:4",
    "speaker": "sumomo",
    "jp": "でもたまに[n]ハチがとんで[n]くるのよね～",
-   "en": "",
+   "en": "But now and then[n]a bee comes[n]flying in~",
    "box": "shop"
   }
  ]

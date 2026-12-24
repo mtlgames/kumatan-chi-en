@@ -4,28 +4,28 @@
    "id": "eve_sumo_a85:0",
    "speaker": "sumomo",
    "jp": "あ[n]ちょうどよかった",
-   "en": "",
+   "en": "Oh! You're just[n]in time.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a85:1",
    "speaker": "sumomo",
    "jp": "家でクッキー[n]つくったんだけど",
-   "en": "",
+   "en": "I baked some[n]cookies at home...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a85:2",
    "speaker": "sumomo",
    "jp": "しっぱい[n]しちゃって・・",
-   "en": "",
+   "en": "...but they came[n]out all wrong...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a85:3",
    "speaker": "sumomo",
    "jp": "食べる？",
-   "en": "",
+   "en": "Want some?",
    "box": "shop"
   }
  ]

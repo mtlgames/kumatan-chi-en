@@ -41,10 +41,23 @@ def build(orig, edit=lambda name, part: None, english=False):
     return ndsrom.save(rom, orig)
 
 
+def pictures(orig):
+    """edit(name, part) that puts in the redrawn pictures (redraw.py)."""
+    import redraw
+    return redraw.editor({path.rsplit("/", 1)[-1].lower(): data
+                          for _, path, data in parts.files(ndspy.rom.NintendoDSRom(orig))})
+
+
 def main():
     import script  # here, not on top: script.py imports this module
     check_rom.check()
-    data = build(ROM.read_bytes(), script.editor(script.load(), english=True), english=True)
+    orig = ROM.read_bytes()
+    text, art = script.editor(script.load(), english=True), pictures(orig)
+
+    def edit(name, part):
+        text(name, part)
+        art(name, part)
+    data = build(orig, edit, english=True)
     OUT.parent.mkdir(exist_ok=True)
     # Rewriting the same 64 MB makes the next emulator boot about 15 s slower (measured), so only write a changed image.
     same = OUT.is_file() and OUT.read_bytes() == data

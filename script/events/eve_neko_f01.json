@@ -4,98 +4,98 @@
    "id": "eve_neko_f01:0",
    "kind": "title",
    "jp": "知ってはいけない",
-   "en": "",
+   "en": "Better Not to Know",
    "box": "title"
   },
   {
    "id": "eve_neko_f01:1",
    "speaker": "nekokun",
    "jp": "くまたん知ってるか？",
-   "en": "",
+   "en": "Did ya know, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:2",
    "speaker": "nekokun",
    "jp": "この動物園には[n]ひみつがある事を",
-   "en": "",
+   "en": "This zoo's got[n]a secret.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:3",
    "speaker": "kumatan",
    "jp": "え？　なんのはなし？",
-   "en": "",
+   "en": "Huh? What do you mean?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:4",
    "speaker": "nekokun",
    "jp": "なんでわざわざ　こんな場所に",
-   "en": "",
+   "en": "Why d'ya think they bother",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:5",
    "speaker": "nekokun",
    "jp": "動物をとじこめていると思う？",
-   "en": "",
+   "en": "lockin' animals up[n]in a place like this?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:6",
    "speaker": "nekokun",
    "jp": "わざわざ[n]こべつの部屋まで作って",
-   "en": "",
+   "en": "They even go and build[n]each one its own room,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:7",
    "speaker": "nekokun",
    "jp": "しかも[n]たっぷり食べ物を与えて…",
-   "en": "",
+   "en": "and they hand out[n]heaps of food...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:8",
    "speaker": "kumatan",
    "jp": "そういえば[n]ちょっとふとってきたかも",
-   "en": "",
+   "en": "Now that you mention it,[n]Kumatan got a bit fatter.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:9",
    "speaker": "nekokun",
    "jp": "そう　人間たちは[n]動物を太らせているんだ",
-   "en": "",
+   "en": "That's right. The humans[n]are fattenin' ya all up...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:10",
    "speaker": "nekokun",
    "jp": "おいしいおいしい[n]食用肉としてな！！",
-   "en": "",
+   "en": "to make yummy,[n]yummy meat!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:11",
    "speaker": "kumatan",
    "jp": "ギャーーーーー！！",
-   "en": "",
+   "en": "GYAAAAAAAAH!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:12",
    "speaker": "nekokun",
    "jp": "まぁ　ウソだけど",
-   "en": "",
+   "en": "Nah, I made it all up.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f01:13",
    "speaker": "kumatan",
    "jp": "いっしゅん[n]しんじちゃったよ！！",
-   "en": "",
+   "en": "Kumatan believed you[n]for a second there!!",
    "box": "bubble"
   }
  ]

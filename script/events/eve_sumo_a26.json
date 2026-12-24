@@ -4,21 +4,21 @@
    "id": "eve_sumo_a26:0",
    "speaker": "sumomo",
    "jp": "すもももももも♪",
-   "en": "",
+   "en": "Sumomo sells[n]seashells♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a26:1",
    "speaker": "sumomo",
    "jp": "もものうち♪",
-   "en": "",
+   "en": "By the seashore♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a26:2",
    "speaker": "sumomo",
    "jp": "おあとが[n]よろしいようで♪",
-   "en": "",
+   "en": "Thank you, you've[n]been a lovely[n]audience♪",
    "box": "shop"
   }
  ]

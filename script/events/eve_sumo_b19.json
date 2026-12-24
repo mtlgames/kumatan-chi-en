@@ -4,28 +4,28 @@
    "id": "eve_sumo_b19:0",
    "speaker": "sumomo",
    "jp": "ここの動物園って[n]ライオンとかいない[n]よね",
-   "en": "",
+   "en": "This zoo doesn't[n]have any lions,[n]does it?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b19:1",
    "speaker": "sumomo",
    "jp": "あとゾウや[n]キリンとか…",
-   "en": "",
+   "en": "Or elephants,[n]or giraffes...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b19:2",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b19:3",
    "speaker": "sumomo",
    "jp": "なにをきじゅんに[n]選んでいるん[n]だろうね～",
-   "en": "",
+   "en": "I wonder how they[n]choose the animals~",
    "box": "shop"
   }
  ]

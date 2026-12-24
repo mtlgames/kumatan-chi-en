@@ -4,70 +4,70 @@
    "id": "eve_saru_g02:0",
    "kind": "title",
    "jp": "さるじいのさくりゃく",
-   "en": "",
+   "en": "Sarujii's Scheme",
    "box": "title"
   },
   {
    "id": "eve_saru_g02:1",
    "speaker": "kumatan",
    "jp": "あ…[n]さるじぃ！",
-   "en": "",
+   "en": "Ah...[n]Sarujii!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:2",
    "speaker": "saruji",
    "jp": "ん…[n]いかんいかん",
-   "en": "",
+   "en": "Hm...?[n]Well, I'll be, by gum.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:3",
    "speaker": "saruji",
    "jp": "サル山へ帰ろうとしたら",
-   "en": "",
+   "en": "I was headin' home[n]to Monkey Mountain,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:4",
    "speaker": "saruji",
    "jp": "まちがって[n]くまたんのところに…",
-   "en": "",
+   "en": "and I've gone and ended up[n]at Kumatan's place...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:5",
    "speaker": "kumatan",
    "jp": "サルやまは[n]はんたいほうこうだよ？",
-   "en": "",
+   "en": "Isn't Monkey Mountain[n]the other way?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:6",
    "speaker": "saruji",
    "jp": "ぬう…[n]わしもボケてきたようじゃな",
-   "en": "",
+   "en": "Hrmm... Looks like I'm[n]goin' senile, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:7",
    "speaker": "saruji",
    "jp": "…仕方ないのぉ～",
-   "en": "",
+   "en": "...Ahh, can't be helped~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:8",
    "speaker": "saruji",
    "jp": "うしさんの牛舎に　よっていくか",
-   "en": "",
+   "en": "I'll just have to drop by[n]Ushi-san's barn.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g02:9",
    "speaker": "kumatan",
    "jp": "それがねらいか！？",
-   "en": "",
+   "en": "So that's your plan!?",
    "box": "bubble"
   }
  ]

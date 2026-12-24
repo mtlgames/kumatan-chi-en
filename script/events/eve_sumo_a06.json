@@ -4,21 +4,21 @@
    "id": "eve_sumo_a06:0",
    "speaker": "sumomo",
    "jp": "さんぽ？[n]いいなぁ～",
-   "en": "",
+   "en": "Out for a walk?[n]Lucky you~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a06:1",
    "speaker": "sumomo",
    "jp": "わたし　売店から[n]はなれられないんだ[n]よね～",
-   "en": "",
+   "en": "I can't get away[n]from the shop,[n]you know~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a06:2",
    "speaker": "sumomo",
    "jp": "まぁ　仕事だから[n]しかたないか…",
-   "en": "",
+   "en": "Oh well, work is[n]work, I guess...",
    "box": "shop"
   }
  ]

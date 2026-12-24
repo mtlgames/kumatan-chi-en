@@ -4,14 +4,14 @@
    "id": "eve_sumo_a43:0",
    "speaker": "sumomo",
    "jp": "え？　いつ帰って[n]るのかって？",
-   "en": "",
+   "en": "Huh? When do I[n]go home?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a43:1",
    "speaker": "sumomo",
    "jp": "それはヒミツだよ",
-   "en": "",
+   "en": "That's a secret.",
    "box": "shop"
   }
  ]

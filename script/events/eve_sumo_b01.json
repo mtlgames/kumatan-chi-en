@@ -4,56 +4,56 @@
    "id": "eve_sumo_b01:0",
    "speaker": "sumomo",
    "jp": "いらっしゃいませー",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:1",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:2",
    "speaker": "sumomo",
    "jp": "え？　園長さんから[n]聞いてきた？",
-   "en": "",
+   "en": "Huh? The director[n]told you to come?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:3",
    "speaker": "sumomo",
    "jp": "あら～　あなたが[n]そうなんだ♪",
-   "en": "",
+   "en": "Oh my~[n]So you're the one♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:4",
    "speaker": "sumomo",
    "jp": "わたしの名前は…",
-   "en": "",
+   "en": "My name is...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:5",
    "speaker": "sumomo",
    "jp": "すももです♪",
-   "en": "",
+   "en": "Sumomo♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:6",
    "speaker": "sumomo",
    "jp": "見てのとおり[n]この売店の販売員を[n]しています",
-   "en": "",
+   "en": "As you can see,[n]I'm the sales clerk[n]in this shop.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b01:7",
    "speaker": "sumomo",
    "jp": "これから[n]よろしくね♪",
-   "en": "",
+   "en": "I look forward to[n]seeing you here♪",
    "box": "shop"
   }
  ]

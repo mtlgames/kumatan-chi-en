@@ -4,98 +4,98 @@
    "id": "eve_ushi_f03:0",
    "kind": "title",
    "jp": "見せられないよ！",
-   "en": "",
+   "en": "Not Fit to Be Seen!",
    "box": "title"
   },
   {
    "id": "eve_ushi_f03:1",
    "speaker": "kumatan",
    "jp": "おねえさん　おねえさん！！",
-   "en": "",
+   "en": "Big Sis, Big Sis!!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:2",
    "speaker": "ushi",
    "jp": "な～に？",
-   "en": "",
+   "en": "What is it~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:3",
    "speaker": "kumatan",
    "jp": "ウシはたべたモノを",
-   "en": "",
+   "en": "Is it true cows bring food",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:4",
    "speaker": "kumatan",
    "jp": "くちのなかにもどすってホント？",
-   "en": "",
+   "en": "back up into their mouths[n]after they eat it?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:5",
    "speaker": "ushi",
    "jp": "そ　そうね～",
-   "en": "",
+   "en": "W-well, yes~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:6",
    "speaker": "kumatan",
    "jp": "１どで２ど　おいしいね！",
-   "en": "",
+   "en": "One meal,[n]twice the yum!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:7",
    "speaker": "kumatan",
    "jp": "うらやましいな～",
-   "en": "",
+   "en": "Kumatan's so jealous~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:8",
    "speaker": "ushi",
    "jp": "そ…ぐふっ",
-   "en": "",
+   "en": "Ye... urp!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:9",
    "speaker": "kumatan",
    "jp": "あ　ホントだ～すごい！！",
-   "en": "",
+   "en": "Ah, it is true~ Wow!!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:10",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:11",
    "speaker": "ushi",
    "jp": "ち　ちがうの～[n]さっき食べすぎちゃったのよ～",
-   "en": "",
+   "en": "N-no, it's not that~[n]I just ate too much~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:12",
    "speaker": "ushi",
    "jp": "気分悪いかモ～",
-   "en": "",
+   "en": "Moo-ybe I feel sick~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_f03:13",
    "speaker": "kumatan",
    "jp": "せ…せんめんき[n]せんめんき～！！",
-   "en": "",
+   "en": "B-basin![n]Get a basin~!!",
    "box": "bubble"
   }
  ]

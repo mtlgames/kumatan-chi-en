@@ -4,119 +4,119 @@
    "id": "eve_neko_e05:0",
    "kind": "title",
    "jp": "仲間はずれな二人",
-   "en": "",
+   "en": "Two Odd Ones Out",
    "box": "title"
   },
   {
    "id": "eve_neko_e05:1",
    "speaker": "nekokun",
    "jp": "ねー　うし　とら　うー[n]たつ　みー",
-   "en": "",
+   "en": "Rat, Ox, Tiger, Rabbit,[n]Dragon, Snake...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:2",
    "speaker": "kumatan",
    "jp": "なにをしているの？",
-   "en": "",
+   "en": "What are you doing?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:3",
    "speaker": "nekokun",
    "jp": "くま公　干支って知ってるか？",
-   "en": "",
+   "en": "Bear cub, ya know the[n]animals of the zodiac?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:4",
    "speaker": "kumatan",
    "jp": "しってるよ～",
-   "en": "",
+   "en": "Sure do~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:5",
    "speaker": "nekokun",
    "jp": "ウシ　トラ　ウサギ　サルは[n]あるんだけどな",
-   "en": "",
+   "en": "There's an ox, a tiger,[n]a rabbit and a monkey,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:6",
    "speaker": "nekokun",
    "jp": "ないんだよ　クマが",
-   "en": "",
+   "en": "but there ain't no bear.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:7",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": "",
+   "en": "That's right~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:8",
    "speaker": "nekokun",
    "jp": "お前だけ仲間はずれだな",
-   "en": "",
+   "en": "You're the only[n]one left out, huh.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:9",
    "speaker": "kumatan",
    "jp": "ねこだってないじゃん…",
-   "en": "",
+   "en": "There's no cat either...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:10",
    "speaker": "nekokun",
    "jp": "ふっ[n]おれは動物園の動物じゃないぜ！",
-   "en": "",
+   "en": "Heh. I ain't one of[n]the animals at this zoo!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:11",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:12",
    "speaker": "kumatan",
    "jp": "だけど　ねこは[n]ねずみにだまされて",
-   "en": "",
+   "en": "But the rat tricked the cat,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:13",
    "speaker": "kumatan",
    "jp": "えとにはいれなかったんだよね～",
-   "en": "",
+   "en": "so the cat couldn't[n]get in the zodiac, right~?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:14",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:15",
    "speaker": "kumatan",
    "jp": "ねこくん…[n]かわいそう",
-   "en": "",
+   "en": "Neko-kun...[n]You poor thing.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e05:16",
    "speaker": "nekokun",
    "jp": "はっ！！[n]なんか同情されてるニャ！？",
-   "en": "",
+   "en": "Hey!! Am I bein'[n]pitied here, nya!?",
    "box": "bubble"
   }
  ]

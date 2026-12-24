@@ -3,139 +3,139 @@
   {
    "id": "arm9:020B43B8",
    "jp": "じゅうたん",
-   "en": "",
+   "en": "Rug",
    "box": "row"
   },
   {
    "id": "arm9:020B432C",
    "jp": "窓",
-   "en": "",
+   "en": "Window",
    "box": "row"
   },
   {
    "id": "arm9:020B43C4",
    "jp": "カレンダー",
-   "en": "",
+   "en": "Calendar",
    "box": "row"
   },
   {
    "id": "arm9:020B43A0",
    "jp": "ポスター",
-   "en": "",
+   "en": "Poster",
    "box": "row"
   },
   {
    "id": "arm9:020B4348",
    "jp": "時計",
-   "en": "",
+   "en": "Clock",
    "box": "row"
   },
   {
    "id": "arm9:020B4378",
    "jp": "トイレ",
-   "en": "",
+   "en": "Toilet",
    "box": "row"
   },
   {
    "id": "arm9:020B4358",
    "jp": "ドア",
-   "en": "",
+   "en": "Door",
    "box": "row"
   },
   {
    "id": "arm9:020B4380",
    "jp": "タンス",
-   "en": "",
+   "en": "Dresser",
    "box": "row"
   },
   {
    "id": "arm9:020B43AC",
    "jp": "ラジカセ",
-   "en": "",
+   "en": "Boom Box",
    "box": "row"
   },
   {
    "id": "arm9:020B4360",
    "jp": "ベッド",
-   "en": "",
+   "en": "Bed",
    "box": "row"
   },
   {
    "id": "arm9:020B4368",
    "jp": "洗面台",
-   "en": "",
+   "en": "Washstand",
    "box": "row"
   },
   {
    "id": "arm9:020B4338",
    "jp": "姿見",
-   "en": "",
+   "en": "Mirror",
    "box": "row"
   },
   {
    "id": "arm9:020B4370",
    "jp": "テレビ",
-   "en": "",
+   "en": "TV",
    "box": "row"
   },
   {
    "id": "arm9:020B4394",
    "jp": "ソファー",
-   "en": "",
+   "en": "Sofa",
    "box": "row"
   },
   {
    "id": "arm9:020B4350",
    "jp": "植物",
-   "en": "",
+   "en": "Plant",
    "box": "row"
   },
   {
    "id": "arm9:020B4340",
    "jp": "本棚",
-   "en": "",
+   "en": "Bookcase",
    "box": "row"
   },
   {
    "id": "arm9:020B43D0",
    "jp": "スタンドライト",
-   "en": "",
+   "en": "Lamp",
    "box": "row"
   },
   {
    "id": "arm9:020B4330",
    "jp": "照明",
-   "en": "",
+   "en": "Light",
    "box": "row"
   },
   {
    "id": "arm9:020B4388",
    "jp": "テーブル",
-   "en": "",
+   "en": "Table",
    "box": "row"
   },
   {
    "id": "arm9:020B466C",
    "jp": "くまたんの様子をみる",
-   "en": "",
+   "en": "Check on Kumatan",
    "box": "row"
   },
   {
    "id": "arm9:020B4650",
    "jp": "オプション",
-   "en": "",
+   "en": "Options",
    "box": "row"
   },
   {
    "id": "arm9:020B465C",
    "jp": "くまのつづら",
-   "en": "",
+   "en": "Bear's Treasure Chest",
    "box": "row"
   },
   {
    "id": "arm9:020B4644",
    "jp": "データ消去",
-   "en": "",
+   "en": "Delete Data",
    "box": "row"
   }
  ]

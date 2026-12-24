@@ -4,196 +4,196 @@
    "id": "eve_ushi_e02:0",
    "kind": "title",
    "jp": "なんでもないです",
-   "en": "",
+   "en": "Never Mind",
    "box": "title"
   },
   {
    "id": "eve_ushi_e02:1",
    "speaker": "kumatan",
    "jp": "おねえさんの[n]チャームポイントって",
-   "en": "",
+   "en": "Big Sis, the most[n]charming thing about you...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:2",
    "speaker": "kumatan",
    "jp": "やっぱり　ふしぎちゃん？",
-   "en": "",
+   "en": "is that you're such[n]a space cadet, right?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:3",
    "speaker": "ushi",
    "jp": "モー　プンプン！",
-   "en": "",
+   "en": "Moo! Hmph, hmph!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:4",
    "speaker": "ushi",
    "jp": "おねえさんは　ふしぎちゃんじゃ[n]ないですよーだ！",
-   "en": "",
+   "en": "Your Big Sis is no[n]space cadet, so there!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:5",
    "speaker": "kumatan",
    "jp": "うーん…",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:6",
    "speaker": "kumatan",
    "jp": "なかみは　きっと[n]リアリストなんだろうな～",
-   "en": "",
+   "en": "Bet on the inside[n]you're a total realist~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:7",
    "speaker": "ushi",
    "jp": "くまたんったら～",
-   "en": "",
+   "en": "Oh, Kumatan, you~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:8",
    "speaker": "ushi",
    "jp": "へんな　うわさ　たったら[n]おこるかモー",
-   "en": "",
+   "en": "If funny rumors start,[n]I'll be cross, moo~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:9",
    "speaker": "kumatan",
    "jp": "えへへへ…",
-   "en": "",
+   "en": "Ehehehe...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:10",
    "speaker": "kumatan",
    "jp": "そういえば[n]おねえさんのファンは",
-   "en": "",
+   "en": "Come to think of it,[n]lots of your fans",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:11",
    "speaker": "kumatan",
    "jp": "しゃしんとるヒトがおおいね～",
-   "en": "",
+   "en": "like taking photos, huh~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:12",
    "speaker": "ushi",
    "jp": "そうね～",
-   "en": "",
+   "en": "That's true~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:13",
    "speaker": "ushi",
    "jp": "グラビアアイドルっぽい[n]のかしら～♪",
-   "en": "",
+   "en": "Moo-ybe I look like[n]a pin-up girl~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:14",
    "speaker": "kumatan",
    "jp": "しゃしんは　ナカミが[n]うつらないからいいね～",
-   "en": "",
+   "en": "Good thing the inside[n]doesn't show in photos~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:15",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:16",
    "speaker": "kumatan",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:17",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:18",
    "speaker": "kumatan",
    "jp": "く…くま～",
-   "en": "",
+   "en": "K...kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:19",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:20",
    "speaker": "kumatan",
    "jp": "あわわわ",
-   "en": "",
+   "en": "Eeeeep!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:21",
    "speaker": "ushi",
    "jp": "えへ♪",
-   "en": "",
+   "en": "Teehee♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:22",
    "speaker": "ushi",
    "jp": "くまたん…[n]何か言った～？",
-   "en": "",
+   "en": "Kumatan...[n]Did you say something~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:23",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:24",
    "speaker": "ushi",
    "jp": "だ・け・ど～",
-   "en": "",
+   "en": "Buuut~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:25",
    "speaker": "ushi",
    "jp": "人前で　イメージが悪くなること[n]言ったら",
-   "en": "",
+   "en": "if you ever hurt my image[n]in front of people,",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:26",
    "speaker": "ushi",
    "jp": "ただじゃすまないかモ～",
-   "en": "",
+   "en": "moo-ybe you won't get off[n]so lightly~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e02:27",
    "speaker": "kumatan",
    "jp": "き　きをつけるクマー",
-   "en": "",
+   "en": "K-Kumatan will be careful,[n]kumaaa!",
    "box": "bubble"
   }
  ]

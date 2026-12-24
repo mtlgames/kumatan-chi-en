@@ -4,133 +4,133 @@
    "id": "eve_epil_a04:0",
    "kind": "title",
    "jp": "くまたんは…？",
-   "en": "",
+   "en": "Where's Kumatan?",
    "box": "title"
   },
   {
    "id": "eve_epil_a04:1",
    "speaker": "encho",
    "jp": "おお…",
-   "en": "",
+   "en": "Ohh...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:2",
    "speaker": "encho",
    "jp": "おぬしか　おそかったの",
-   "en": "",
+   "en": "It's you.[n]You're rather late.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:3",
    "speaker": "encho",
    "jp": "くまたんは帰ったぞい",
-   "en": "",
+   "en": "Kumatan has gone home.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:4",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:5",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:6",
    "speaker": "encho",
    "jp": "くまたんが何か言っていたかと？",
-   "en": "",
+   "en": "Did Kumatan say anything,[n]you ask?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:7",
    "speaker": "encho",
    "jp": "ふむ…",
-   "en": "",
+   "en": "Hmm...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:8",
    "speaker": "encho",
    "jp": "な～んもないの～",
-   "en": "",
+   "en": "Not one siiingle thing~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:9",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:10",
    "speaker": "encho",
    "jp": "おぬし…ちゃんと[n]くまたんのお世話したのかの？",
-   "en": "",
+   "en": "Tell me... Did you really[n]take care of Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:11",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:12",
    "speaker": "encho",
    "jp": "おぬしは…",
-   "en": "",
+   "en": "I'm afraid...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:13",
    "speaker": "encho",
    "jp": "飼育員としての自覚が[n]足らんようじゃな",
-   "en": "",
+   "en": "you don't seem to know yet[n]what being a keeper means.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:14",
    "speaker": "encho",
    "jp": "こんなことではいかんぞ",
-   "en": "",
+   "en": "This won't do at all.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:15",
    "speaker": "encho",
    "jp": "ココロを入れ替えるんじゃな…",
-   "en": "",
+   "en": "It's time you turned over[n]a new leaf, my friend...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:16",
    "speaker": "encho",
    "jp": "後少し時間をやろう",
-   "en": "",
+   "en": "I'll give you[n]a little more time.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:17",
    "speaker": "encho",
    "jp": "次こそ　くまたんを[n]きちんと送り出してやるんじゃ",
-   "en": "",
+   "en": "This time, see to it that you[n]send Kumatan off properly.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a04:18",
    "speaker": "encho",
    "jp": "わかったかの？",
-   "en": "",
+   "en": "Do you understand?",
    "box": "bubble"
   }
  ]

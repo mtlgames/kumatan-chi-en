@@ -1,0 +1,101 @@
+# Polish
+
+Minor notes of the story pass, for phase 7. Tick a line when it is done or turned down (say why).
+
+- [ ] `eve_epil_a01:208` - これからもよろしくね, the last line of the good ending - "Let's stay together" sounds like a couple talking, not a small child to her keeper. - `Let's have lots more fun[n]together, okay?` (also picks up "so, so much fun" in `:149`)
+- [ ] `eve_epil_a02:4` - お別れの日をわすれとったのか - the capitalised "Farewell Day" is the title of the other ending, which a player on this route hasn't seen, so it reads like a public holiday. - `Dear me... Did you forget[n]she was leaving today?`
+- [ ] `eve_epil_a01:41` - あかんで　くまたん - it opens with "Now," straight after "Now, now," in `:40`, so Tora seems to stutter. - `Aw, that just ain't gonna[n]do, Kumatan.`
+- [ ] `eve_prol_a01:43` - ニヤニヤ - this is the only lowercase action cue; the chapter's others are `*Sniffle*`, `*Sniff*`, `*Staaare*` and `*Drool*`. - `*Smirk*`
+- [ ] eve_rabi_b01:22 - あうと　おぶ　がんちゅーだよ ("you're out of my sights") - The filler "like" softens a rude aside that the style reference wants flat and dry, and it is closer to Maguro's mumble than to Kumatan - `You're not even[n]on Kumatan's radar.`
+- [ ] `eve_neko_b03:4` - さいしょからないほうがマシ - "any" is too far from "love" in b03:1, so the sentence split over two bubbles turns vague - `it's better never to[n]have love at all.`
+- [ ] `eve_neko_d01:7` - オレのちっぽけな愛をおけないだろうか - this is his lofty poet mode, as in d01:9-10 and d02. "Ain't there room" and "puny" bring him down to earth before Kumatan's "He came back to reality!!" - `Could I not lay there[n]this humble love of mine?`
+- [ ] `eve_neko_d01:6` - 彼女のココロの片すみでいい… - same drift, and it has to lead into d01:7 - `One small corner of her[n]heart is all I ask...`
+- [ ] `eve_tora_d01:9` - なんかくれるの？ (you're giving me something?) - Tora has just said she has a present for Kumatan, so "Is it something for Kumatan?" asks what was already answered. Tora's "Naw, not that kind~" (d01:10) then sounds like "it's not for you". - `You're giving Kumatan[n]something?`
+- [ ] `eve_tora_a02:6` - 男百人ぎり…たつ人やで！！ - This is her signature boast and sets up the running gag that she knows nothing about love, but the line has no Tora marker. - `Done conquered 100 men![n]I'm the master of love!!`
+- [ ] `eve_tora_i02:11` - これが世間というもんなんや… - Her weary punchline goes neutral just before she sniffles, so anyone could have said it. - `That's just how this ol'[n]world works, hon...`
+- [ ] `eve_tora_k01:11` - おね… (cut off) - The same interrupted call is `Big S—` in h01:31. Here the "..." reads as Kumatan trailing off, not as Tora's giggling cutting in. - `Big S—`
+- [ ] `eve_ushi_l03:8` - おデブ～, the punchline to saying セレブ three times - the gag needs a rhyme, and "celeb" / "blob" only half rhymes, so the three-times setup lands softly. "Pleb" rhymes exactly, and "chubby" keeps the fat joke - `A chubby pleb~`
+- [ ] `eve_ushi_a02:20` - くまたんは　ワタシが探している… (said to Kumatan's face) - "Then Kumatan moo-st not be" sounds like Kumatan's own third-person speech in Ushi's mouth. Ushi says "you" to her elsewhere - `Then you moo-st not be[n]the one I'm looking for~`
+- [ ] `eve_ushi_c03:8` - ヒゾウのハチミツ - "that secret honey" points back to something never mentioned in this scene. It is her own hidden stash - `Kumatan can get by licking[n]her secret honey stash...`
+- [ ] `eve_ushi_f03:12` - 気分悪いかモ～ - "Moo-ybe I feel sick" reads oddly, as if she doubts her own nausea, and weakens the lead-in to the basin panic - `I feel moo-st unwell~`
+- [ ] `eve_saru_m06:30` - そんなんやじゃ～！！ - The scene's closing wail is flat, and it has none of his old-codger voice. - `Nooo, I'll not have it~!!`
+- [ ] `eve_saru_l03:0` - でも温泉は好きです - "Are OK" loses the turn against the scene: he never bathes, *but* he likes hot springs (to peep). - `Hot Springs I Like`
+- [ ] `eve_saru_f02:11` - く…くまたん… - The stammer is "K..." here but "Ku..." everywhere else (`b03:18`, `c01:17`). - `Ku...[n]Kumatan...`
+- [ ] `eve_magu_a14:0` - またふられたのか - "Dumped" implies he had a girlfriend, but the thread (failed matchmaking date in a12, plea for letters in a13) is about being turned down. - `Shot Down Again?`
+- [ ] `eve_magu_a14:4` - また　ふられましたよ！ - Same problem; keep it matched to the title. - `I got shot down again, okay!`
+- [ ] `eve_furo_a01:16` (same line at `:16` in all 33 scenes of a01-a06, b01-b12, c01-c06, d01-d06, e01-e03) - なるほど～ - Kumatan says "I" here, right before "Kumatan'll keep that in mind"; the style reference wants "Kumatan" or no subject. It is a set phrase, so optional, but change all 33 together. - `Mmm~[n]Ohhh, okay~`
+- [ ] `eve_furo_a06:13` - まだまだ上はありますわよ, she could still go higher - "plenty of room at the top" is an idiom about career openings, so the nudge to improve gets blurred. - `Middling, I dare say. You[n]could still aim much higher.`
+- [ ] `eve_furo_b04:12` - くまたんもクマってことだな, so you are a bear after all - Neko-kun switches from "You're" to "Kumatan's" for the same person, which sounds like Kumatan talking. It also weakens the running "are you really a bear?" gag that pays off in `b04:15`. - `You're pretty strong. Guess[n]ya really are a bear!`
+- [ ] `eve_furo_c03:13` - きらわれてはないみたい, the keeper doesn't seem to dislike you - the scene is about the keeper's feelings, but "anybody" widens it to everyone, and `c03:14` "between y'all" then has no clear partner. - `Well, don't look like[n]your keeper hates you, hon.`
+- [ ] `eve_furo_c06:11` - まだまだいけるで, this show still works - after "'Bout that show you're doin' now...", "You ain't done yet" can be heard as "you still have work to do", the opposite of this top verdict. - `It's still got legs, darlin'![n]Push it for all it's worth!`
+- [ ] `eve_sumo_b24:0` - く～まくまくま, the song Sumomo picked up from Kumatan - The same song is spelled three ways: "Kuuuma-kuma-kuma♪" in `eve_rabi_f02`, "Ku~ma kuma kuma♪" in `eve_tora_d03` and "Kuuuma kuma kuma~" here. The callback works best with one spelling, so `eve_tora_d03` needs the same change. - `Kuuuma-kuma-kuma~`
+- [ ] `eve_sumo_b16:3` - the cow was drawing pattern-like pictures in the grass - "pictures in the grass, like patterns" is clumsy. It is also already plural, which weakens the next line, "And not just one. Looots of them..." - `The cow was drawing[n]a sort of pattern[n]in the grass.`
+- [ ] `eve_sumo_c02:0` - you want to ask about care - "her" has no antecedent, because this line opens the topic. The menu entry says "Caring for Kumatan". - `You want to know[n]about caring for[n]Kumatan, right♪`
+- [ ] `eve_sumo_c05:0` - you want to ask about Kumatan's feelings - The menu entry is "Kumatan's Moods" and the next line says "seven moods", but this line says "feelings". The Japanese uses 気持ち in both the menu entry and this line. - `You want to know[n]about Kumatan's[n]moods, right♪`
+- [ ] `eve_sumo_a10:1` - マジでひまとか？ - This is one of her blunt private remarks, and the English is long and a little formal. - `Seriously, are you[n]that bored?`
+- [ ] `eve_sumo_a24:3` - I may do it again, but... - "I might well do it" is stiff for her, and it slows the run-up to "Forgive me, okay♪". - `I'll probably do it[n]again, but...`
+- [ ] `arm9:02093134` - the microphone Maguro gave her, a treasured keepsake - "A memento from Maguro-san" can sound as if he has died, yet he is alive and sending video letters. - `A keepsake from Maguro-san.[n]This mic is Kumatan's treasure.[n]* Music, difficulty: low`
+- [ ] `arm9:02092994` - harmonica: easy instrument, surprisingly deep - The "* Music, difficulty" note runs on from the sentence. The other trick props, and the Japanese here, give it its own line. - `Easy to pick up, but it has[n]surprising depth.[n]* Music, difficulty: low`
+- [ ] `arm9:020B0360` - すごいかモー - this is the reaction to a perfect Power trick, and "Moo-ybe that's amazing" sounds doubtful just before "You've mastered it perfectly". The style sheet's other device fits better - `I moo-st say, amaaazing~`
+- [ ] `arm9:020AFFF0` - すごいかモー - same line and same problem; the praise should be clear so that Kumatan's slip afterwards lands - `I moo-st say, amaaazing~`
+- [ ] `arm9:020B0710` and the 17 other がんばれよな！ openers in Neko-kun's Music and Power sets (same EN) - "ya hear!" is Tora's folksy register, not a street cat's, and it opens 18 sessions - `Give it yer best, got it?`
+- [ ] `arm9:020B1460` - ぜんぜんダメだな！ - neutral for Neko-kun - `Man, that was no good[n]at all!`
+- [ ] `arm9:020AFC10` - カンペキや！ - neutral for Tora; her other かんぺきや lines have "darlin'" - `Just perfect, hon!`
+- [ ] `arm9:020B251C`, `arm9:020B2534` - 最高やで！くまたん！！ - her や is dropped, while さいこーやで in the Music set has "dang best" - `You're the dang greatest,[n]Kumatan!!`
+- [ ] `arm9:020B1F94` - 先が思いやられるのぅ - his のぅ is dropped, so the second half of the sentence loses the old codger - `I dread what's to come, eh?`
+- [ ] `arm9:020B2114` - ちょうしにのりすぎた？ - Ushi's sweet side has no drawl here, so it sits too close to her flat thug lines - `Did you get carried awaaay?`
+- [ ] `arm9:02095F70` - まだまだいけるぞ～！ - Maguro is cheering at the height of her popularity, but "You've still got it" suggests a faded star - `You can go even further~!`
+- [ ] `arm9:02098380` - すっきりした～ - The neighbouring lines (くまたんのしょうり！, なぐってもよし！, ストレスはっさん) suggest this is satisfaction after punching a toy. The English is the toilet line reused. Right after "Did Kumatan break it...?", it reads as relief that nothing broke. - `That felt good~`
+- [ ] `arm9:0209D568` - かれても　めんどうくま… - "But" answers "Watering it is a pain...", which is three lines earlier. In between come the "only friend" and "okay to eat this?" lines, so "But" has nothing to attach to. - `It'd be a pain[n]if it died, too, kuma...`
+- [ ] `arm9:020A2BD8` - ちゃらっちゃ　ちゃらっちゃちゃ～♪ - This seems to be a retro game jingle that sets up "super retro" and the plumber joke (`arm9:020A40F0`). "Ba-dum ba-dum" sounds like a heartbeat or drum, so the setup is weak. - `Doot-doot, doot![n]Doot-doot, doot~♪`
+- [ ] `arm9:0209F2F0` - はにー…しろっぷ… - Her sleepy English is spelled with an accent elsewhere ("Naisu to... meechoo", "Mahnee... pleez"). Here it is plain English, so the running gag disappears. - `Mnya...[n]Hahnee... shiroppu...`
+- [ ] `arm9:020A1358` - かるちゃー…しょっく… - Same gag, same problem. - `Mnya...[n]Karuchah... shokku...`
+- [ ] `arm9:0209B0E0` - はんぐりい… - Same gag, but "Hungwy" is baby talk, not accented English. - `Mnya...[n]Hahn-guree...`
+- [ ] `arm9:020A580C` - コウジ…すすんでいるのかな？ - This refers back to the Onboro Zoo renovation, the reason she is staying here. "Building work" hides that link. - `Day eight, kuma. Are the[n]renovations coming along?`
+- [ ] `arm9:0209BC08` - くせになりそうクマっ！ - "This could be a habit" is stiff for an excited small child. - `This could get[n]addictive, kuma!`
+- [ ] `arm9:0209B518` - なんてミジメなんだクマ - The English is a question but ends in a period, which flattens the outburst. - `How pathetic is this, kuma!?`
+- [ ] `arm9:020A4498` - けいさんなんかできなくてもいいクマ - Another question that ends in a period. - `Who needs to know[n]how to do math, kuma?`
+- [ ] `arm9:020B4B10` - 飽きてしまったようです - This is the step after "The audience is getting bored", but "seems bored of it" sounds no worse, and "it" refers to nothing. - `The audience has lost interest`
+- [ ] `arm9:020B4D38` - same line in the catch-up report - same problem. - `The audience has lost interest`
+- [ ] `arm9:020B4BA4` - ■■N日間のできごと■■ - "Days Gone By: 3" reads as a plain counter. The other headers in this set ("What Just Happened", "While You Were on a Trip") introduce a list of events. - `■■ Days You Missed: ` (keep the trailing space; `arm9:020B4BAC` stays as it is)
+- [ ] `eve_rabi_i01:8` - よくばらなくてもいいってことだよね ("so I needn't be greedy, right?") - "Doesn't even have to be greedy" loses the link to the two-rabbits proverb in :3. The joke is that there is only one rabbit to chase - `so chasing just the one[n]isn't greedy at all, right!`
+- [ ] `eve_rabi_e03:20` - むふふ♪ (sly chuckle) - "Mufufu" is left in romaji, but the glossary asks for English laughs - `Heh heh heh♪`
+- [ ] `eve_rabi_f04:22` - はっ！？ (startled realisation) - "Gasp!?" reads as a stage direction, not as something Rabitan says - `Oh!?`
+- [ ] `eve_neko_n01:2` - どうして　どうぶつえんに すみついてるの？ - Neko-kun bristles at the word in the next line, but "settle in" is too friendly to object to. It also loses the link to the title "Squatter's Rights". Change together with n01:3 - `Why are you squatting[n]at the zoo?`
+- [ ] `eve_neko_n01:3` - 住み着いてる って… - must quote the same word as n01:2 - `Whaddaya mean,[n]"squatting"...`
+- [ ] `eve_neko_d01:16` - ケッコンを申しこんだ男を - "Of all the men who asked..., she's turned down a whole hundred" suggests she accepted some others. The hearsay (そうだぜ) is also thin, and the gag is that this is only her claim. Change together with d01:17 - `They say a hundred men[n]asked Big Sis to marry 'em,`
+- [ ] `eve_neko_d01:17` - 百人も　ことわったそうだぜ - second half of the same sentence. Kumatan's "A... A hundred!?" still follows - `and she turned down[n]the whole hundred!`
+- [ ] `eve_neko_j02:15` - ぼうそうすると きっとコワイコだ - after "You know, Neko-kun..." the player hears him being addressed, so "must be... when he loses control" doesn't join up across the two bubbles - `you must be really scary[n]when you lose control.`
+- [ ] `eve_neko_e01:7` - じつは… - "Well, actually..." sounds like he is backing out of the story. The Japanese draws her in before the "BOO!!" - `So, the truth is...`
+- [ ] `eve_neko_f04:6` - そうなんだ - "Oh, really." reads as sarcastic disbelief, but she is taking his answer at face value - `Oh, I see.`
+- [ ] `eve_neko_h01:9` - そうなんだ～ - same problem, and it sounds mocking right after he says he was sent packing - `Oh no, really~?`
+- [ ] `eve_neko_l02:17` - お前らのように 小さい小屋じゃね～よ - "you lot" is British, while the rest of his slang is American - `It ain't some tiny shack[n]like you zoo folks got.`
+- [ ] `eve_saru_m05:19` - サルさえよければ それでよいと思っておった - This continues the sentence from m05:18 ("Back then, when I was the boss monkey,"), but the capital "As" makes it read as a new one. - `as long as us monkeys were[n]fine, I thought, that'd do.`
+- [ ] `eve_saru_l05:7` - せ…せかいいちの れ…レディーだよ - Kumatan is spelling out "celeb" letter by letter. The lower-case stammer hides this, so Sarujii's "And the B?" (l05:8) seems to come from nowhere. - `the C... Classiest...[n]L... Lady in the world!`
+- [ ] `eve_saru_a02:19` - はい　これ - She hands the thing over without comment, and it only dawns on Sarujii at "Where did ye... find..." that she knows. "This is yours" gives that away three lines early. - `Here you go.`
+- [ ] `eve_saru_m08:11` - おぬしら…ワシにあこがれてるんじゃよね？ - "You lads" slips out of his "ye", which he uses later in the same bubble and in m06:12 ("Are ye two the only ones?"). - `Now, ye lads...[n]look up to me, don't ye?`
+- [ ] `eve_magu_a22:9` - たとえば　マグロに似たナイスガイに会ったとか - After "how's Sumomo-san?", "Like, that she met..." has no verb to hang on until a22:11, so the joke stumbles on first read. - `Did she mention a hunk[n]who looks like a tuna?`
+- [ ] `eve_magu_a22:10` - ヒトミがステキなナイスガイに会ったとか - Goes with a22:9; a22:11 can stay as it is. - `Or meeting a hunk[n]with dreamy eyes?`
+- [ ] `eve_magu_a15:10` - なぜか　ボクのあとをついて歩くんですよ - The filler "like" sits between "What animals like me" (a15:7) and "a different kind of "like"?" (a15:13) and blurs the pun. - `They follow me around[n]for some reason, ya know.`
+- [ ] `eve_magu_a20:12` - ヨダレをたらすのはなんででしょうか - The filler "like" interrupts the punchline. - `why was she drooling?`
+- [ ] `eve_magu_a20:9` - ぼくのニオイが好きでしてね～ - Present tense, but the rest of the anecdote (a20:10, a20:12) is past. - `Kumatan, like,[n]loved the way I smell~`
+- [ ] `eve_magu_a13:7` - かなしばりにあいました - Two different uses of "like" in one bubble muddle the spooky setup. - `and I couldn't move at all,[n]like I was cursed.`
+- [ ] `eve_magu_a14:12` - 魚だったらモテモテだったろうに？ - He is repeating the director's jab, so his own filler "like" weakens it, and "tons of girls" is flat. - `If I were a fish, the girls[n]would be all over me?`
+- [ ] `eve_magu_a23:6` - 日本ザルはＡ型がないとか - The filler "like" is awkward in a list of facts, and the hearsay とか is lost. - `And Japanese monkeys[n]don't have type A, I hear.`
+- [ ] `eve_magu_a06:13` - ボクがくまたんの係だと - The sentence split over a06:13-14 reads out of order ("When I heard... straight from the director"). - `When the director told me[n]I'd be Kumatan's keeper,`
+- [ ] `eve_magu_a06:14` - 園長さんに言われた時はビックリしましたね - Goes with a06:13. - `I was, like, so surprised.`
+- [ ] `eve_magu_a09:6` - いつもドキドキしてました - "My heart was always pounding" sounds like a crush; he means worry over her escapes. - `so I was always, like,[n]a nervous wreck.`
+- [ ] `eve_magu_a03:7` - というか　笑うな？ - Calls back to 笑うな in a02:15, which is "Don't smile" there, so the link is lost. - `I mean, I shouldn't even[n]smile, let alone laugh?`
+- [ ] `eve_magu_a08:13` - そういうもんですかね～ - "Is that how it works, huh?" is unidiomatic, and the drowsy drawl is gone. - `I guess that's how it goes,[n]huh~`
+- [ ] General note for the polish pass: the filler "like" appears about 40 times in 24 letters, far more than "Uhh" or "yeah, about that". The lines above are where it hurts. If more are trimmed, swap some for "Uhh" or "ya know".
+- [ ] `arm9:020B1154` - ひくいと思うわ～ - This finishes "For someone as good as you are now, Kumatan~", but "I'd call that a bit looow~" doesn't say what is low. - `that was a bit below paaar~`
+- [ ] `arm9:020B2904` - まあ　スゴイわ[n]くまたん… - This is Ushi's reaction to a perfect trick, but it is plainer than her lines for lesser results ("That's amaaazing, Kumatan♪"). - `Oh myyy, that's amaaazing...[n]Kumatan...`
+- [ ] `arm9:020B3B24` - テクニック系はむいてない - "yer" is Sarujii's form; Neko-kun's row has "ya". - `Maybe Technique tricks[n]just ain't your thing?`
+- [ ] `arm9:020AEE78` - うむ… - The style reference gives Sarujii "Aye" for うむ, and "Mm-hmm..." is neutral. - `Aye...`
+- [ ] `arm9:020AFA20` - だめかも… - Nothing in this line marks it as Sarujii's. - `Might be hopeless, eh...`
+- [ ] `arm9:02095FB8` - だれかさんにそっくり… - The lady is privately struck by a likeness. "you-know-who" suggests her listener already knows who, which weakens the mystery set up by "My... she looks like...". - `Like a certain someone...`
+- [ ] `arm9:0209472C` - やっぱりやめた・・・ (she drops the trick on a whim) - "Never mind, then..." sounds like giving in to someone else. It also goes neutral between "How was that?" and "But there's no prop, kuma!" - `Kumatan changed her mind...`
+- [ ] `arm9:020B4BC0` - あなたが出張中のできごと - 出張 is a work trip. "On a Trip" makes it sound as if the keeper was on holiday - `■■ During Your Business Trip ■■`
+- [ ] `arm9:020B6554` - 園長 (voice cast) - "Director: Chao Sasaki" is followed soon after by "Director: Shigatake" (ディレクター, `arm9:020B659C`). The same label covers a character and a staff job, so it reads as two directors - `Zoo Director: Chao Sasaki[n][n]`
+- [ ] `arm9:020B6928` - 作・編曲 for the opening theme - this has "Music & Arrangement", but the same credit for the ending theme (`arm9:020B6964`) has "Music/Arranging". The longer name there needs the short form, so change this one - `Music/Arranging: Kimihiro Abe[n]Mixing: Masaaki Kaneko[n]`
+- [ ] `arm9:020B632C` - マニピュレート - "Manipulation" alone means nothing to an English reader; the credit is for synth and sequencer work - `Synth Programming: Masaaki Kaneko[n][n]`

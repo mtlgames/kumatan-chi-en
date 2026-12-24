@@ -4,147 +4,147 @@
    "id": "eve_saru_e02:0",
    "kind": "title",
    "jp": "セイギのさるじい",
-   "en": "",
+   "en": "Sarujii the Just",
    "box": "title"
   },
   {
    "id": "eve_saru_e02:1",
    "speaker": "kumatan",
    "jp": "さるじぃは[n]いつも　ヒマそうだね～",
-   "en": "",
+   "en": "You always look like you've[n]got nothing to do, Sarujii~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:2",
    "speaker": "saruji",
    "jp": "いやいや[n]そうでもないぞい",
-   "en": "",
+   "en": "Nay, nay.[n]That's not so, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:3",
    "speaker": "kumatan",
    "jp": "そうなの？",
-   "en": "",
+   "en": "It isn't?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:4",
    "speaker": "saruji",
    "jp": "うむ！",
-   "en": "",
+   "en": "Aye!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:5",
    "speaker": "saruji",
    "jp": "ひび[n]動物園の平和を守っておるぞぃ",
-   "en": "",
+   "en": "Day in, day out, I guard[n]the peace of this zoo.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:6",
    "speaker": "kumatan",
    "jp": "あさは　どうしているの？",
-   "en": "",
+   "en": "What do you do[n]in the morning?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:7",
    "speaker": "saruji",
    "jp": "ウシさんの[n]ふきんにあやしいヤツがいないか",
-   "en": "",
+   "en": "I check there's no shady[n]types around Ushi-san.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:8",
    "speaker": "saruji",
    "jp": "みまわりじゃ！",
-   "en": "",
+   "en": "I'm on patrol!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:9",
    "speaker": "kumatan",
    "jp": "ひるは？",
-   "en": "",
+   "en": "And at noon?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:10",
    "speaker": "saruji",
    "jp": "すももさんの[n]ふきんにあやしいヤツがいないか",
-   "en": "",
+   "en": "I check there's no shady[n]types around Sumomo-san.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:11",
    "speaker": "saruji",
    "jp": "みまわりじゃ！",
-   "en": "",
+   "en": "I'm on patrol!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:12",
    "speaker": "kumatan",
    "jp": "ゆうがたは？",
-   "en": "",
+   "en": "And in the evening?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:13",
    "speaker": "saruji",
    "jp": "ウシさんの[n]ふきんにあやしいヤツがいないか",
-   "en": "",
+   "en": "I check there's no shady[n]types around Ushi-san.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:14",
    "speaker": "saruji",
    "jp": "みまわりじゃ！",
-   "en": "",
+   "en": "I'm on patrol!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:15",
    "speaker": "kumatan",
    "jp": "よるは…",
-   "en": "",
+   "en": "And at night...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:16",
    "speaker": "saruji",
    "jp": "すももさんの[n]ふきんにあやしいヤツがいないか",
-   "en": "",
+   "en": "I check there's no shady[n]types around Sumomo-san.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:17",
    "speaker": "saruji",
    "jp": "みまわりじゃ！",
-   "en": "",
+   "en": "I'm on patrol!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:18",
    "speaker": "kumatan",
    "jp": "みまわるばしょ…[n]かたよってない？",
-   "en": "",
+   "en": "Aren't your patrols...[n]kinda lopsided?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:19",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_e02:20",
    "speaker": "saruji",
    "jp": "どこがじゃ？",
-   "en": "",
+   "en": "How d'ye mean, eh?",
    "box": "bubble"
   }
  ]

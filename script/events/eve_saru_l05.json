@@ -4,133 +4,133 @@
    "id": "eve_saru_l05:0",
    "kind": "title",
    "jp": "セレブ道をゆく",
-   "en": "",
+   "en": "The Way of the Celeb",
    "box": "title"
   },
   {
    "id": "eve_saru_l05:1",
    "speaker": "saruji",
    "jp": "くまたんや…",
-   "en": "",
+   "en": "Kumatan, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:2",
    "speaker": "saruji",
    "jp": "そろそろ　らびたんゴッコは[n]やめたらどうじゃ？",
-   "en": "",
+   "en": "Isn't it time ye stopped[n]playin' Rabitan, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:3",
    "speaker": "kumatan",
    "jp": "らびたんゴッコ　じゃないよ！",
-   "en": "",
+   "en": "Kumatan's not playing[n]Rabitan!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:4",
    "speaker": "kumatan",
    "jp": "セレブだよ！",
-   "en": "",
+   "en": "Kumatan's a celeb!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:5",
    "speaker": "saruji",
    "jp": "セレブって　なんじゃ？",
-   "en": "",
+   "en": "And what's a celeb, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:6",
    "speaker": "kumatan",
    "jp": "セレブっていったら…",
-   "en": "",
+   "en": "Well, a celeb is...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:7",
    "speaker": "kumatan",
    "jp": "せ…せかいいちの[n]れ…レディーだよ！",
-   "en": "",
+   "en": "the c-classiest...[n]l-lady in the world!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:8",
    "speaker": "saruji",
    "jp": "ブは？",
-   "en": "",
+   "en": "And the B?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:9",
    "speaker": "kumatan",
    "jp": "ブ…",
-   "en": "",
+   "en": "B...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:10",
    "speaker": "kumatan",
    "jp": "ブ　ブ…",
-   "en": "",
+   "en": "B, b...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:11",
    "speaker": "kumatan",
    "jp": "ブラボー！",
-   "en": "",
+   "en": "Bravo!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:12",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:13",
    "speaker": "kumatan",
    "jp": "まちがってない",
-   "en": "",
+   "en": "That's not wrong.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:14",
    "speaker": "kumatan",
    "jp": "まちがってないよ！",
-   "en": "",
+   "en": "It's not wrong!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:15",
    "speaker": "saruji",
    "jp": "そうじゃな…",
-   "en": "",
+   "en": "Aye, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:16",
    "speaker": "saruji",
    "jp": "くまたんは[n]まちがっておらんよ～",
-   "en": "",
+   "en": "Ye're not wrong at all,[n]Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:17",
    "speaker": "kumatan",
    "jp": "うわ～ん！",
-   "en": "",
+   "en": "Waaah!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_l05:18",
    "speaker": "kumatan",
    "jp": "さるじぃに[n]どうじょうされてる～！",
-   "en": "",
+   "en": "Sarujii feels sorry[n]for Kumatan~!",
    "box": "bubble"
   }
  ]

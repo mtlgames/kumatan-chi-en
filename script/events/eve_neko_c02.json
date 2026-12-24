@@ -4,112 +4,112 @@
    "id": "eve_neko_c02:0",
    "kind": "title",
    "jp": "絶賛やさぐれ中",
-   "en": "",
+   "en": "In a Major Sulk",
    "box": "title"
   },
   {
    "id": "eve_neko_c02:1",
    "speaker": "kumatan",
    "jp": "なんか　キゲンがわるいー",
-   "en": "",
+   "en": "Kumatan's in a bad mood...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:2",
    "speaker": "nekokun",
    "jp": "つーか[n]そんな目でおれを見るなよ",
-   "en": "",
+   "en": "Hey, don't look at me[n]with those eyes.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:3",
    "speaker": "kumatan",
    "jp": "うー　みているとハラがたつー",
-   "en": "",
+   "en": "Ugh, just seeing you[n]makes Kumatan mad~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:4",
    "speaker": "nekokun",
    "jp": "ひでえ！！",
-   "en": "",
+   "en": "That's harsh!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:5",
    "speaker": "nekokun",
    "jp": "おれがナニしたよ…",
-   "en": "",
+   "en": "What'd I ever do...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:6",
    "speaker": "kumatan",
    "jp": "ナニもしていないことに[n]ハラがたつよ！",
-   "en": "",
+   "en": "You didn't do anything![n]That's why Kumatan's mad!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:7",
    "speaker": "nekokun",
    "jp": "うおっ　もしかして　あの日か？",
-   "en": "",
+   "en": "Whoa! Could it be...[n]that time?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:8",
    "speaker": "kumatan",
    "jp": "あのひ？",
-   "en": "",
+   "en": "That time?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:9",
    "speaker": "kumatan",
    "jp": "あのひってなに？",
-   "en": "",
+   "en": "What time is \"that time\"?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:10",
    "speaker": "nekokun",
    "jp": "う　それは言い辛いな…",
-   "en": "",
+   "en": "Urk, that's kinda[n]hard to say...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:11",
    "speaker": "kumatan",
    "jp": "ねこくんが[n]わけのわからないこというから",
-   "en": "",
+   "en": "Neko-kun keeps on[n]talking nonsense,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:12",
    "speaker": "kumatan",
    "jp": "よけいに　ハラがたってきたよ…",
-   "en": "",
+   "en": "so now Kumatan's[n]even madder...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:13",
    "speaker": "nekokun",
    "jp": "オレのせいかよ！",
-   "en": "",
+   "en": "So it's my fault!?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:14",
    "speaker": "kumatan",
    "jp": "もう　かえるクマ！",
-   "en": "",
+   "en": "Going home now, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c02:15",
    "speaker": "nekokun",
    "jp": "りふじんだぜ～",
-   "en": "",
+   "en": "That ain't fair~",
    "box": "bubble"
   }
  ]

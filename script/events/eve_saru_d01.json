@@ -4,91 +4,91 @@
    "id": "eve_saru_d01:0",
    "kind": "title",
    "jp": "それはいわないで",
-   "en": "",
+   "en": "Please Don't Say It",
    "box": "title"
   },
   {
    "id": "eve_saru_d01:1",
    "speaker": "kumatan",
    "jp": "フンフンッ[n]がんばるぞ～！",
-   "en": "",
+   "en": "Hup, hup![n]Gonna work hard~!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:2",
    "speaker": "saruji",
    "jp": "くまたんよ[n]やる気マンマンじゃな",
-   "en": "",
+   "en": "Rarin' to go, are ye,[n]Kumatan, lass?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:3",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": "",
+   "en": "Yeah!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:4",
    "speaker": "kumatan",
    "jp": "くまたん　きいたの",
-   "en": "",
+   "en": "Kumatan heard something.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:5",
    "speaker": "saruji",
    "jp": "ほほう",
-   "en": "",
+   "en": "Oho?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:6",
    "speaker": "kumatan",
    "jp": "はたらかないサルは[n]くったらマズイ！",
-   "en": "",
+   "en": "\"A monkey that won't work[n]tastes bad if you eat it!\"",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:7",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:8",
    "speaker": "saruji",
    "jp": "なんじゃそれ？",
-   "en": "",
+   "en": "What in blazes is that?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:9",
    "speaker": "kumatan",
    "jp": "さるじぃ　みたいになっちゃ[n]おしまいってことかな？",
-   "en": "",
+   "en": "Maybe it means you're done[n]if you end up like Sarujii?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:10",
    "speaker": "saruji",
    "jp": "くう～[n]ココロがいたいぞよ！",
-   "en": "",
+   "en": "Guhh...[n]Right in the heart, lass!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:11",
    "speaker": "saruji",
    "jp": "というかの…",
-   "en": "",
+   "en": "And anyhow...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_d01:12",
    "speaker": "saruji",
    "jp": "はたらかザルもの[n]くうべからずぢゃ！！",
-   "en": "",
+   "en": "It's \"Them that monkey[n]about don't get to eat\"!!",
    "box": "bubble"
   }
  ]

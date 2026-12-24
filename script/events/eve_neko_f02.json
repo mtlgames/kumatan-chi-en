@@ -4,7 +4,7 @@
    "id": "eve_neko_f02:0",
    "kind": "title",
    "jp": "おねえさんはどこ？",
-   "en": "",
+   "en": "Where's Big Sis?",
    "box": "title"
   },
   {
@@ -12,14 +12,14 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "お…降りれないにゃ～[n]こわいにゃ～",
-   "en": "",
+   "en": "I c-can't get down, nya~[n]I'm scared, nya~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:2",
    "speaker": "kumatan",
    "jp": "なにやってるの？ねこくん",
-   "en": "",
+   "en": "What are you doing,[n]Neko-kun?",
    "box": "bubble"
   },
   {
@@ -27,14 +27,14 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "木のぼりしたら[n]おりれなくなったんだよ～",
-   "en": "",
+   "en": "I climbed this tree, and[n]now I can't get down~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:4",
    "speaker": "kumatan",
    "jp": "ぷっ　ダサいなぁねこくんは",
-   "en": "",
+   "en": "Pfft. That's so lame,[n]Neko-kun.",
    "box": "bubble"
   },
   {
@@ -42,7 +42,7 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "なんとでも言え！",
-   "en": "",
+   "en": "Say what ya like!",
    "box": "bubble"
   },
   {
@@ -50,49 +50,49 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "はしごでも何でもいいから[n]助けれくれよ～",
-   "en": "",
+   "en": "Get a ladder or whatever,[n]just help me~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:7",
    "speaker": "kumatan",
    "jp": "うーんどうしようかな…",
-   "en": "",
+   "en": "Hmm, what to do...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:8",
    "speaker": "kumatan",
    "jp": "あっ！　ビキニすがたの[n]とらのおねえさんだ！",
-   "en": "",
+   "en": "Oh! It's Big Sis Tora[n]in a bikini!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:9",
    "speaker": "nekokun",
    "jp": "おねえさん！！",
-   "en": "",
+   "en": "Big Sis!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:10",
    "speaker": "nekokun",
    "jp": "えっ！？どこどこ！？",
-   "en": "",
+   "en": "Huh!? Where, where!?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f02:12",
    "speaker": "nekokun",
    "jp": "どこ～っ！！",
-   "en": "",
+   "en": "Wheeere~!!",
    "box": "bubble"
   }
  ]

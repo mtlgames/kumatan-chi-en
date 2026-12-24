@@ -4,196 +4,196 @@
    "id": "eve_ushi_i02:0",
    "kind": "title",
    "jp": "見られてる？",
-   "en": "",
+   "en": "Being Watched?",
    "box": "title"
   },
   {
    "id": "eve_ushi_i02:1",
    "speaker": "ushi",
    "jp": "う～ん…",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:2",
    "speaker": "ushi",
    "jp": "こまったわ～",
-   "en": "",
+   "en": "Oh, what to do~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:3",
    "speaker": "kumatan",
    "jp": "あれ　おねえさんどうしたの？",
-   "en": "",
+   "en": "Huh? What's wrong,[n]Big Sis?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:4",
    "speaker": "ushi",
    "jp": "それがね～　",
-   "en": "",
+   "en": "Well, you see~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:5",
    "speaker": "ushi",
    "jp": "さいきん　だれかに[n]見られているような気がするの～",
-   "en": "",
+   "en": "Lately I feel as if[n]someone's watching me~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:6",
    "speaker": "kumatan",
    "jp": "こい…",
-   "en": "",
+   "en": "Love...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:7",
    "speaker": "kumatan",
    "jp": "こいっすか！？",
-   "en": "",
+   "en": "Is it love!?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:8",
    "speaker": "ushi",
    "jp": "どちらかというと",
-   "en": "",
+   "en": "If anything,",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:9",
    "speaker": "ushi",
    "jp": "じとーって感じかしら～",
-   "en": "",
+   "en": "it's more of[n]a clammy stare~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:10",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:11",
    "speaker": "kumatan",
    "jp": "それはイヤくま…",
-   "en": "",
+   "en": "That's nasty, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:12",
    "speaker": "ushi",
    "jp": "めぼしはついてるんだけど～",
-   "en": "",
+   "en": "I do have an idea[n]who it is~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:13",
    "speaker": "kumatan",
    "jp": "だれくま？",
-   "en": "",
+   "en": "Who, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:14",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:15",
    "speaker": "ushi",
    "jp": "言っていいのかしら～",
-   "en": "",
+   "en": "I wonder if[n]I should say~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:16",
    "speaker": "kumatan",
    "jp": "ダレにもいわないよ",
-   "en": "",
+   "en": "Kumatan won't tell anyone.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:17",
    "speaker": "ushi",
    "jp": "う～んとね…",
-   "en": "",
+   "en": "Wellll...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:18",
    "speaker": "ushi",
    "jp": "さるじぃなの～",
-   "en": "",
+   "en": "It's Sarujii~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:19",
    "speaker": "kumatan",
    "jp": "ああー　なるほど",
-   "en": "",
+   "en": "Ohhh, that figures.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:20",
    "speaker": "ushi",
    "jp": "？？？？",
-   "en": "",
+   "en": "????",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:21",
    "speaker": "kumatan",
    "jp": "さるじぃ…[n]おねえさんを　すきそうだもん",
-   "en": "",
+   "en": "Sarujii does seem[n]to like you, Big Sis...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:22",
    "speaker": "ushi",
    "jp": "まぁ…",
-   "en": "",
+   "en": "Oh my...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:23",
    "speaker": "ushi",
    "jp": "こまったわ～",
-   "en": "",
+   "en": "That is a problem~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:24",
    "speaker": "kumatan",
    "jp": "そうだよね…",
-   "en": "",
+   "en": "Yeah, it must be...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:25",
    "speaker": "ushi",
    "jp": "年齢に差がありすぎるかモー",
-   "en": "",
+   "en": "The age gap is[n]moo-ch too big~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:26",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i02:27",
    "speaker": "kumatan",
    "jp": "もんだいは　ソコですか？",
-   "en": "",
+   "en": "THAT'S the problem?",
    "box": "bubble"
   }
  ]

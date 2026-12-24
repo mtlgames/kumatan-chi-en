@@ -4,98 +4,98 @@
    "id": "eve_magu_a12:0",
    "kind": "title",
    "jp": "こうふんしました",
-   "en": "",
+   "en": "I Got Carried Away",
    "box": "title"
   },
   {
    "id": "eve_magu_a12:1",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": "",
+   "en": "It's Maguro.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:2",
    "speaker": "maguro",
    "jp": "いや～前回はすみません",
-   "en": "",
+   "en": "Maaan, sorry about last time.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:3",
    "speaker": "maguro",
    "jp": "つい[n]こうふんしてしまいました…",
-   "en": "",
+   "en": "I, like, kinda[n]got carried away...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:4",
    "speaker": "maguro",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:5",
    "speaker": "maguro",
    "jp": "この前　お見合いしただろって？",
-   "en": "",
+   "en": "Didn't I go on a matchmaking[n]date the other day?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:6",
    "speaker": "maguro",
    "jp": "ギョギョッ！[n]なんで知ってるんですか！？",
-   "en": "",
+   "en": "Glub!?[n]How do you know about that!?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:7",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:8",
    "speaker": "maguro",
    "jp": "ここは出会いがないですからね",
-   "en": "",
+   "en": "I never meet anybody here,[n]ya know.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:9",
    "speaker": "maguro",
    "jp": "動物好きな[n]女の子がやってくるじゃない？",
-   "en": "",
+   "en": "Don't girls who love animals[n]come here?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:10",
    "speaker": "maguro",
    "jp": "いても　カップルばかりですよ…",
-   "en": "",
+   "en": "Even if they do,[n]it's, like, all couples...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:11",
    "speaker": "maguro",
    "jp": "お見合い[n]どうだったって？",
-   "en": "",
+   "en": "How did the date go?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:12",
    "speaker": "maguro",
    "jp": "そんなの[n]さいごまで言わす気ですか！？",
-   "en": "",
+   "en": "You're gonna make me[n]spell it out!?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a12:13",
    "speaker": "maguro",
    "jp": "きょうは　これで終わりです！！",
-   "en": "",
+   "en": "That's it for today!!",
    "box": "bubble"
   }
  ]

@@ -4,105 +4,105 @@
    "id": "eve_neko_m02:0",
    "kind": "title",
    "jp": "だめかもしれん・・・",
-   "en": "",
+   "en": "Maybe Hopeless...",
    "box": "title"
   },
   {
    "id": "eve_neko_m02:1",
    "speaker": "kumatan",
    "jp": "すごくひまだな～",
-   "en": "",
+   "en": "Kumatan's so bored~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:2",
    "speaker": "nekokun",
    "jp": "ひまだったら[n]芸のレンシュウしろよ",
-   "en": "",
+   "en": "If you're bored,[n]go practice your tricks.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:3",
    "speaker": "kumatan",
    "jp": "ええー[n]めんどくさ～い",
-   "en": "",
+   "en": "Ehhh,[n]what a pain~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:4",
    "speaker": "nekokun",
    "jp": "お前さぁ…",
-   "en": "",
+   "en": "Listen, you...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:5",
    "speaker": "nekokun",
    "jp": "ちょっとだらけすぎてねぇ？",
-   "en": "",
+   "en": "Ain't ya gettin'[n]a little too lazy?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:6",
    "speaker": "kumatan",
    "jp": "んー",
-   "en": "",
+   "en": "Hmm.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:7",
    "speaker": "kumatan",
    "jp": "そうなのかな…",
-   "en": "",
+   "en": "Maybe so...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:8",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:9",
    "speaker": "nekokun",
    "jp": "ん…？",
-   "en": "",
+   "en": "Hm...?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:10",
    "speaker": "kumatan",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:11",
    "speaker": "nekokun",
    "jp": "かんがえてみたら",
-   "en": "",
+   "en": "Come to think of it,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:12",
    "speaker": "nekokun",
    "jp": "おれさまが　な～んで",
-   "en": "",
+   "en": "why the heck[n]should yours truly",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:13",
    "speaker": "nekokun",
    "jp": "くまたんの[n]心配しないといけないのかと…",
-   "en": "",
+   "en": "have to worry[n]about Kumatan...?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_m02:14",
    "speaker": "kumatan",
    "jp": "ねこたん…[n]つめたい！！",
-   "en": "",
+   "en": "Neko-tan...[n]You're so cold!!",
    "box": "bubble"
   }
  ]

@@ -4,105 +4,105 @@
    "id": "eve_saru_i02:0",
    "kind": "title",
    "jp": "さるもきからおちる",
-   "en": "",
+   "en": "Even Monkeys Fall",
    "box": "title"
   },
   {
    "id": "eve_saru_i02:1",
    "speaker": "kumatan",
    "jp": "ねえねえ　さるじぃ",
-   "en": "",
+   "en": "Hey, hey, Sarujii!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:2",
    "speaker": "saruji",
    "jp": "なんじゃ？",
-   "en": "",
+   "en": "What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:3",
    "speaker": "kumatan",
    "jp": "サルもきから[n]おちるっていうけど",
-   "en": "",
+   "en": "They say even monkeys[n]fall from trees.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:4",
    "speaker": "kumatan",
    "jp": "ホント？",
-   "en": "",
+   "en": "Is that true?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:5",
    "speaker": "saruji",
    "jp": "ワシほどのジュクレン者となれば[n]そういまいが…",
-   "en": "",
+   "en": "Not many as skilled as me[n]ever would, mind ye...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:6",
    "speaker": "saruji",
    "jp": "マレにはおるぞい",
-   "en": "",
+   "en": "but it does happen,[n]once in a blue moon.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:7",
    "speaker": "kumatan",
    "jp": "へぇ～",
-   "en": "",
+   "en": "Wooow~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:8",
    "speaker": "saruji",
    "jp": "それに[n]それはことわざじゃ",
-   "en": "",
+   "en": "And besides,[n]that's a proverb, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:9",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:10",
    "speaker": "saruji",
    "jp": "つまり[n]調子にのっていると…",
-   "en": "",
+   "en": "It means that if ye get[n]too full of yerself...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:11",
    "speaker": "saruji",
    "jp": "得意なことでも[n]失敗するということじゃ",
-   "en": "",
+   "en": "ye'll fail even at what[n]ye're good at, I tell ye.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:12",
    "speaker": "kumatan",
    "jp": "なるほど！[n]このことわざは…",
-   "en": "",
+   "en": "Kumatan gets it![n]So this proverb...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:13",
    "speaker": "kumatan",
    "jp": "さるじぃを[n]あらわしてるんだね！",
-   "en": "",
+   "en": "is all about Sarujii!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i02:14",
    "speaker": "saruji",
    "jp": "おぬしは　ワシに[n]ケンカを売っておるのじゃな？",
-   "en": "",
+   "en": "Are ye tryin' to pick[n]a fight with me, lass?",
    "box": "bubble"
   }
  ]

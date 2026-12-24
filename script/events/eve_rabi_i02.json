@@ -4,168 +4,168 @@
    "id": "eve_rabi_i02:0",
    "kind": "title",
    "jp": "非売品です",
-   "en": "",
+   "en": "Not for Sale",
    "box": "title"
   },
   {
    "id": "eve_rabi_i02:1",
    "speaker": "kumatan",
    "jp": "らびたんは　どこで[n]ニンギョウをかってくるの？",
-   "en": "",
+   "en": "Rabitan, where do you[n]buy your dolls?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:2",
    "speaker": "rabitan",
    "jp": "買ってくる…というより[n]プレゼントも多いですし",
-   "en": "",
+   "en": "Buy them? Why, a good many[n]of them were presents,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:3",
    "speaker": "rabitan",
    "jp": "いちがいには言えませんわ",
-   "en": "",
+   "en": "so there is no simple answer.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:4",
    "speaker": "kumatan",
    "jp": "そうなんだ～",
-   "en": "",
+   "en": "Oh, okay~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:5",
    "speaker": "rabitan",
    "jp": "なにか気になる[n]お人形がありますの？",
-   "en": "",
+   "en": "Is there a doll that[n]has caught your eye?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:6",
    "speaker": "kumatan",
    "jp": "んーん",
-   "en": "",
+   "en": "Nuh-uh.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:7",
    "speaker": "kumatan",
    "jp": "どうぶつえんのおみせで[n]オニンギョウは",
-   "en": "",
+   "en": "Kumatan heard the zoo shop[n]doesn't sell any dolls,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:8",
    "speaker": "kumatan",
    "jp": "うってないってきいたから[n]きになったクマ～",
-   "en": "",
+   "en": "so she got curious, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:9",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": "",
+   "en": "Let me see~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:10",
    "speaker": "rabitan",
    "jp": "わたくしの飼育員さんは[n]フィギュア集めがシュミですし",
-   "en": "",
+   "en": "My keeper collects[n]figurines as a hobby,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:11",
    "speaker": "rabitan",
    "jp": "そういうところで[n]買ってくるかもですわ",
-   "en": "",
+   "en": "so perhaps they come from[n]the shops for those.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:12",
    "speaker": "kumatan",
    "jp": "へぇー",
-   "en": "",
+   "en": "Ohhh.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:13",
    "speaker": "kumatan",
    "jp": "うらやましいな～",
-   "en": "",
+   "en": "Kumatan's jealous~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:14",
    "speaker": "rabitan",
    "jp": "ほしいですの？",
-   "en": "",
+   "en": "Would you like one?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:15",
    "speaker": "kumatan",
    "jp": "くれるのー！",
-   "en": "",
+   "en": "Kumatan can have one!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:16",
    "speaker": "rabitan",
    "jp": "そうですわねー",
-   "en": "",
+   "en": "Let me see...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:17",
    "speaker": "rabitan",
    "jp": "あれがいいかも！",
-   "en": "",
+   "en": "That one might do nicely!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:18",
    "speaker": "kumatan",
    "jp": "わくわく…",
-   "en": "",
+   "en": "So excited...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:19",
    "speaker": "rabitan",
    "jp": "呪いのミニモッコス人形[n]なんていかがかしら？",
-   "en": "",
+   "en": "How about a cursed[n]mini Mokkos doll?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:20",
    "speaker": "kumatan",
    "jp": "ノロイ？",
-   "en": "",
+   "en": "Cursed?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:21",
    "speaker": "rabitan",
    "jp": "持っているだけで[n]人気度をさげてくれるという",
-   "en": "",
+   "en": "You need only own it[n]to become less popular.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:22",
    "speaker": "rabitan",
    "jp": "ベンリなお人形ですわ～",
-   "en": "",
+   "en": "Such a handy little doll~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i02:23",
    "speaker": "kumatan",
    "jp": "いやがらせだー！！",
-   "en": "",
+   "en": "That's just mean!!",
    "box": "bubble"
   }
  ]

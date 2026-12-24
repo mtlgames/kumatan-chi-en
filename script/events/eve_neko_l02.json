@@ -4,154 +4,154 @@
    "id": "eve_neko_l02:0",
    "kind": "title",
    "jp": "クマ公はクマ公だな",
-   "en": "",
+   "en": "Always a Bear Cub",
    "box": "title"
   },
   {
    "id": "eve_neko_l02:1",
    "speaker": "kumatan",
    "jp": "あら　ねこくん",
-   "en": "",
+   "en": "Oh my, Neko-kun.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:2",
    "speaker": "nekokun",
    "jp": "おー　セレブのクマ公だ",
-   "en": "",
+   "en": "Ohh, it's the celeb bear cub.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:3",
    "speaker": "kumatan",
    "jp": "なんか",
-   "en": "",
+   "en": "Are you, like...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:4",
    "speaker": "kumatan",
    "jp": "ばかにしてない…",
-   "en": "",
+   "en": "making fun of Kumatan...?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:5",
    "speaker": "nekokun",
    "jp": "へへっ！",
-   "en": "",
+   "en": "Heheh!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:6",
    "speaker": "kumatan",
    "jp": "ねこくんは[n]くまたんのことキライなの？",
-   "en": "",
+   "en": "Do you hate Kumatan,[n]Neko-kun?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:7",
    "speaker": "nekokun",
    "jp": "そうだな～",
-   "en": "",
+   "en": "Lemme see~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:8",
    "speaker": "nekokun",
    "jp": "今のお前は[n]なんか鼻につくかな？",
-   "en": "",
+   "en": "The way ya are now[n]kinda bugs me, I guess.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:9",
    "speaker": "kumatan",
    "jp": "くまたんに[n]シットしているとか？",
-   "en": "",
+   "en": "Maybe you're jealous[n]of Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:10",
    "speaker": "nekokun",
    "jp": "するかよ！",
-   "en": "",
+   "en": "As if!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:11",
    "speaker": "kumatan",
    "jp": "なんでしないの？",
-   "en": "",
+   "en": "Why not?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:12",
    "speaker": "kumatan",
    "jp": "くまたんは　ねこくんよりも[n]めぐまれてるのに…",
-   "en": "",
+   "en": "Kumatan's much better[n]off than Neko-kun...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:13",
    "speaker": "nekokun",
    "jp": "だ～れがきめたよ　そんなこと",
-   "en": "",
+   "en": "Sez who, huh~?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:14",
    "speaker": "kumatan",
    "jp": "でも　おうちとか…",
-   "en": "",
+   "en": "But Kumatan has a house...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:15",
    "speaker": "nekokun",
    "jp": "ば～か！",
-   "en": "",
+   "en": "Duuummy!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:16",
    "speaker": "nekokun",
    "jp": "おれの住みかはチキュウってんだ",
-   "en": "",
+   "en": "My home's called Earth.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:17",
    "speaker": "nekokun",
    "jp": "お前らのように[n]小さい小屋じゃね～よ",
-   "en": "",
+   "en": "It ain't some tiny shack[n]like the ones you lot got.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:18",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:19",
    "speaker": "kumatan",
    "jp": "くまー",
-   "en": "",
+   "en": "Kumaaa.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:20",
    "speaker": "kumatan",
    "jp": "なんか　ソウダイだね～",
-   "en": "",
+   "en": "That's kind of epic~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_l02:21",
    "speaker": "nekokun",
    "jp": "おーよ！",
-   "en": "",
+   "en": "You bet it is!",
    "box": "bubble"
   }
  ]

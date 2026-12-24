@@ -4,147 +4,147 @@
    "id": "eve_neko_e02:0",
    "kind": "title",
    "jp": "らびたんの人形",
-   "en": "",
+   "en": "Rabitan's Dolls",
    "box": "title"
   },
   {
    "id": "eve_neko_e02:1",
    "speaker": "nekokun",
    "jp": "よう　くまたん",
-   "en": "",
+   "en": "Yo, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:2",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:3",
    "speaker": "nekokun",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:4",
    "speaker": "nekokun",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's up?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:5",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:6",
    "speaker": "nekokun",
    "jp": "あ　そうか",
-   "en": "",
+   "en": "Oh, right.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:7",
    "speaker": "nekokun",
    "jp": "こないだは[n]おどろかせて　わるかったな",
-   "en": "",
+   "en": "Sorry I spooked ya[n]the other day.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:8",
    "speaker": "kumatan",
    "jp": "ねこくんなんて[n]もうしらないよ！",
-   "en": "",
+   "en": "Kumatan's not talking[n]to Neko-kun anymore!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:9",
    "speaker": "nekokun",
    "jp": "にゃはは…",
-   "en": "",
+   "en": "Nyahaha...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:10",
    "speaker": "nekokun",
    "jp": "じゃあ　おわびに",
-   "en": "",
+   "en": "Then to make it up to ya,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:11",
    "speaker": "nekokun",
    "jp": "とっておきの情報を[n]聞かせてやるよ",
-   "en": "",
+   "en": "I'll let ya in on[n]some prime info.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:12",
    "speaker": "kumatan",
    "jp": "つぎ　やったら[n]ゼッコウだかんね！",
-   "en": "",
+   "en": "Do it again, and[n]we're not friends anymore!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:13",
    "speaker": "nekokun",
    "jp": "らびたんの持ってる[n]人形の中には…",
-   "en": "",
+   "en": "Some of those dolls[n]Rabitan's got...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:14",
    "speaker": "nekokun",
    "jp": "ふしぎな力をもったモノも[n]あるらしい",
-   "en": "",
+   "en": "have mysterious powers,[n]or so they say.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:15",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:16",
    "speaker": "kumatan",
    "jp": "なにそれ？",
-   "en": "",
+   "en": "What's that about?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:17",
    "speaker": "nekokun",
    "jp": "よくわからないけど",
-   "en": "",
+   "en": "I don't really get it, but",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:18",
    "speaker": "nekokun",
    "jp": "神がやどるとかなんとか…",
-   "en": "",
+   "en": "there's a god livin'[n]in 'em or somethin'...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:19",
    "speaker": "kumatan",
    "jp": "うはぁ…",
-   "en": "",
+   "en": "Whoaaa...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_e02:20",
    "speaker": "kumatan",
    "jp": "オカルトだねぇ",
-   "en": "",
+   "en": "How very occult.",
    "box": "bubble"
   }
  ]

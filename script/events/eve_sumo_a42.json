@@ -4,21 +4,21 @@
    "id": "eve_sumo_a42:0",
    "speaker": "sumomo",
    "jp": "さいきんよく",
-   "en": "",
+   "en": "Lately, my things...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a42:1",
    "speaker": "sumomo",
    "jp": "身の回りのものが[n]なくなるの",
-   "en": "",
+   "en": "...keep going[n]missing.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a42:2",
    "speaker": "sumomo",
    "jp": "どうしてかなあ",
-   "en": "",
+   "en": "I wonder why.",
    "box": "shop"
   }
  ]

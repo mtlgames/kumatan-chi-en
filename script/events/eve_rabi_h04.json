@@ -4,133 +4,133 @@
    "id": "eve_rabi_h04:0",
    "kind": "title",
    "jp": "くまのプライド",
-   "en": "",
+   "en": "A Bear's Pride",
    "box": "title"
   },
   {
    "id": "eve_rabi_h04:1",
    "speaker": "kumatan",
    "jp": "ぷんぷん！",
-   "en": "",
+   "en": "Hmph, hmph!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:2",
    "speaker": "rabitan",
    "jp": "ど　どうしたんですの？",
-   "en": "",
+   "en": "Wh-whatever is the matter?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:3",
    "speaker": "kumatan",
    "jp": "さっき　おきゃくに[n]シツレイなことを　いわれた！",
-   "en": "",
+   "en": "A visitor just said[n]something really rude!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:4",
    "speaker": "rabitan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:5",
    "speaker": "kumatan",
    "jp": "パンダがいれば[n]クマいらないじゃんとか",
-   "en": "",
+   "en": "Like, \"Who needs bears[n]when you've got pandas?\"",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:6",
    "speaker": "rabitan",
    "jp": "あらあら",
-   "en": "",
+   "en": "Oh dear, oh dear.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:7",
    "speaker": "kumatan",
    "jp": "さべつだ～",
-   "en": "",
+   "en": "That's discrimination~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:8",
    "speaker": "rabitan",
    "jp": "くまたん",
-   "en": "",
+   "en": "Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:9",
    "speaker": "rabitan",
    "jp": "パンダにはパンダの…",
-   "en": "",
+   "en": "Pandas have[n]their good points...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:10",
    "speaker": "rabitan",
    "jp": "クマにはクマの[n]いいところがありますわ",
-   "en": "",
+   "en": "and bears have[n]theirs as well.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:12",
    "speaker": "rabitan",
    "jp": "それを　のばしていけば[n]よろしいじゃないですの？",
-   "en": "",
+   "en": "Why not simply make[n]the most of yours?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:13",
    "speaker": "kumatan",
    "jp": "らびたん～",
-   "en": "",
+   "en": "Rabitan~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:14",
    "speaker": "rabitan",
    "jp": "くまたん…",
-   "en": "",
+   "en": "Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:15",
    "speaker": "kumatan",
    "jp": "クマはパンダより[n]どこがすぐれてるとおもう？",
-   "en": "",
+   "en": "So what do bears do[n]better than pandas?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:16",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:17",
    "speaker": "rabitan",
    "jp": "うたれづよそう？",
-   "en": "",
+   "en": "Take a beating, perhaps?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_h04:18",
    "speaker": "kumatan",
    "jp": "アピールしにくい　くまー！！",
-   "en": "",
+   "en": "That's hard to show off,[n]kumaaa!!",
    "box": "bubble"
   }
  ]

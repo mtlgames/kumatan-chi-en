@@ -4,196 +4,196 @@
    "id": "eve_ushi_a02:0",
    "kind": "title",
    "jp": "星から来たウシ",
-   "en": "",
+   "en": "Cow from the Stars",
    "box": "title"
   },
   {
    "id": "eve_ushi_a02:1",
    "speaker": "ushi",
    "jp": "あらぁ[n]くまたん　おげんき？",
-   "en": "",
+   "en": "Ohhh, Kumatan.[n]Are you well?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:2",
    "speaker": "kumatan",
    "jp": "げんきだよ～",
-   "en": "",
+   "en": "Doing great~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:3",
    "speaker": "kumatan",
    "jp": "うしのおねえさんも[n]おげんきそうで！",
-   "en": "",
+   "en": "And you look well too,[n]Big Sis Ushi!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:4",
    "speaker": "ushi",
    "jp": "そうそう…",
-   "en": "",
+   "en": "Oh, that reminds me...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:5",
    "speaker": "ushi",
    "jp": "くまたんは　どこの出身なの～",
-   "en": "",
+   "en": "Where do you come from,[n]Kumatan~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:6",
    "speaker": "kumatan",
    "jp": "くまたん？",
-   "en": "",
+   "en": "Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:7",
    "speaker": "kumatan",
    "jp": "くまたんは　きたうまれ～",
-   "en": "",
+   "en": "Kumatan was born[n]up north~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:8",
    "speaker": "kumatan",
    "jp": "なかまは　ぜんこくにいるくま",
-   "en": "",
+   "en": "There are bears all over[n]the country, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:9",
    "speaker": "ushi",
    "jp": "そうなの～",
-   "en": "",
+   "en": "Is that sooo~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:10",
    "speaker": "kumatan",
    "jp": "おねえさんは　どこうまれ？",
-   "en": "",
+   "en": "Where were you born,[n]Big Sis?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:11",
    "speaker": "ushi",
    "jp": "わたし～？",
-   "en": "",
+   "en": "Meee~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:12",
    "speaker": "ushi",
    "jp": "わたしは　モーモー星",
-   "en": "",
+   "en": "I'm from Planet Moo-Moo.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:13",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:14",
    "speaker": "ushi",
    "jp": "モーモー星からきた　ウシなの～",
-   "en": "",
+   "en": "I'm a cow who came from[n]Planet Moo-Moo~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:15",
    "speaker": "kumatan",
    "jp": "く　くま…",
-   "en": "",
+   "en": "K-kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:16",
    "speaker": "ushi",
    "jp": "モーモー星知ってる？",
-   "en": "",
+   "en": "Do you know[n]Planet Moo-Moo?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:18",
    "speaker": "kumatan",
    "jp": "ムームーなら…",
-   "en": "",
+   "en": "Kumatan knows what[n]a muumuu is...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:19",
    "speaker": "ushi",
    "jp": "ざ～んねん！",
-   "en": "",
+   "en": "Too baaad!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:20",
    "speaker": "ushi",
    "jp": "くまたんは　ワタシが探している",
-   "en": "",
+   "en": "Then Kumatan moo-st not be[n]the one I'm looking for~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:21",
    "speaker": "ushi",
    "jp": "運命の王子さまではないかモ～",
-   "en": "",
+   "en": "My prince,[n]chosen by destiny~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:22",
    "speaker": "kumatan",
    "jp": "それいぜんに",
-   "en": "",
+   "en": "Before we even[n]get to that...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:23",
    "speaker": "kumatan",
    "jp": "くまたん　おんなのこ…",
-   "en": "",
+   "en": "Kumatan's a girl...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:24",
    "speaker": "ushi",
    "jp": "あら！？[n]呼んでいる　呼んでいるかモ～",
-   "en": "",
+   "en": "Oh!? They're calling~[n]I'm being called, moo~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:25",
    "speaker": "ushi",
    "jp": "くまたん　またね～",
-   "en": "",
+   "en": "See you later, Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:26",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_a02:27",
    "speaker": "kumatan",
    "jp": "おねえさんって[n]かわってるくま…",
-   "en": "",
+   "en": "Big Sis sure is[n]strange, kuma...",
    "box": "bubble"
   }
  ]

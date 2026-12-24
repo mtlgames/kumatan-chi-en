@@ -4,42 +4,42 @@
    "id": "eve_sumo_a20:0",
    "speaker": "sumomo",
    "jp": "えっ　なに？",
-   "en": "",
+   "en": "Huh? What?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a20:1",
    "speaker": "sumomo",
    "jp": "よくしゃべるって？",
-   "en": "",
+   "en": "I talk a lot?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a20:2",
    "speaker": "sumomo",
    "jp": "しゃべらないほうが[n]おしとやかに[n]見えるって？",
-   "en": "",
+   "en": "I'd seem more[n]ladylike if I[n]kept quiet?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a20:3",
    "speaker": "sumomo",
    "jp": "じゃあ明日から…",
-   "en": "",
+   "en": "Then starting[n]tomorrow...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a20:4",
    "speaker": "sumomo",
    "jp": "…て　ムリムリ♪",
-   "en": "",
+   "en": "...Nope, no way♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a20:5",
    "speaker": "sumomo",
    "jp": "わたし[n]おしゃべりだもんね",
-   "en": "",
+   "en": "I'm a chatterbox,[n]after all.",
    "box": "shop"
   }
  ]

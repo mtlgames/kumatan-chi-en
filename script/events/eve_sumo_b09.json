@@ -4,21 +4,21 @@
    "id": "eve_sumo_b09:0",
    "speaker": "sumomo",
    "jp": "くまたん[n]おなかがすいた[n]ままだと",
-   "en": "",
+   "en": "If you leave[n]Kumatan hungry...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b09:1",
    "speaker": "sumomo",
    "jp": "あなたのこと[n]きらいになっちゃう[n]かも",
-   "en": "",
+   "en": "...she might start[n]to hate you.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b09:2",
    "speaker": "sumomo",
    "jp": "気をつけてね",
-   "en": "",
+   "en": "So be careful.",
    "box": "shop"
   }
  ]

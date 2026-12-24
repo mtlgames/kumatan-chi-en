@@ -4,14 +4,14 @@
    "id": "eve_sumo_a05:0",
    "speaker": "sumomo",
    "jp": "いい写真はとれた？",
-   "en": "",
+   "en": "Did you get any[n]good photos?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a05:1",
    "speaker": "sumomo",
    "jp": "とれたら[n]ぜひ売店に売ってね",
-   "en": "",
+   "en": "If you get any,[n]please sell them[n]to the shop, okay?",
    "box": "shop"
   }
  ]

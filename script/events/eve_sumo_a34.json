@@ -4,35 +4,35 @@
    "id": "eve_sumo_a34:0",
    "speaker": "sumomo",
    "jp": "いらっしゃいませ～",
-   "en": "",
+   "en": "Welcome~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a34:1",
    "speaker": "sumomo",
    "jp": "あなたの未来を[n]うらないま～す",
-   "en": "",
+   "en": "I shall now tell[n]your fortune~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a34:2",
    "speaker": "sumomo",
    "jp": "あなたはこのあと",
-   "en": "",
+   "en": "Very soon,[n]you will...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a34:3",
    "speaker": "sumomo",
    "jp": "店の商品を[n]買いしめる[n]でしょう～",
-   "en": "",
+   "en": "...buy up[n]everything in[n]the shop~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a34:4",
    "speaker": "sumomo",
    "jp": "なんてね",
-   "en": "",
+   "en": "Just kidding.",
    "box": "shop"
   }
  ]

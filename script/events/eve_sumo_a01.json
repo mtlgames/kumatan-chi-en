@@ -4,14 +4,14 @@
    "id": "eve_sumo_a01:0",
    "speaker": "sumomo",
    "jp": "今日は[n]いい天気ねぇ～",
-   "en": "",
+   "en": "What lovely[n]weather today~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a01:1",
    "speaker": "sumomo",
    "jp": "こんな日はどっかに[n]遊びにいきたいなぁ",
-   "en": "",
+   "en": "Days like this[n]make me want to go[n]out and have fun!",
    "box": "shop"
   }
  ]

@@ -4,21 +4,21 @@
    "id": "eve_sumo_a78:0",
    "speaker": "sumomo",
    "jp": "最近　雨が[n]ふらないなあ",
-   "en": "",
+   "en": "It hasn't rained[n]at all lately.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a78:1",
    "speaker": "sumomo",
    "jp": "雨の日はホント[n]ひまになるから",
-   "en": "",
+   "en": "On rainy days I[n]have absolutely[n]nothing to do...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a78:2",
    "speaker": "sumomo",
    "jp": "いやなんだけどね",
-   "en": "",
+   "en": "...and I don't like[n]that one bit.",
    "box": "shop"
   }
  ]

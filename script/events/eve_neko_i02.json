@@ -4,140 +4,140 @@
    "id": "eve_neko_i02:0",
    "kind": "title",
    "jp": "マブダチ",
-   "en": "",
+   "en": "Best Buds",
    "box": "title"
   },
   {
    "id": "eve_neko_i02:1",
    "speaker": "kumatan",
    "jp": "ねこくん？",
-   "en": "",
+   "en": "Neko-kun?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:2",
    "speaker": "nekokun",
    "jp": "なんだよ",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:3",
    "speaker": "kumatan",
    "jp": "ねこくんは　このどうぶつえん[n]のこ　じゃないんだよね",
-   "en": "",
+   "en": "Neko-kun, you're not[n]from this zoo, right?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:4",
    "speaker": "nekokun",
    "jp": "そうだけど　それがどうした？",
-   "en": "",
+   "en": "Nope. What about it?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:5",
    "speaker": "kumatan",
    "jp": "さみしくない？",
-   "en": "",
+   "en": "Aren't you lonely?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:6",
    "speaker": "nekokun",
    "jp": "ぜんぜん！",
-   "en": "",
+   "en": "Not one bit!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:7",
    "speaker": "kumatan",
    "jp": "ねこのともだちが　いるから？",
-   "en": "",
+   "en": "Because you have[n]cat friends?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:8",
    "speaker": "nekokun",
    "jp": "あいつらは[n]トモっていうよりドウシだな",
-   "en": "",
+   "en": "Those guys are more[n]like comrades than pals.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:9",
    "speaker": "kumatan",
    "jp": "どうし？",
-   "en": "",
+   "en": "Comrades?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:10",
    "speaker": "nekokun",
    "jp": "ともだちとは違うぜ",
-   "en": "",
+   "en": "It ain't the same as friends.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:11",
    "speaker": "kumatan",
    "jp": "そっか…",
-   "en": "",
+   "en": "Oh...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:12",
    "speaker": "kumatan",
    "jp": "でも　くまたんとは[n]おともだちだよね？",
-   "en": "",
+   "en": "But you and Kumatan[n]are friends, right?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:13",
    "speaker": "nekokun",
    "jp": "！！！！",
-   "en": "",
+   "en": "!!!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:14",
    "speaker": "nekokun",
    "jp": "…へっ",
-   "en": "",
+   "en": "...Heh.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:15",
    "speaker": "nekokun",
    "jp": "なに言ってるんだか…",
-   "en": "",
+   "en": "What're ya talkin' about...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:16",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": "",
+   "en": "Kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:17",
    "speaker": "kumatan",
    "jp": "ちがうの！？",
-   "en": "",
+   "en": "We're not!?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:18",
    "speaker": "nekokun",
    "jp": "じゃあな",
-   "en": "",
+   "en": "See ya,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_i02:19",
    "speaker": "nekokun",
    "jp": "マブダチの　くまたん…",
-   "en": "",
+   "en": "Kumatan... my best bud.",
    "box": "bubble"
   }
  ]

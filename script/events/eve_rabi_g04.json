@@ -4,119 +4,119 @@
    "id": "eve_rabi_g04:0",
    "kind": "title",
    "jp": "そうだったのか！",
-   "en": "",
+   "en": "So That's Why!",
    "box": "title"
   },
   {
    "id": "eve_rabi_g04:1",
    "speaker": "rabitan",
    "jp": "そうそう",
-   "en": "",
+   "en": "Oh yes, that reminds me.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:2",
    "speaker": "rabitan",
    "jp": "くまたんに[n]お聞きしたいことがありますの",
-   "en": "",
+   "en": "There is something I wish[n]to ask you, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:3",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": "",
+   "en": "Whaaat?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:4",
    "speaker": "rabitan",
    "jp": "白くまはエモノに近づく時",
-   "en": "",
+   "en": "When a polar bear[n]stalks its prey,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:5",
    "speaker": "rabitan",
    "jp": "黒いおはなを[n]手でかくすというのは",
-   "en": "",
+   "en": "it hides its black nose[n]with its paw, they say.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:6",
    "speaker": "rabitan",
    "jp": "ホントウですの？",
-   "en": "",
+   "en": "Is that really true?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:7",
    "speaker": "kumatan",
    "jp": "くまたん…",
-   "en": "",
+   "en": "Kumatan's...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:8",
    "speaker": "kumatan",
    "jp": "ツキノワグマだから[n]よくわかんないよ",
-   "en": "",
+   "en": "a moon bear, so she[n]doesn't really know.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:9",
    "speaker": "rabitan",
    "jp": "そうなんですの？",
-   "en": "",
+   "en": "Oh, is that so?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:10",
    "speaker": "rabitan",
    "jp": "つかえませんわね～",
-   "en": "",
+   "en": "How very useless you are~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:11",
    "speaker": "kumatan",
    "jp": "…はなをかくすってことは",
-   "en": "",
+   "en": "...If they hide their nose,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:12",
    "speaker": "kumatan",
    "jp": "シロくまは　はないきが[n]あらいんじゃないクマ？",
-   "en": "",
+   "en": "maybe polar bears just[n]snort really hard, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:13",
    "speaker": "rabitan",
    "jp": "！！！！",
-   "en": "",
+   "en": "!!!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:14",
    "speaker": "rabitan",
    "jp": "きっとそれですわ！",
-   "en": "",
+   "en": "That must be it!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:15",
    "speaker": "rabitan",
    "jp": "ありがとう[n]ナゾがとけましたわ",
-   "en": "",
+   "en": "Thank you, my dear.[n]The mystery is solved.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g04:16",
    "speaker": "kumatan",
    "jp": "たぶん[n]まちがってるんだろうな…",
-   "en": "",
+   "en": "That's probably[n]wrong, though...",
    "box": "bubble"
   }
  ]

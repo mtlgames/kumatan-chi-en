@@ -4,105 +4,105 @@
    "id": "eve_rabi_k02:0",
    "kind": "title",
    "jp": "こわいこわい",
-   "en": "",
+   "en": "Scary, Scary",
    "box": "title"
   },
   {
    "id": "eve_rabi_k02:1",
    "speaker": "kumatan",
    "jp": "らびたん　らびたん！！",
-   "en": "",
+   "en": "Rabitan, Rabitan!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:2",
    "speaker": "rabitan",
    "jp": "な…なんか[n]テンション高いですわね？",
-   "en": "",
+   "en": "M-my, you are rather[n]excited, are you not?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:3",
    "speaker": "kumatan",
    "jp": "ねこくんから　きいたんだけど",
-   "en": "",
+   "en": "Neko-kun told Kumatan",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:4",
    "speaker": "kumatan",
    "jp": "ふしぎなニンギョウを[n]もっているって…",
-   "en": "",
+   "en": "that you've got[n]a mysterious doll...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:5",
    "speaker": "kumatan",
    "jp": "ほんと？",
-   "en": "",
+   "en": "Is it true?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:6",
    "speaker": "rabitan",
    "jp": "あら？",
-   "en": "",
+   "en": "Oh?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:7",
    "speaker": "rabitan",
    "jp": "あなたも　あの人形に[n]きょうみがあるんですの？",
-   "en": "",
+   "en": "Are you interested[n]in that doll as well?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:8",
    "speaker": "kumatan",
    "jp": "うん[n]みせて～",
-   "en": "",
+   "en": "Yeah![n]Show Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:9",
    "speaker": "rabitan",
    "jp": "しかたがありませんわね～",
-   "en": "",
+   "en": "Oh, if I must~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:10",
    "speaker": "rabitan",
    "jp": "ちょっと　おまちなさいな",
-   "en": "",
+   "en": "Do wait a moment, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:11",
    "speaker": "kumatan",
    "jp": "ドキドキ",
-   "en": "",
+   "en": "Ba-dump, ba-dump...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:12",
    "speaker": "rabitan",
    "jp": "たしか　このあたりに[n]あったはずですのよ？",
-   "en": "",
+   "en": "I am sure it was[n]somewhere around here...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:13",
    "speaker": "rabitan",
    "jp": "かみの毛ののびる人形が…",
-   "en": "",
+   "en": "The doll whose hair[n]keeps growing...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_k02:14",
    "speaker": "kumatan",
    "jp": "ぎゃー！！！！",
-   "en": "",
+   "en": "Gyaaaah!!!!",
    "box": "bubble"
   }
  ]

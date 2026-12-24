@@ -4,112 +4,112 @@
    "id": "eve_rabi_f05:0",
    "kind": "title",
    "jp": "ひとりにしないで",
-   "en": "",
+   "en": "Don't Leave Me",
    "box": "title"
   },
   {
    "id": "eve_rabi_f05:1",
    "speaker": "kumatan",
    "jp": "らびたんに[n]ききたいことがあるんだけど",
-   "en": "",
+   "en": "Kumatan has a question[n]for you, Rabitan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:2",
    "speaker": "rabitan",
    "jp": "なんですの？",
-   "en": "",
+   "en": "And what might that be?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:3",
    "speaker": "kumatan",
    "jp": "ウサギはさびしくなったら[n]しぬってほんと？",
-   "en": "",
+   "en": "Is it true that rabbits[n]die if they get lonely?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:4",
    "speaker": "rabitan",
    "jp": "はぁ！？",
-   "en": "",
+   "en": "Pardon!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:5",
    "speaker": "rabitan",
    "jp": "なにをいっているのかしら",
-   "en": "",
+   "en": "What a thing to say,[n]my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:6",
    "speaker": "rabitan",
    "jp": "そんなの[n]メイシンですわ",
-   "en": "",
+   "en": "That is nothing but[n]a superstition.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:7",
    "speaker": "kumatan",
    "jp": "そりゃそうだよね",
-   "en": "",
+   "en": "Yeah, of course it is.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:8",
    "speaker": "rabitan",
    "jp": "そうですわ",
-   "en": "",
+   "en": "Of course it is.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:9",
    "speaker": "kumatan",
    "jp": "あははは",
-   "en": "",
+   "en": "Ahahaha.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:10",
    "speaker": "rabitan",
    "jp": "ほほほほ",
-   "en": "",
+   "en": "Hohohoho.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:11",
    "speaker": "rabitan",
    "jp": "死ぬのは[n]ほんの　半数くらいですわ",
-   "en": "",
+   "en": "Why, only about half of us[n]actually die.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:12",
    "speaker": "kumatan",
    "jp": "やっぱり　しぬクマ！？",
-   "en": "",
+   "en": "So you do die, kuma!?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:13",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:14",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f05:15",
    "speaker": "rabitan",
    "jp": "し　しつれいしますわ！",
-   "en": "",
+   "en": "P-pray excuse me!",
    "box": "bubble"
   }
  ]

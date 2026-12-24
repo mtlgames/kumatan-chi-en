@@ -4,105 +4,105 @@
    "id": "eve_rabi_f01:0",
    "kind": "title",
    "jp": "お肉だいすき",
-   "en": "",
+   "en": "Meat Lover",
    "box": "title"
   },
   {
    "id": "eve_rabi_f01:1",
    "speaker": "rabitan",
    "jp": "くまたんに[n]お聞きしたいことがありますわ",
-   "en": "",
+   "en": "There is something I wish[n]to ask you, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:2",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": "",
+   "en": "Whaaat?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:3",
    "speaker": "rabitan",
    "jp": "くまの好物ってなんですの？",
-   "en": "",
+   "en": "What are a bear's[n]favorite foods?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:4",
    "speaker": "kumatan",
    "jp": "すききらいはないよ～",
-   "en": "",
+   "en": "Kumatan's not picky~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:5",
    "speaker": "kumatan",
    "jp": "ハチミツはもちろん[n]おニクとかやさいとか",
-   "en": "",
+   "en": "Honey, of course,[n]and meat, and veggies...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:6",
    "speaker": "rabitan",
    "jp": "…お肉？",
-   "en": "",
+   "en": "...Meat?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:7",
    "speaker": "kumatan",
    "jp": "ラパンリョウリとかいうの…",
-   "en": "",
+   "en": "There was this thing[n]called \"lapin cuisine\"...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:8",
    "speaker": "kumatan",
    "jp": "また　たべてみたいなぁ",
-   "en": "",
+   "en": "Kumatan would love[n]to have that again.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:9",
    "speaker": "kumatan",
    "jp": "じゅるり",
-   "en": "",
+   "en": "Slurp.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:10",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:11",
    "speaker": "kumatan",
    "jp": "あれは　なんの[n]おニクなんだろ…",
-   "en": "",
+   "en": "What kind of meat[n]was that, anyway...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:12",
    "speaker": "rabitan",
    "jp": "そうそう　きゅうようを[n]思い出しましたわ",
-   "en": "",
+   "en": "Oh yes, I just remembered[n]some urgent business.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:13",
    "speaker": "rabitan",
    "jp": "ごきげんよう！！",
-   "en": "",
+   "en": "Good day to you!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_f01:14",
    "speaker": "kumatan",
    "jp": "…なにかまずいこと[n]いったかな？",
-   "en": "",
+   "en": "...Did Kumatan say[n]something bad?",
    "box": "bubble"
   }
  ]

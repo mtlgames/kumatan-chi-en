@@ -4,112 +4,112 @@
    "id": "eve_tora_f05:0",
    "kind": "title",
    "jp": "それは大変だ",
-   "en": "",
+   "en": "What a Disaster!",
    "box": "title"
   },
   {
    "id": "eve_tora_f05:1",
    "speaker": "kumatan",
    "jp": "おねえさんしってる？",
-   "en": "",
+   "en": "Big Sis, did you know?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:2",
    "speaker": "tora",
    "jp": "なんや　くまたん",
-   "en": "",
+   "en": "What is it, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:3",
    "speaker": "tora",
    "jp": "そんなにコウフンして？",
-   "en": "",
+   "en": "What's got ya[n]so worked up?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:4",
    "speaker": "kumatan",
    "jp": "さむくなると　ヒョウが[n]ソラからふってくるらしいよ？",
-   "en": "",
+   "en": "They say when it's cold,[n]it can rain cats and dogs!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:5",
    "speaker": "tora",
    "jp": "ん…？",
-   "en": "",
+   "en": "Hm...?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:6",
    "speaker": "tora",
    "jp": "まあ　そらふる時はふるわな～",
-   "en": "",
+   "en": "Well, sure. When it[n]pours, it pours, hon~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:7",
    "speaker": "kumatan",
    "jp": "じゃあ　トラは？",
-   "en": "",
+   "en": "Then what about tigers?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:8",
    "speaker": "tora",
    "jp": "トラ！？",
-   "en": "",
+   "en": "Tigers!?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:9",
    "speaker": "kumatan",
    "jp": "ヒョウがふるんなら　トラだって[n]ふるかもしれないよね",
-   "en": "",
+   "en": "If it can rain cats,[n]it might rain tigers, too!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:10",
    "speaker": "tora",
    "jp": "あー",
-   "en": "",
+   "en": "Uhh...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:11",
    "speaker": "tora",
    "jp": "くまたん？",
-   "en": "",
+   "en": "Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:12",
    "speaker": "tora",
    "jp": "それ　かんちがいしてるで？",
-   "en": "",
+   "en": "I reckon ya got[n]the wrong idea there.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:13",
    "speaker": "kumatan",
    "jp": "こわいくま！！！！",
-   "en": "",
+   "en": "It's scary, kuma!!!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:14",
    "speaker": "tora",
    "jp": "き～け～よ～",
-   "en": "",
+   "en": "Now liiisten to me~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_f05:15",
    "speaker": "kumatan",
    "jp": "こわ～！！！！",
-   "en": "",
+   "en": "So scaryyy!!!!",
    "box": "bubble"
   }
  ]

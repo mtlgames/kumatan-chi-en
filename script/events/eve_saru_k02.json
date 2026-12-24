@@ -4,105 +4,105 @@
    "id": "eve_saru_k02:0",
    "kind": "title",
    "jp": "しらないコトバ？",
-   "en": "",
+   "en": "A Mystery Word?",
    "box": "title"
   },
   {
    "id": "eve_saru_k02:1",
    "speaker": "saruji",
    "jp": "ウムムー",
-   "en": "",
+   "en": "Hrmmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:2",
    "speaker": "kumatan",
    "jp": "どうしたの？さるじぃ",
-   "en": "",
+   "en": "What's wrong, Sarujii?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:3",
    "speaker": "kumatan",
    "jp": "なにか　なやみごと？",
-   "en": "",
+   "en": "Is something[n]bothering you?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:4",
    "speaker": "saruji",
    "jp": "ワシをみて客が言ったんじゃ",
-   "en": "",
+   "en": "A visitor took one look[n]at me and said,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:5",
    "speaker": "saruji",
    "jp": "アイアイとな…",
-   "en": "",
+   "en": "\"Aye-aye\"...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:6",
    "speaker": "kumatan",
    "jp": "アイアイ？",
-   "en": "",
+   "en": "Aye-aye?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:7",
    "speaker": "saruji",
    "jp": "どういう意味じゃ？",
-   "en": "",
+   "en": "Now what was that about, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:8",
    "speaker": "kumatan",
    "jp": "さあ　かんがえたことないよ…",
-   "en": "",
+   "en": "Dunno. Kumatan's never[n]thought about it...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:9",
    "speaker": "saruji",
    "jp": "ラブラブみたいな感じかの？",
-   "en": "",
+   "en": "Maybe it's \"eye-eye,\" as in[n]makin' eyes at me?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:10",
    "speaker": "kumatan",
    "jp": "なんで？",
-   "en": "",
+   "en": "How come?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:11",
    "speaker": "saruji",
    "jp": "愛しい愛しいおサルさんじゃろ？",
-   "en": "",
+   "en": "They've only got eyes for[n]this dear, dear monkey, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:12",
    "speaker": "kumatan",
    "jp": "ええー！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:13",
    "speaker": "kumatan",
    "jp": "アイアイサーってことじゃない？",
-   "en": "",
+   "en": "Isn't it more like[n]\"Aye-aye, sir\"?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k02:14",
    "speaker": "saruji",
    "jp": "ナゾは深まるばかりぢゃ…",
-   "en": "",
+   "en": "The mystery only deepens,[n]by gum...",
    "box": "bubble"
   }
  ]

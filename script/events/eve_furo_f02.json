@@ -4,42 +4,42 @@
    "id": "eve_furo_f02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_f02:1",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:2",
    "speaker": "kumatan",
    "jp": "おんせんひとりじめ～",
-   "en": "",
+   "en": "The whole hot spring's[n]just for Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:3",
    "speaker": "kumatan",
    "jp": "きもちい～",
-   "en": "",
+   "en": "Feels gooood~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:5",
    "speaker": "kumatan",
    "jp": "そういえば　くまたん…",
-   "en": "",
+   "en": "Come to think of it,[n]Kumatan...",
    "box": "bubble"
   },
   {
@@ -47,7 +47,7 @@
    "speaker": "kumatan",
    "kind": "variant 1",
    "jp": "しいくいんさんに[n]あいされてるクマ～",
-   "en": "",
+   "en": "is loved by the keeper,[n]kuma~",
    "box": "bubble"
   },
   {
@@ -55,7 +55,7 @@
    "speaker": "kumatan",
    "kind": "variant 2",
    "jp": "しいくいんさんが[n]ちょっとスキかも…",
-   "en": "",
+   "en": "might like[n]the keeper a little...",
    "box": "bubble"
   },
   {
@@ -63,7 +63,7 @@
    "speaker": "kumatan",
    "kind": "variant 3",
    "jp": "しいくいんさんとは[n]なかよくできるかも…",
-   "en": "",
+   "en": "might get along well[n]with the keeper...",
    "box": "bubble"
   },
   {
@@ -71,7 +71,7 @@
    "speaker": "kumatan",
    "kind": "variant 4",
    "jp": "しいくいんさんは[n]ちょっとすきくないかも…",
-   "en": "",
+   "en": "might not like[n]the keeper very much...",
    "box": "bubble"
   },
   {
@@ -79,28 +79,28 @@
    "speaker": "kumatan",
    "kind": "variant 5",
    "jp": "しいくいんさんの[n]カオもみたくないくま！",
-   "en": "",
+   "en": "doesn't even wanna[n]see the keeper's face, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:11",
    "speaker": "kumatan",
    "jp": "ふぅ～",
-   "en": "",
+   "en": "Phewww~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:12",
    "speaker": "kumatan",
    "jp": "まぁ　それはコレくま",
-   "en": "",
+   "en": "Well, never mind that, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_f02:13",
    "speaker": "kumatan",
    "jp": "あがろうっと♪",
-   "en": "",
+   "en": "Time to get out♪",
    "box": "bubble"
   }
  ]

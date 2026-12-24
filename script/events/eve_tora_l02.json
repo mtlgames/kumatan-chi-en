@@ -4,175 +4,175 @@
    "id": "eve_tora_l02:0",
    "kind": "title",
    "jp": "くまたん叱られる",
-   "en": "",
+   "en": "Kumatan in Trouble",
    "box": "title"
   },
   {
    "id": "eve_tora_l02:1",
    "speaker": "tora",
    "jp": "くまたん　ちょっと聞きなはれ！",
-   "en": "",
+   "en": "Kumatan, now you[n]listen here!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:2",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:3",
    "speaker": "tora",
    "jp": "今のくまたんは[n]くまたんらしくないで！",
-   "en": "",
+   "en": "This ain't the Kumatan[n]I know!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:5",
    "speaker": "tora",
    "jp": "きいてんのか！？",
-   "en": "",
+   "en": "Are ya even listenin'!?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:6",
    "speaker": "kumatan",
    "jp": "くまたん…",
-   "en": "",
+   "en": "But Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:7",
    "speaker": "kumatan",
    "jp": "セレブになったんだもん！",
-   "en": "",
+   "en": "Kumatan's a celeb now!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:8",
    "speaker": "tora",
    "jp": "それや",
-   "en": "",
+   "en": "That's the problem[n]right there.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:9",
    "speaker": "tora",
    "jp": "なんやねん　セレブって！",
-   "en": "",
+   "en": "What in the world's[n]a celeb, anyway!?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:10",
    "speaker": "kumatan",
    "jp": "ゆうふくなくらしをするヒト[n]のことでしょ？",
-   "en": "",
+   "en": "Somebody who lives[n]a rich life, right?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:11",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:12",
    "speaker": "tora",
    "jp": "ぜんぜん　ちゃうで…",
-   "en": "",
+   "en": "That ain't it at all...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:13",
    "speaker": "kumatan",
    "jp": "ちがわないよ！",
-   "en": "",
+   "en": "It is so!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:14",
    "speaker": "kumatan",
    "jp": "テレビでみたら[n]こんなかんじだったよ！",
-   "en": "",
+   "en": "That's what they[n]looked like on TV!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:15",
    "speaker": "tora",
    "jp": "ああいうのは[n]セレブとはいわへん！",
-   "en": "",
+   "en": "Folks like that[n]ain't real celebs!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:16",
    "speaker": "tora",
    "jp": "つくられたイメージや",
-   "en": "",
+   "en": "It's all a made-up image.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:18",
    "speaker": "tora",
    "jp": "スタイルから入ることは[n]悪いことやない",
-   "en": "",
+   "en": "Startin' with the style[n]ain't a bad thing.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:19",
    "speaker": "tora",
    "jp": "でもな　マネるんやったら",
-   "en": "",
+   "en": "But if you're gonna[n]copy somethin', hon,",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:20",
    "speaker": "tora",
    "jp": "もっとえ～もんをマネなアカン！",
-   "en": "",
+   "en": "ya gotta copy[n]somethin' better!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:21",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:22",
    "speaker": "kumatan",
    "jp": "むずかしいね…",
-   "en": "",
+   "en": "It's hard, isn't it...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:23",
    "speaker": "tora",
    "jp": "ゆっくり考えればええねん",
-   "en": "",
+   "en": "Just take your time[n]and think it over.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_l02:24",
    "speaker": "tora",
    "jp": "くまたんには[n]まだまだ時間があるんやからな",
-   "en": "",
+   "en": "You've still got all[n]the time you need, Kumatan.",
    "box": "bubble"
   }
  ]

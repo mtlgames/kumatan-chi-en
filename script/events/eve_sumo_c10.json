@@ -4,147 +4,147 @@
    "id": "eve_sumo_c10:0",
    "speaker": "sumomo",
    "jp": "家具や遊具[n]について[n]ききたいんですね♪",
-   "en": "",
+   "en": "You want to know[n]about furniture and[n]playthings, right♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:1",
    "speaker": "sumomo",
    "jp": "家具には[n]くまたんの[n]環境を上げるものや",
-   "en": "",
+   "en": "Furniture can[n]improve Kumatan's[n]habitat,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:2",
    "speaker": "sumomo",
    "jp": "芸を覚えやすくする[n]効果があります",
-   "en": "",
+   "en": "or make tricks[n]easier to learn.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:3",
    "speaker": "sumomo",
    "jp": "遊具はおもに環境が[n]上がるだけの[n]お遊び要素ですが",
-   "en": "",
+   "en": "Playthings are just[n]for fun and mainly[n]raise habitat,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:4",
    "speaker": "sumomo",
    "jp": "くまたんの写真を[n]とるのに使えます",
-   "en": "",
+   "en": "but you can use[n]them in your photos[n]of Kumatan.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:5",
    "speaker": "sumomo",
    "jp": "ちなみに[n]環境が上がると",
-   "en": "",
+   "en": "By the way,[n]when her habitat[n]goes up,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:6",
    "speaker": "sumomo",
    "jp": "くまたんが[n]「どんぞこ」になり[n]にくくなりますが",
-   "en": "",
+   "en": "Kumatan is less[n]likely to hit[n]\"Rock Bottom\".",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:7",
    "speaker": "sumomo",
    "jp": "上がりすぎると[n]「なまいき」になり[n]やすくなるので",
-   "en": "",
+   "en": "But if it goes[n]too high, she gets[n]\"Bratty\" more easily,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:8",
    "speaker": "sumomo",
    "jp": "ゴウカすぎる家具も[n]考えものかも",
-   "en": "",
+   "en": "so think twice[n]about furniture[n]that's too fancy.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:9",
    "speaker": "sumomo",
    "jp": "設置方法は",
-   "en": "",
+   "en": "Here's how to[n]place things.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:10",
    "speaker": "sumomo",
    "jp": "購入したあと[n]ゲーム内のアイテム[n]アイコンから",
-   "en": "",
+   "en": "After you buy[n]something, go to[n]the Items icon",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:11",
    "speaker": "sumomo",
    "jp": "項目を選んで家具を[n]選択してください",
-   "en": "",
+   "en": "in the game, pick[n]a category and[n]choose furniture.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:12",
    "speaker": "sumomo",
    "jp": "設置できると部屋に[n]家具が置かれます",
-   "en": "",
+   "en": "If it can be placed,[n]the furniture will[n]appear in the room.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:13",
    "speaker": "sumomo",
    "jp": "撤去のしかたは[n]アイテムアイコンの[n]中から",
-   "en": "",
+   "en": "To remove it,[n]go to the[n]Items icon,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:14",
    "speaker": "sumomo",
    "jp": "項目を選んで[n]家具を選択[n]してください",
-   "en": "",
+   "en": "pick a category[n]and choose the[n]furniture.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:15",
    "speaker": "sumomo",
    "jp": "家具を撤去[n]しますか？[n]と表示されるので",
-   "en": "",
+   "en": "You'll be asked,[n]\"Remove the[n]furniture?\"",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:16",
    "speaker": "sumomo",
    "jp": "よければ[n]はい[n]を選択してください",
-   "en": "",
+   "en": "If you're sure,[n]please choose[n]\"Yes\".",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:17",
    "speaker": "sumomo",
    "jp": "気をつけて[n]ほしいのは",
-   "en": "",
+   "en": "There's one thing[n]to be careful[n]about.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:18",
    "speaker": "sumomo",
    "jp": "テーブルやベッド[n]など　くまたんに[n]必要な家具は",
-   "en": "",
+   "en": "Furniture Kumatan[n]needs, like her[n]table and bed,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:19",
    "speaker": "sumomo",
    "jp": "入れ替えのみと[n]なります",
-   "en": "",
+   "en": "can only be[n]replaced, not[n]removed.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c10:20",
    "speaker": "sumomo",
    "jp": "説明は以上です♪",
-   "en": "",
+   "en": "And that's all[n]there is to it♪",
    "box": "shop"
   }
  ]

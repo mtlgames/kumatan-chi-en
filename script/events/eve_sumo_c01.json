@@ -4,70 +4,70 @@
    "id": "eve_sumo_c01:0",
    "speaker": "sumomo",
    "jp": "操作方法について[n]ききたいんですね♪",
-   "en": "",
+   "en": "You want to know[n]about the controls,[n]right♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:1",
    "speaker": "sumomo",
    "jp": "このゲームでは[n]アイコンを",
-   "en": "",
+   "en": "In this game,[n]you can select[n]icons",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:2",
    "speaker": "sumomo",
    "jp": "タッチ操作と[n]十字ボタンで[n]選択できます",
-   "en": "",
+   "en": "by touching them[n]or with the[n]+Control Pad.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:3",
    "speaker": "sumomo",
    "jp": "ちなみに[n]ふれあいモード中の[n]アイコンは",
-   "en": "",
+   "en": "By the way,[n]the icons in[n]Touch Mode",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:4",
    "speaker": "sumomo",
    "jp": "選択できる状態と[n]選択できない状態が[n]あるの",
-   "en": "",
+   "en": "can sometimes be[n]selected, and[n]sometimes not.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:5",
    "speaker": "sumomo",
    "jp": "選択できない時の[n]アイコンは[n]暗くなっているから",
-   "en": "",
+   "en": "When you can't[n]select an icon,[n]it's dimmed,",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:6",
    "speaker": "sumomo",
    "jp": "すぐにわかると[n]思います",
-   "en": "",
+   "en": "so I think you'll[n]be able to tell[n]right away.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:7",
    "speaker": "sumomo",
    "jp": "アイコンは[n]セレクトボタンで[n]消すこともできます",
-   "en": "",
+   "en": "You can also hide[n]the icons with the[n]SELECT Button.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:8",
    "speaker": "sumomo",
    "jp": "必要に応じて[n]使ってくださいね♪",
-   "en": "",
+   "en": "Feel free to do[n]that whenever you[n]need to♪",
    "box": "shop"
   },
   {
    "id": "eve_sumo_c01:9",
    "speaker": "sumomo",
    "jp": "説明は以上です♪",
-   "en": "",
+   "en": "And that's all[n]there is to it♪",
    "box": "shop"
   }
  ]

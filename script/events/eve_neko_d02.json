@@ -4,140 +4,140 @@
    "id": "eve_neko_d02:0",
    "kind": "title",
    "jp": "さすらいのポエマー",
-   "en": "",
+   "en": "The Wandering Poet",
    "box": "title"
   },
   {
    "id": "eve_neko_d02:1",
    "speaker": "kumatan",
    "jp": "あ…ねこくん",
-   "en": "",
+   "en": "Oh... Neko-kun.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:2",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:3",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:4",
    "speaker": "nekokun",
    "jp": "オレの真っ赤なルビー…",
-   "en": "",
+   "en": "My ruby of deepest red...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:5",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:6",
    "speaker": "nekokun",
    "jp": "その名はとらのおねえさん…",
-   "en": "",
+   "en": "Her name is[n]Big Sis Tora...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:7",
    "speaker": "kumatan",
    "jp": "えーっと…",
-   "en": "",
+   "en": "Umm...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:8",
    "speaker": "nekokun",
    "jp": "あなたのソンザイは[n]炎のように熱く…",
-   "en": "",
+   "en": "Your very being[n]burns like fire...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:9",
    "speaker": "nekokun",
    "jp": "オレを見るその瞳は[n]氷のように冷たい",
-   "en": "",
+   "en": "Yet the eyes you turn[n]on me are cold as ice.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:10",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:11",
    "speaker": "nekokun",
    "jp": "あなたがネコを嫌いなら",
-   "en": "",
+   "en": "If cats are what[n]you so despise...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:12",
    "speaker": "nekokun",
    "jp": "いっそ この…[n]ネコの体をすてましょう",
-   "en": "",
+   "en": "then let me shed...[n]this feline guise.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:13",
    "speaker": "kumatan",
    "jp": "ねこくんは[n]おねえさんのこととなると",
-   "en": "",
+   "en": "Neko-kun, when it[n]comes to Big Sis,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:14",
    "speaker": "kumatan",
    "jp": "チープなポエマーになるんだね…",
-   "en": "",
+   "en": "you turn into[n]a really cheesy poet...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:15",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:16",
    "speaker": "nekokun",
    "jp": "あ…",
-   "en": "",
+   "en": "Ah...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:18",
    "speaker": "nekokun",
    "jp": "いたのか　くまたん",
-   "en": "",
+   "en": "Oh, ya were here, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d02:19",
    "speaker": "kumatan",
    "jp": "きづいてなかったの？",
-   "en": "",
+   "en": "You didn't notice?",
    "box": "bubble"
   }
  ]

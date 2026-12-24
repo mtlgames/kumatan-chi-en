@@ -4,77 +4,77 @@
    "id": "eve_ushi_e03:0",
    "kind": "title",
    "jp": "ちがいますって",
-   "en": "",
+   "en": "No, That's Wrong!",
    "box": "title"
   },
   {
    "id": "eve_ushi_e03:1",
    "speaker": "ushi",
    "jp": "くまたん　くまたん",
-   "en": "",
+   "en": "Kumatan, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:2",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": "",
+   "en": "What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:3",
    "speaker": "ushi",
    "jp": "くまって…いぬ？",
-   "en": "",
+   "en": "Is a bear... a dog?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:5",
    "speaker": "kumatan",
    "jp": "くまは　くまです…",
-   "en": "",
+   "en": "A bear is a bear...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:6",
    "speaker": "ushi",
    "jp": "あらあらまあまあ",
-   "en": "",
+   "en": "Oh my, oh dear.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:7",
    "speaker": "ushi",
    "jp": "くまたんは　太った犬だと[n]思っていたかモ～",
-   "en": "",
+   "en": "And here I thought you[n]moo-st be a fat dog~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:8",
    "speaker": "ushi",
    "jp": "ごめんなさいね～",
-   "en": "",
+   "en": "I'm so sorry~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:9",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e03:10",
    "speaker": "kumatan",
    "jp": "なにげにヒドイこと[n]いうヒトだな～",
-   "en": "",
+   "en": "She says such mean things[n]like it's nothing~",
    "box": "bubble"
   }
  ]

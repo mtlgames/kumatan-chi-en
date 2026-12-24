@@ -4,77 +4,77 @@
    "id": "eve_furo_e02:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_e02:1",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉ",
-   "en": "",
+   "en": "Hohoho!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:2",
    "speaker": "saruji",
    "jp": "サルはやっぱり[n]オンセンじゃの～",
-   "en": "",
+   "en": "Nothin' suits a monkey[n]like a hot spring, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:4",
    "speaker": "saruji",
    "jp": "おお　そうじゃ",
-   "en": "",
+   "en": "Ohh, that's right!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:5",
    "speaker": "saruji",
    "jp": "いいことを教えてやろう",
-   "en": "",
+   "en": "I'll tell ye somethin' good.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:6",
    "speaker": "kumatan",
    "jp": "なに～？",
-   "en": "",
+   "en": "What~?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:7",
    "speaker": "saruji",
    "jp": "飼育員への[n]すももさんのコウカン度じゃ",
-   "en": "",
+   "en": "How much Sumomo-san[n]likes yer keeper, lass!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:8",
    "speaker": "kumatan",
    "jp": "え…",
-   "en": "",
+   "en": "Oh...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:9",
    "speaker": "kumatan",
    "jp": "きょうみない…",
-   "en": "",
+   "en": "Not interested...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:10",
    "speaker": "saruji",
    "jp": "え～っと～♪",
-   "en": "",
+   "en": "Let me see now~♪",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "saruji",
    "kind": "variant 1",
    "jp": "とても仲がいいようじゃな",
-   "en": "",
+   "en": "Looks like they're[n]the best of friends, lass.",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "saruji",
    "kind": "variant 2",
    "jp": "仲よくしとるようじゃの～",
-   "en": "",
+   "en": "They're gettin' along nicely,[n]I tell ye~",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "saruji",
    "kind": "variant 3",
    "jp": "たんなる仕事なかまじゃな",
-   "en": "",
+   "en": "They just work together,[n]lass, nothin' more.",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "saruji",
    "kind": "variant 4",
    "jp": "仲がいいわけでは[n]ないようじゃな",
-   "en": "",
+   "en": "Can't say they look[n]like friends, lass.",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "saruji",
    "kind": "variant 5",
    "jp": "うむ…[n]どうでもいいみたいじゃの",
-   "en": "",
+   "en": "Hmm... Looks like[n]she couldn't care less, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:17",
    "speaker": "kumatan",
    "jp": "よくわからないけど[n]さんこうにするくま！",
-   "en": "",
+   "en": "Kumatan doesn't get it, but[n]will keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:18",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉ",
-   "en": "",
+   "en": "Hohoho!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:19",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:20",
    "speaker": "saruji",
    "jp": "先にでんのか？",
-   "en": "",
+   "en": "Ye gettin' out first, lass?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_e02:21",
    "speaker": "kumatan",
    "jp": "さるじぃ…やっぱスケベ！",
-   "en": "",
+   "en": "Sarujii... You ARE a perv!",
    "box": "bubble"
   }
  ]

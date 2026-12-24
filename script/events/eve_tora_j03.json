@@ -4,84 +4,84 @@
    "id": "eve_tora_j03:0",
    "kind": "title",
    "jp": "庶民ですから",
-   "en": "",
+   "en": "Just Common Folk",
    "box": "title"
   },
   {
    "id": "eve_tora_j03:1",
    "speaker": "kumatan",
    "jp": "おねえさん[n]ききたいことがあるの！",
-   "en": "",
+   "en": "Big Sis, Kumatan has[n]something to ask you!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:2",
    "speaker": "tora",
    "jp": "お～　なんや？",
-   "en": "",
+   "en": "Oh yeah? What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:3",
    "speaker": "kumatan",
    "jp": "おねえさんのふくって[n]どこでかってくるくま？",
-   "en": "",
+   "en": "Where do you buy[n]your clothes, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:4",
    "speaker": "tora",
    "jp": "そうやな～",
-   "en": "",
+   "en": "Well, let's see~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:5",
    "speaker": "tora",
    "jp": "トラメスとかルイヴィトラとか…",
-   "en": "",
+   "en": "Places like Tigermes[n]and Louis Vuitiger...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:6",
    "speaker": "tora",
    "jp": "いっぱん的には[n]ちょっと高めのところかな？",
-   "en": "",
+   "en": "I s'pose most folks'd[n]call 'em a lil' pricey?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:7",
    "speaker": "kumatan",
    "jp": "ふえ～スゴイね！",
-   "en": "",
+   "en": "Whoaaa, amazing!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:8",
    "speaker": "kumatan",
    "jp": "やっぱりセレブは　ちがうや",
-   "en": "",
+   "en": "Celebs really are[n]different.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:9",
    "speaker": "tora",
    "jp": "くまたんのは[n]どこで買ってもらってんの？",
-   "en": "",
+   "en": "Where do they buy[n]yours, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:10",
    "speaker": "kumatan",
    "jp": "ユニクマっていってたような…",
-   "en": "",
+   "en": "They said something[n]like \"Unikuma\"...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_j03:11",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   }
  ]

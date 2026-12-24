@@ -4,77 +4,77 @@
    "id": "eve_furo_b03:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_b03:1",
    "speaker": "nekokun",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "Phew...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:2",
    "speaker": "nekokun",
    "jp": "あったまんな～",
-   "en": "",
+   "en": "This sure warms ya up~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:3",
    "speaker": "kumatan",
    "jp": "くま～[n]ねこってフロにはいるくま？",
-   "en": "",
+   "en": "Kuma~[n]Do cats take baths, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:4",
    "speaker": "nekokun",
    "jp": "おいおい…",
-   "en": "",
+   "en": "Oh, come on...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:5",
    "speaker": "nekokun",
    "jp": "ちいせーこと気にすんなよ[n]…あ",
-   "en": "",
+   "en": "Don't sweat the small stuff.[n]...Oh.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:6",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:7",
    "speaker": "nekokun",
    "jp": "くまたんの音楽だけどさぁ",
-   "en": "",
+   "en": "'Bout your music, Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:8",
    "speaker": "kumatan",
    "jp": "どきどき…",
-   "en": "",
+   "en": "Ba-dump, ba-dump...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:9",
    "speaker": "kumatan",
    "jp": "どうおもう？",
-   "en": "",
+   "en": "What do you think?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:10",
    "speaker": "nekokun",
    "jp": "おれが思うに…",
-   "en": "",
+   "en": "If ya ask me...",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "nekokun",
    "kind": "variant 1",
    "jp": "おどろいたぜくまたん[n]すげーじゃん！",
-   "en": "",
+   "en": "Ya surprised me, Kumatan.[n]You're awesome!",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "nekokun",
    "kind": "variant 2",
    "jp": "センスを感じるぜ[n]なかなかやるなあ",
-   "en": "",
+   "en": "I'm sensin' some style here.[n]Ya ain't half bad!",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "nekokun",
    "kind": "variant 3",
    "jp": "まだまだこれからだな[n]おうえんしてるぜ",
-   "en": "",
+   "en": "You're only gettin' started.[n]I'm rootin' for ya.",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "nekokun",
    "kind": "variant 4",
    "jp": "ちょっとてこずってる[n]みたいだにゃ～",
-   "en": "",
+   "en": "Looks like you're havin'[n]a little trouble, nya~",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "nekokun",
    "kind": "variant 5",
    "jp": "ダメだにゃ～　ぜんぜん[n]レンシュウしてないだろ？",
-   "en": "",
+   "en": "No good, nya~ Ya ain't been[n]practicin' at all, have ya?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": "",
+   "en": "Thank you! Kumatan'll[n]keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:18",
    "speaker": "nekokun",
    "jp": "にゃはは…",
-   "en": "",
+   "en": "Nyahaha...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:19",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:20",
    "speaker": "nekokun",
    "jp": "そろそろいこうかにゃ",
-   "en": "",
+   "en": "Time to get goin', nya.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_b03:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": "",
+   "en": "Yeah, let's~",
    "box": "bubble"
   }
  ]

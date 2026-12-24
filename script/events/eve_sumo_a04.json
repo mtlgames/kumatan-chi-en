@@ -4,28 +4,28 @@
    "id": "eve_sumo_a04:0",
    "speaker": "sumomo",
    "jp": "あ～あ[n]すっごいひま～",
-   "en": "",
+   "en": "Ahhh...[n]I'm sooo bored~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a04:1",
    "speaker": "sumomo",
    "jp": "なにか[n]面白いことない？",
-   "en": "",
+   "en": "Got anything[n]fun to tell me?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a04:2",
    "speaker": "sumomo",
    "jp": "とくになにもない？",
-   "en": "",
+   "en": "Nothing at all?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a04:3",
    "speaker": "sumomo",
    "jp": "ふぅ[n]つまんないなぁ…",
-   "en": "",
+   "en": "Haah...[n]What a drag...",
    "box": "shop"
   }
  ]

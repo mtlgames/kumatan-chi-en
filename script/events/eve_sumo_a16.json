@@ -4,21 +4,21 @@
    "id": "eve_sumo_a16:0",
    "speaker": "sumomo",
    "jp": "んー",
-   "en": "",
+   "en": "Hmm...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a16:1",
    "speaker": "sumomo",
    "jp": "なんか　さいきん[n]マグロ臭が[n]するのよね",
-   "en": "",
+   "en": "Lately there's been[n]this smell of tuna[n]around here.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a16:2",
    "speaker": "sumomo",
    "jp": "こころあたりない？",
-   "en": "",
+   "en": "Any idea what[n]it could be?",
    "box": "shop"
   }
  ]

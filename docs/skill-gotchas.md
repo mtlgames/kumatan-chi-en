@@ -24,3 +24,13 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Debug tool: fixing the game's random seed in the warp moved the actors: routes tuned before it missed their button. Fix the seed first, then time the routes.
 - emulator-qa.md §Debug tool: a game can have two random generators. With only its own one fixed, a scene failed in some runs, by the second it started in; the C library's `rand` (search arm9 for 0x41C64E6D) was seeded from the clock at boot. Prove a seed fix with 10 runs spread over several seconds, comparing a per-frame trace.
 - emulator-qa.md §Running: several projects on one machine made a 60 s scene run take 6 minutes. List the emulators with their command lines before calling it a hang, and never kill by name.
+- translation.md §Batches: 11,997 texts held only 8,340 different ones. Drop repeats before splitting batches, fill them in afterwards, and apply a review fix to every text with the same Japanese and English, but look at the list: one ふぅ is a bored sigh, the next a happy one in the bath.
+- translation.md §Batches: keep a scene whole in one batch, and give the translator the speaker of each line.
+- translation.md §Glossary: the lint looks at one bubble at a time. When a sentence runs over two bubbles, the English word order may move the name into the other one: reword so that each bubble keeps its own term.
+- translation.md §Review: `qa_gate.py verdict` turns "None. <a remark>" under Critical into an `issue`, though the reviewer's assessment says `ok`. Read the report before believing the verdict.
+- graphics.md §Parallel redraws: label banks share tiles between cells and sizes. Take the text sprites out of all cells first, then hand out the freed tiles again; drawing in place breaks the other sizes.
+- graphics.md §Survey: make the survey table a test: every file of a row marked Done must differ in the build, and no other picture may (`tests/test_redraw.py`).
+- platform-nds.md §Video: credits inside a movie don't need a new encode. If the other screen holds a still picture, a hook in the player's loop can show captions there: the game stands still, so spare sprites, spare sprite memory and BIOS call 0x10 (1 or 2 to 4 bits a pixel) are enough.
+- platform-nds.md §Formats: Vanillaware's FMBS cut-outs (`.mbs` beside `.ftx`): layout in `tools/mbs.py`.
+- SKILL.md §Ground rules: `python - </dev/null` with a heredoc elsewhere opens the REPL and hangs on Windows; use `-c` or a file.
+- emulator-qa.md §Running: `emu.py` waits silently for a free slot when other projects run ten emulators; its log says so. Look there before thinking the game hangs.

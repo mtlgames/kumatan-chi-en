@@ -4,182 +4,182 @@
    "id": "eve_magu_a01:0",
    "kind": "title",
    "jp": "まぐろうで～す",
-   "en": "",
+   "en": "It's Maguroooo~",
    "box": "title"
   },
   {
    "id": "eve_magu_a01:1",
    "speaker": "maguro",
    "jp": "んー",
-   "en": "",
+   "en": "Mmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:2",
    "speaker": "maguro",
    "jp": "なーに　話そうかな～",
-   "en": "",
+   "en": "What should I talk about~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:3",
    "speaker": "maguro",
    "jp": "くまたんとの[n]思い出かぁ～",
-   "en": "",
+   "en": "Memories with Kumatan,[n]huh~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:4",
    "speaker": "maguro",
    "jp": "い～っぱいありすぎて[n]どれから…",
-   "en": "",
+   "en": "There's sooo many, I dunno[n]where to start...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:5",
    "speaker": "maguro",
    "jp": "え…",
-   "en": "",
+   "en": "Uh...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:6",
    "speaker": "maguro",
    "jp": "はじまってる？",
-   "en": "",
+   "en": "We're already rolling?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:7",
    "speaker": "maguro",
    "jp": "うおっ！",
-   "en": "",
+   "en": "Whoa!",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:8",
    "speaker": "maguro",
    "jp": "ホントウだ！",
-   "en": "",
+   "en": "We really are!",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:9",
    "speaker": "maguro",
    "jp": "ゴホン…",
-   "en": "",
+   "en": "Ahem...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:10",
    "speaker": "maguro",
    "jp": "えー[n]こんにちは～",
-   "en": "",
+   "en": "Uhh...[n]Hello there~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:11",
    "speaker": "maguro",
    "jp": "おんぼろ動物園のクマ係",
-   "en": "",
+   "en": "I look after the bears[n]at the Onboro Zoo.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:12",
    "speaker": "maguro",
    "jp": "しいく員のまぐろうです",
-   "en": "",
+   "en": "I'm Maguro, a keeper.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:13",
    "speaker": "maguro",
    "jp": "あなたの前に[n]くまたんを育てていました",
-   "en": "",
+   "en": "Before you came along,[n]I was raising Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:14",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:15",
    "speaker": "maguro",
    "jp": "スンマセン",
-   "en": "",
+   "en": "Uhh, sorry.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:16",
    "speaker": "maguro",
    "jp": "はなすこと[n]まだ決まってないんだよね～",
-   "en": "",
+   "en": "I haven't, like, decided[n]what to talk about yet~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:17",
    "speaker": "maguro",
    "jp": "というわけで…",
-   "en": "",
+   "en": "So, yeah...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:18",
    "speaker": "maguro",
    "jp": "さいなら～",
-   "en": "",
+   "en": "Buh-bye~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:19",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:20",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:21",
    "speaker": "maguro",
    "jp": "ああー[n]びっくりした～",
-   "en": "",
+   "en": "Phewww...[n]That scared me~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:22",
    "speaker": "maguro",
    "jp": "まさか[n]ビデオまわしてるとはなぁ",
-   "en": "",
+   "en": "Never thought[n]you'd be filming, man.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:23",
    "speaker": "maguro",
    "jp": "ギョギョ？",
-   "en": "",
+   "en": "Glub?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:24",
    "speaker": "maguro",
    "jp": "まだとってる？",
-   "en": "",
+   "en": "You're still filming?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a01:25",
    "speaker": "maguro",
    "jp": "消してくださいよっ！",
-   "en": "",
+   "en": "Turn it off, will ya!",
    "box": "bubble"
   }
  ]

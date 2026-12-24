@@ -4,147 +4,147 @@
    "id": "eve_ushi_c02:0",
    "kind": "title",
    "jp": "極秘事項",
-   "en": "",
+   "en": "Top Secret",
    "box": "title"
   },
   {
    "id": "eve_ushi_c02:1",
    "speaker": "kumatan",
    "jp": "おねえさんの[n]ほしってどこにあるの？",
-   "en": "",
+   "en": "Big Sis, where is[n]your planet?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:2",
    "speaker": "ushi",
    "jp": "銀河系から３００万光年はなれた[n]モーモー星よ～",
-   "en": "",
+   "en": "Planet Moo-Moo, 3 million[n]light-years past our galaxy~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:3",
    "speaker": "kumatan",
    "jp": "おねえさんは[n]どうやってきたの？",
-   "en": "",
+   "en": "How did you get here,[n]Big Sis?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:4",
    "speaker": "ushi",
    "jp": "ＵＦＯにのって～",
-   "en": "",
+   "en": "I rode a UFO~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:5",
    "speaker": "kumatan",
    "jp": "そのＵＦＯはどこにあるの？",
-   "en": "",
+   "en": "Where's that UFO now?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:6",
    "speaker": "ushi",
    "jp": "エリア５１にホカンされてるわ～",
-   "en": "",
+   "en": "They're keeping it[n]in Area 51~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:7",
    "speaker": "kumatan",
    "jp": "エリア５１って？",
-   "en": "",
+   "en": "What's Area 51?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:8",
    "speaker": "ushi",
    "jp": "海を越えた大きな国の[n]ひみつの場所のことよ～",
-   "en": "",
+   "en": "A secret place in a big[n]country over the sea~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:9",
    "speaker": "kumatan",
    "jp": "おねえさんは[n]なにをしにココへきたの？",
-   "en": "",
+   "en": "What did you come[n]here to do, Big Sis?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:10",
    "speaker": "ushi",
    "jp": "それはいえないわ～",
-   "en": "",
+   "en": "Now that I can't say~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:11",
    "speaker": "kumatan",
    "jp": "なんで？",
-   "en": "",
+   "en": "Why?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:12",
    "speaker": "ushi",
    "jp": "ひみつです",
-   "en": "",
+   "en": "It's a secret.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:13",
    "speaker": "kumatan",
    "jp": "なんでなんで？",
-   "en": "",
+   "en": "Why, why?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:14",
    "speaker": "ushi",
    "jp": "ひみつです",
-   "en": "",
+   "en": "It's a secret.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:15",
    "speaker": "kumatan",
    "jp": "じつは[n]なにもかんがえてないとか…",
-   "en": "",
+   "en": "Maybe you just haven't[n]thought it up yet...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:16",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:17",
    "speaker": "kumatan",
    "jp": "はわわ…",
-   "en": "",
+   "en": "Eep...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:18",
    "speaker": "ushi",
    "jp": "あらあら～",
-   "en": "",
+   "en": "My, my~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:19",
    "speaker": "ushi",
    "jp": "なにをおびえているのかしら～♪",
-   "en": "",
+   "en": "Whatever are you[n]so scared of~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_c02:20",
    "speaker": "kumatan",
    "jp": "こわ…",
-   "en": "",
+   "en": "Scary...",
    "box": "bubble"
   }
  ]

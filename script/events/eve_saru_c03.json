@@ -4,84 +4,84 @@
    "id": "eve_saru_c03:0",
    "kind": "title",
    "jp": "見まもるさるじい",
-   "en": "",
+   "en": "Watchful Sarujii",
    "box": "title"
   },
   {
    "id": "eve_saru_c03:1",
    "speaker": "kumatan",
    "jp": "もうかえって　ねようかな～",
-   "en": "",
+   "en": "Maybe Kumatan'll just[n]go home and sleep~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:2",
    "speaker": "saruji",
    "jp": "くまたん…",
-   "en": "",
+   "en": "Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:3",
    "speaker": "saruji",
    "jp": "ワシでよければ[n]なやみを聞くぞい！",
-   "en": "",
+   "en": "If an old codger will do,[n]I'll hear yer troubles!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:4",
    "speaker": "kumatan",
    "jp": "べつにいいよ",
-   "en": "",
+   "en": "No, that's okay.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:5",
    "speaker": "saruji",
    "jp": "ワシでは不足かの！？",
-   "en": "",
+   "en": "Am I not good enough, eh!?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:6",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:7",
    "speaker": "kumatan",
    "jp": "ねたら　げんきになるよ～",
-   "en": "",
+   "en": "Kumatan'll feel better[n]after a nap~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:8",
    "speaker": "kumatan",
    "jp": "じゃあね～",
-   "en": "",
+   "en": "Bye-bye~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:9",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:10",
    "speaker": "saruji",
    "jp": "くまたんよ…",
-   "en": "",
+   "en": "Kumatan, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_c03:11",
    "speaker": "saruji",
    "jp": "ほんとうに　さみしい時は[n]呼ぶのじゃぞ…",
-   "en": "",
+   "en": "When ye're truly lonely,[n]ye give me a call, eh...",
    "box": "bubble"
   }
  ]

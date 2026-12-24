@@ -4,28 +4,28 @@
    "id": "eve_sumo_b25:0",
    "speaker": "sumomo",
    "jp": "いらっしゃい",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:1",
    "speaker": "sumomo",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:2",
    "speaker": "sumomo",
    "jp": "え？[n]なに　その顔って？",
-   "en": "",
+   "en": "Huh?[n]Why am I making[n]this face?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:3",
    "speaker": "sumomo",
    "jp": "んも～[n]いわせないでよ…",
-   "en": "",
+   "en": "Oh, come on~[n]Don't make me[n]say it...",
    "box": "shop"
   },
   {
@@ -33,42 +33,42 @@
    "speaker": "sumomo",
    "kind": "narration",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:5",
    "speaker": "sumomo",
    "jp": "あのね…[n]あなたって…",
-   "en": "",
+   "en": "You see...[n]You're...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:6",
    "speaker": "sumomo",
    "jp": "さいこーの[n]お客さんね！",
-   "en": "",
+   "en": "...the best[n]customer ever!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:7",
    "speaker": "sumomo",
    "jp": "ここまでいっぱい[n]商品買ってくれる人[n]めったにいないわ",
-   "en": "",
+   "en": "Hardly anyone buys[n]as much from us as[n]you do.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:8",
    "speaker": "sumomo",
    "jp": "なに？[n]そのビミョーな表情",
-   "en": "",
+   "en": "What?[n]Why the funny look?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b25:9",
    "speaker": "sumomo",
    "jp": "せっかく[n]ほめてあげたのに♪",
-   "en": "",
+   "en": "And here I was[n]paying you a[n]compliment♪",
    "box": "shop"
   }
  ]

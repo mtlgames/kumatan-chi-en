@@ -4,21 +4,21 @@
    "id": "eve_tora_a01:0",
    "kind": "title",
    "jp": "とらのおねえさん登場",
-   "en": "",
+   "en": "Enter Big Sis Tora",
    "box": "title"
   },
   {
    "id": "eve_tora_a01:1",
    "speaker": "kumatan",
    "jp": "ここには　らびたん　いがいに",
-   "en": "",
+   "en": "Besides Rabitan,",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:2",
    "speaker": "kumatan",
    "jp": "どんなヒトが　いるのかな～",
-   "en": "",
+   "en": "who else lives here,[n]Kumatan wonders~",
    "box": "bubble"
   },
   {
@@ -26,7 +26,7 @@
    "speaker": "tora",
    "kind": "narration",
    "jp": "そうやな～[n]サルとウシ…",
-   "en": "",
+   "en": "Well, let's see now...[n]A monkey and a cow...",
    "box": "bubble"
   },
   {
@@ -34,224 +34,224 @@
    "speaker": "tora",
    "kind": "narration",
    "jp": "それに　うちかいな",
-   "en": "",
+   "en": "And lil' ol' me, I reckon.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:5",
    "speaker": "kumatan",
    "jp": "え！？",
-   "en": "",
+   "en": "Huh!?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:6",
    "speaker": "kumatan",
    "jp": "だ…[n]だれ",
-   "en": "",
+   "en": "Wh...[n]Who's there?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:7",
    "speaker": "tora",
    "jp": "わるいわるい…",
-   "en": "",
+   "en": "Sorry, sorry...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:8",
    "speaker": "tora",
    "jp": "おどろかせてしまったようやな",
-   "en": "",
+   "en": "Looks like I gave ya[n]a fright, darlin'.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:9",
    "speaker": "kumatan",
    "jp": "あ…あなたは？",
-   "en": "",
+   "en": "Wh-Who are you?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:10",
    "speaker": "tora",
    "jp": "うちは　とらや",
-   "en": "",
+   "en": "Me? I'm a tiger!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:11",
    "speaker": "tora",
    "jp": "とらのおねえさんと[n]よばれとんねん",
-   "en": "",
+   "en": "Folks 'round here[n]call me Big Sis Tora.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:12",
    "speaker": "kumatan",
    "jp": "ほえー",
-   "en": "",
+   "en": "Whoaaa...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:13",
    "speaker": "kumatan",
    "jp": "カッコイイひとだ～",
-   "en": "",
+   "en": "She's so cool~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:14",
    "speaker": "tora",
    "jp": "なんや～　テレるやんかぁ",
-   "en": "",
+   "en": "Aw, shucks! You're[n]makin' me blush!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:15",
    "speaker": "tora",
    "jp": "くまたんもカワイイで？",
-   "en": "",
+   "en": "You're mighty cute[n]yourself, Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:16",
    "speaker": "kumatan",
    "jp": "ありがとうございます",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:17",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:18",
    "speaker": "kumatan",
    "jp": "くまたん　じこしょうかい[n]しましたっけ？",
-   "en": "",
+   "en": "Um, did Kumatan ever[n]introduce herself?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:19",
    "speaker": "tora",
    "jp": "あはは！",
-   "en": "",
+   "en": "Ahaha!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:20",
    "speaker": "tora",
    "jp": "らびたんからきいたんや",
-   "en": "",
+   "en": "I heard it from Rabitan.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:21",
    "speaker": "tora",
    "jp": "しんいりの　たぬきさんが[n]どうこうってな…",
-   "en": "",
+   "en": "Somethin' about a new[n]raccoon dog movin' in...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:22",
    "speaker": "kumatan",
    "jp": "らびたんめ～[n]くまたんは…",
-   "en": "",
+   "en": "Grr, that Rabitan~![n]Kumatan is a...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:23",
    "speaker": "tora",
    "jp": "クマやろ　見ればわかるわ",
-   "en": "",
+   "en": "A bear, right? I can[n]see that plain as day.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:24",
    "speaker": "kumatan",
    "jp": "わざわざ[n]あいにきてくれたんですか？",
-   "en": "",
+   "en": "Did you come all this way[n]just to see Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:25",
    "speaker": "tora",
    "jp": "そうや[n]しばらくの間らしいけど",
-   "en": "",
+   "en": "Sure did! I hear you're[n]only here for a spell,",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:26",
    "speaker": "tora",
    "jp": "遠いところから　きてくれたんや",
-   "en": "",
+   "en": "but ya came from[n]so far away, hon.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:27",
    "speaker": "tora",
    "jp": "なかようしてもらおうと[n]思ってな～",
-   "en": "",
+   "en": "So I figured you and me[n]oughta be friends~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:28",
    "speaker": "kumatan",
    "jp": "こちらこそ[n]よろしく　おねがいします",
-   "en": "",
+   "en": "Thank you! It's very[n]nice to meet you.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:29",
    "speaker": "tora",
    "jp": "れいぎ正しいエエ子やなぁ",
-   "en": "",
+   "en": "My, what a sweet,[n]polite lil' thing!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:30",
    "speaker": "tora",
    "jp": "わからへんコトあったら[n]ナンでも聞きや",
-   "en": "",
+   "en": "If there's anythin' ya[n]don't know, just ask.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:31",
    "speaker": "tora",
    "jp": "うちでよかったら[n]そうだんのるで～",
-   "en": "",
+   "en": "And if ya need advice,[n]I'm all ears, darlin'~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:32",
    "speaker": "kumatan",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:33",
    "speaker": "tora",
    "jp": "ほな　そろそろ帰るわ",
-   "en": "",
+   "en": "Well, I best be[n]headin' back now.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:34",
    "speaker": "tora",
    "jp": "らびたんとちがって",
-   "en": "",
+   "en": "I ain't like Rabitan.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:35",
    "speaker": "tora",
    "jp": "ながいこと[n]オリ空けとったらマズ…",
-   "en": "",
+   "en": "If my cage sits empty[n]too long, there'll be trou—",
    "box": "bubble"
   },
   {
@@ -259,7 +259,7 @@
    "speaker": "tora",
    "kind": "narration",
    "jp": "ト…トラが[n]だっそうしたぞー！！！！",
-   "en": "",
+   "en": "T-The tiger's[n]escaped!!!!",
    "box": "bubble"
   },
   {
@@ -267,28 +267,28 @@
    "speaker": "tora",
    "kind": "narration",
    "jp": "ふきんを　ふうさしろー！！",
-   "en": "",
+   "en": "Seal off the area!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:38",
    "speaker": "tora",
    "jp": "やっばー！！",
-   "en": "",
+   "en": "Uh-oh!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:39",
    "speaker": "tora",
    "jp": "ほなな[n]くまたん　またくるで！！",
-   "en": "",
+   "en": "See ya, Kumatan![n]I'll be back, hon!!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_a01:40",
    "speaker": "kumatan",
    "jp": "おねえさん…[n]いのちがけだなぁ",
-   "en": "",
+   "en": "Big Sis...[n]She risks her life for this.",
    "box": "bubble"
   }
  ]

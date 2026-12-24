@@ -4,21 +4,21 @@
    "id": "eve_sumo_a30:0",
    "speaker": "sumomo",
    "jp": "遊びにいきたいなあ",
-   "en": "",
+   "en": "I want to go out[n]and have fun...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a30:1",
    "speaker": "sumomo",
    "jp": "ねえねえ",
-   "en": "",
+   "en": "Hey, hey.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a30:2",
    "speaker": "sumomo",
    "jp": "代わりに店番[n]しててくれない？",
-   "en": "",
+   "en": "Could you watch[n]the shop for me?",
    "box": "shop"
   }
  ]

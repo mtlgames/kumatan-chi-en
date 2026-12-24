@@ -4,280 +4,280 @@
    "id": "eve_rabi_e03:0",
    "kind": "title",
    "jp": "あぶない作戦",
-   "en": "",
+   "en": "Risky Plans",
    "box": "title"
   },
   {
    "id": "eve_rabi_e03:1",
    "speaker": "kumatan",
    "jp": "う～ん",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:2",
    "speaker": "rabitan",
    "jp": "くまたん",
-   "en": "",
+   "en": "Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:3",
    "speaker": "rabitan",
    "jp": "ごきげんよう",
-   "en": "",
+   "en": "Good day to you.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:4",
    "speaker": "kumatan",
    "jp": "くま～♪",
-   "en": "",
+   "en": "Kumaaa~♪",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:5",
    "speaker": "rabitan",
    "jp": "おじゃま…[n]でなかった？",
-   "en": "",
+   "en": "I am not...[n]intruding, am I?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:6",
    "speaker": "kumatan",
    "jp": "ん～ん",
-   "en": "",
+   "en": "Nuh-uh.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:7",
    "speaker": "kumatan",
    "jp": "かんがえごとしてたの",
-   "en": "",
+   "en": "Kumatan was just thinking.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:8",
    "speaker": "rabitan",
    "jp": "かんがえごと？",
-   "en": "",
+   "en": "Thinking?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:9",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": "",
+   "en": "Yeah.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:10",
    "speaker": "kumatan",
    "jp": "ニンキモノになるほうほう！",
-   "en": "",
+   "en": "About how to get popular!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:11",
    "speaker": "rabitan",
    "jp": "それは[n]えいえんのテーマですわね～",
-   "en": "",
+   "en": "Ah, that is truly[n]the eternal question~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:12",
    "speaker": "kumatan",
    "jp": "いちおう[n]かんがえてみたんだけど…",
-   "en": "",
+   "en": "Kumatan did come up[n]with something...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:13",
    "speaker": "rabitan",
    "jp": "あら[n]それはたいしたものですわ",
-   "en": "",
+   "en": "My,[n]how very impressive.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:14",
    "speaker": "kumatan",
    "jp": "えへへ…",
-   "en": "",
+   "en": "Ehehe...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:15",
    "speaker": "rabitan",
    "jp": "どんな作戦ですの？",
-   "en": "",
+   "en": "What sort of plan is it?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:16",
    "speaker": "kumatan",
    "jp": "え～っとね…",
-   "en": "",
+   "en": "Ummm, well...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:17",
    "speaker": "rabitan",
    "jp": "たのしみですわ♪",
-   "en": "",
+   "en": "I can hardly wait♪",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:18",
    "speaker": "rabitan",
    "jp": "よい方法でしたら　",
-   "en": "",
+   "en": "If it is a good one,",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:19",
    "speaker": "rabitan",
    "jp": "ぜひ　さんこうに[n]させてもらいますわ",
-   "en": "",
+   "en": "I shall most certainly[n]make use of it myself.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:20",
    "speaker": "rabitan",
    "jp": "むふふ♪",
-   "en": "",
+   "en": "Mufufu♪",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:21",
    "speaker": "kumatan",
    "jp": "だいいちあん",
-   "en": "",
+   "en": "Plan number one!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:22",
    "speaker": "kumatan",
    "jp": "みみをかじられて　アオくなる～",
-   "en": "",
+   "en": "Get your ears bitten off[n]and turn blue~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:23",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:24",
    "speaker": "rabitan",
    "jp": "はぁ？",
-   "en": "",
+   "en": "Pardon?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:25",
    "speaker": "kumatan",
    "jp": "だいにあん",
-   "en": "",
+   "en": "Plan number two!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:26",
    "speaker": "kumatan",
    "jp": "アタマにアンコをつめる～",
-   "en": "",
+   "en": "Fill your head[n]with bean paste~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:27",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:28",
    "speaker": "kumatan",
    "jp": "だいさんあん",
-   "en": "",
+   "en": "Plan number three!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:29",
    "speaker": "kumatan",
    "jp": "サトシといっしょに[n]たびにでる～",
-   "en": "",
+   "en": "Set off on a journey[n]together with Ash~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:30",
    "speaker": "rabitan",
    "jp": "ちょっと待ってくださいなっ！",
-   "en": "",
+   "en": "Now wait just a moment!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:31",
    "speaker": "rabitan",
    "jp": "サトシってだれですの？",
-   "en": "",
+   "en": "Who on earth is Ash?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:32",
    "speaker": "kumatan",
    "jp": "だれだったかな…",
-   "en": "",
+   "en": "Who was he again...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:33",
    "speaker": "rabitan",
    "jp": "うさー！！",
-   "en": "",
+   "en": "Usaaa!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:34",
    "speaker": "rabitan",
    "jp": "どこかで聞いた話ばかりですわ！",
-   "en": "",
+   "en": "I have heard every one[n]of these somewhere before!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:35",
    "speaker": "kumatan",
    "jp": "やっぱりだめかな？",
-   "en": "",
+   "en": "So they're no good?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:36",
    "speaker": "rabitan",
    "jp": "だめにきまってますわ！",
-   "en": "",
+   "en": "Of course they are[n]no good!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:37",
    "speaker": "rabitan",
    "jp": "まじめに聞いたわたくしが[n]バカでしたわっ",
-   "en": "",
+   "en": "What a fool I was[n]to listen in earnest!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:38",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e03:39",
    "speaker": "kumatan",
    "jp": "おこられた…",
-   "en": "",
+   "en": "Kumatan got yelled at...",
    "box": "bubble"
   }
  ]

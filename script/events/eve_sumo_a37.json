@@ -4,42 +4,42 @@
    "id": "eve_sumo_a37:0",
    "speaker": "sumomo",
    "jp": "いらっしゃいませ",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a37:1",
    "speaker": "sumomo",
    "jp": "あら　お客様[n]もうしわけ[n]ありませんが",
-   "en": "",
+   "en": "Oh, I'm terribly[n]sorry, dear[n]customer...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a37:2",
    "speaker": "sumomo",
    "jp": "当店はいちげんさま[n]おことわりとなって[n]おります～",
-   "en": "",
+   "en": "...but our shop does[n]not serve[n]first-time guests~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a37:3",
    "speaker": "sumomo",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a37:4",
    "speaker": "sumomo",
    "jp": "いちげんじゃない[n]って？",
-   "en": "",
+   "en": "It's not your[n]first time?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a37:5",
    "speaker": "sumomo",
    "jp": "じょうだんだよ～",
-   "en": "",
+   "en": "I'm only joking~",
    "box": "shop"
   }
  ]

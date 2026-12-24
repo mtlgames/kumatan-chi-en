@@ -4,203 +4,203 @@
    "id": "eve_ushi_e01:0",
    "kind": "title",
    "jp": "やさしいひとたち",
-   "en": "",
+   "en": "Such Nice People",
    "box": "title"
   },
   {
    "id": "eve_ushi_e01:1",
    "speaker": "ushi",
    "jp": "あらぁ　くまたん",
-   "en": "",
+   "en": "Ohhh, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:2",
    "speaker": "ushi",
    "jp": "おさんぽ中？",
-   "en": "",
+   "en": "Out for a stroll?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:3",
    "speaker": "kumatan",
    "jp": "うん！",
-   "en": "",
+   "en": "Yep!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:4",
    "speaker": "ushi",
    "jp": "ここの　動物園は気に入った？",
-   "en": "",
+   "en": "Do you like it here[n]at the zoo?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:5",
    "speaker": "kumatan",
    "jp": "う～ん",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:6",
    "speaker": "kumatan",
    "jp": "まだ　きたばっかだし",
-   "en": "",
+   "en": "Kumatan only just[n]got here,",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:7",
    "speaker": "kumatan",
    "jp": "よくわからないくま…",
-   "en": "",
+   "en": "so it's too soon[n]to tell, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:8",
    "speaker": "ushi",
    "jp": "そうなの～",
-   "en": "",
+   "en": "Is that sooo~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:9",
    "speaker": "kumatan",
    "jp": "でも　いいヒトがおおくて[n]うれしいな",
-   "en": "",
+   "en": "But lots of people are nice,[n]so Kumatan's happy.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:10",
    "speaker": "kumatan",
    "jp": "すきになれそうだよ～♪",
-   "en": "",
+   "en": "Kumatan might really[n]get to like it here~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:11",
    "speaker": "ushi",
    "jp": "それはよかったわ～",
-   "en": "",
+   "en": "Well, isn't that lovely~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:12",
    "speaker": "ushi",
    "jp": "でもね～",
-   "en": "",
+   "en": "But you know~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:13",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:14",
    "speaker": "ushi",
    "jp": "人なんて　やさしいのは[n]最初だけよ～",
-   "en": "",
+   "en": "People are only nice[n]in the beginning~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:15",
    "speaker": "kumatan",
    "jp": "く　くま…",
-   "en": "",
+   "en": "K-kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:16",
    "speaker": "ushi",
    "jp": "なれてきちゃったら～[n]生ゴミのように…",
-   "en": "",
+   "en": "Once they're used to you~[n]then, like kitchen scraps...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:17",
    "speaker": "ushi",
    "jp": "ポイされる…",
-   "en": "",
+   "en": "out you go...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:18",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:19",
    "speaker": "ushi",
    "jp": "あらやだ　わたしったら～",
-   "en": "",
+   "en": "Oh dear, listen to me~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:20",
    "speaker": "ushi",
    "jp": "くまたんを不安に[n]させちゃったかしら？",
-   "en": "",
+   "en": "Did I make you[n]worry, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:21",
    "speaker": "kumatan",
    "jp": "だ　だいじょうぶだよ",
-   "en": "",
+   "en": "N-no, Kumatan's okay.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:22",
    "speaker": "ushi",
    "jp": "ゴメンなさいね～",
-   "en": "",
+   "en": "I'm so sorry~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:23",
    "speaker": "ushi",
    "jp": "わたし　ぽややんとしてるから…",
-   "en": "",
+   "en": "I'm just a bit of[n]a fluffy-head...",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:24",
    "speaker": "kumatan",
    "jp": "ぽや？",
-   "en": "",
+   "en": "Fluffy?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:25",
    "speaker": "ushi",
    "jp": "まあ　こんな時間",
-   "en": "",
+   "en": "My, look at the time.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:26",
    "speaker": "ushi",
    "jp": "くまたん　またね～",
-   "en": "",
+   "en": "See you later, Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:27",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_e01:28",
    "speaker": "kumatan",
    "jp": "あれ　ぽややんっていうの？",
-   "en": "",
+   "en": "Huh? Is that what[n]you call fluffy?",
    "box": "bubble"
   }
  ]

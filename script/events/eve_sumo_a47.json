@@ -4,28 +4,28 @@
    "id": "eve_sumo_a47:0",
    "speaker": "sumomo",
    "jp": "海にいきたいなあ～",
-   "en": "",
+   "en": "I want to go to[n]the beach~",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a47:1",
    "speaker": "sumomo",
    "jp": "とは思うんだけど",
-   "en": "",
+   "en": "At least, I'd like[n]to, but...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a47:2",
    "speaker": "sumomo",
    "jp": "日焼けとか[n]気になるから",
-   "en": "",
+   "en": "I worry about[n]things like[n]sunburn.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a47:3",
    "speaker": "sumomo",
    "jp": "なかなかいけない[n]のよね",
-   "en": "",
+   "en": "So I never quite[n]make it there.",
    "box": "shop"
   }
  ]

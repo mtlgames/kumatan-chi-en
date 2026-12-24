@@ -4,77 +4,77 @@
    "id": "eve_saru_g01:0",
    "kind": "title",
    "jp": "若いのには負けんぞい",
-   "en": "",
+   "en": "No Whelp Beats Me!",
    "box": "title"
   },
   {
    "id": "eve_saru_g01:1",
    "speaker": "saruji",
    "jp": "最近ネコが[n]園内をうろついておるの～",
-   "en": "",
+   "en": "There's a cat prowlin'[n]round the zoo lately~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:2",
    "speaker": "kumatan",
    "jp": "ねこくんのことかな？",
-   "en": "",
+   "en": "You mean Neko-kun?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:3",
    "speaker": "saruji",
    "jp": "そうそう あいつじゃあいつ",
-   "en": "",
+   "en": "Aye, aye, that's him![n]That's the one!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:4",
    "speaker": "kumatan",
    "jp": "なにしにきてるんだろね～",
-   "en": "",
+   "en": "Wonder what he's here for~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:5",
    "speaker": "saruji",
    "jp": "あいつはきっと[n]ワシのポストを狙っておるんじゃ",
-   "en": "",
+   "en": "He's after my position,[n]I'm sure of it.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:6",
    "speaker": "kumatan",
    "jp": "ポスト？",
-   "en": "",
+   "en": "Your position?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:7",
    "speaker": "saruji",
    "jp": "だってほら　わし…",
-   "en": "",
+   "en": "Well, ye know, I've got...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:8",
    "speaker": "saruji",
    "jp": "ジャネーズ顔じゃん？",
-   "en": "",
+   "en": "that boy-band face, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:9",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": "",
+   "en": "Sarujii...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g01:10",
    "speaker": "kumatan",
    "jp": "ボケるには[n]まだはやいよ…",
-   "en": "",
+   "en": "It's too early for you[n]to be going senile...",
    "box": "bubble"
   }
  ]

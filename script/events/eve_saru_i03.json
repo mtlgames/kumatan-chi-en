@@ -4,140 +4,140 @@
    "id": "eve_saru_i03:0",
    "kind": "title",
    "jp": "たべられません",
-   "en": "",
+   "en": "Not for Eating",
    "box": "title"
   },
   {
    "id": "eve_saru_i03:1",
    "speaker": "kumatan",
    "jp": "ねえねえ　さるじぃ",
-   "en": "",
+   "en": "Hey, hey, Sarujii!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:2",
    "speaker": "kumatan",
    "jp": "サルだんごっておいしいの？",
-   "en": "",
+   "en": "Are monkey dumplings[n]yummy?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:3",
    "speaker": "saruji",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "Haah...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:4",
    "speaker": "saruji",
    "jp": "くまたんは食うことばかり[n]考えておるようじゃのぅ",
-   "en": "",
+   "en": "All ye ever think about[n]is eatin', eh, Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:5",
    "speaker": "kumatan",
    "jp": "えへへ…",
-   "en": "",
+   "en": "Ehehe...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:6",
    "speaker": "saruji",
    "jp": "サルだんごは[n]人間でいうところの",
-   "en": "",
+   "en": "A monkey dumplin' is what[n]humans would call",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:7",
    "speaker": "saruji",
    "jp": "おしくらまんじゅう　じゃよ",
-   "en": "",
+   "en": "a group hug, I tell ye.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:8",
    "speaker": "saruji",
    "jp": "寒い時に　数匹で固まって[n]寒さをしのぐんじゃぞい",
-   "en": "",
+   "en": "When it's cold, we huddle[n]in a ball to keep warm.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:9",
    "speaker": "kumatan",
    "jp": "なんだ…",
-   "en": "",
+   "en": "Oh...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:10",
    "speaker": "kumatan",
    "jp": "たべものじゃないんだね",
-   "en": "",
+   "en": "So it's not food.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:11",
    "speaker": "saruji",
    "jp": "そうじゃよ",
-   "en": "",
+   "en": "That it's not, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:12",
    "speaker": "kumatan",
    "jp": "あは♪",
-   "en": "",
+   "en": "Aha♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:13",
    "speaker": "saruji",
    "jp": "ウキッ♪",
-   "en": "",
+   "en": "Ook♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:14",
    "speaker": "kumatan",
    "jp": "あははは♪",
-   "en": "",
+   "en": "Ahahaha♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:15",
    "speaker": "saruji",
    "jp": "ほっほっほっほ♪",
-   "en": "",
+   "en": "Hohohoho♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:16",
    "speaker": "kumatan",
    "jp": "そうだよね～[n]サルってスジばってて…",
-   "en": "",
+   "en": "Yeah, that makes sense~[n]Monkeys are all stringy...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:17",
    "speaker": "kumatan",
    "jp": "おいしくなさそうだもんね♪",
-   "en": "",
+   "en": "They wouldn't be[n]yummy at all♪",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:18",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_saru_i03:19",
    "speaker": "saruji",
    "jp": "そんな感想はいらん…",
-   "en": "",
+   "en": "I could've done without[n]that opinion, lass...",
    "box": "bubble"
   }
  ]

@@ -4,70 +4,70 @@
    "id": "eve_rabi_e01:0",
    "kind": "title",
    "jp": "おいしそうなコイビト",
-   "en": "",
+   "en": "A Tasty Sweetheart",
    "box": "title"
   },
   {
    "id": "eve_rabi_e01:1",
    "speaker": "kumatan",
    "jp": "ねえねえ　らびたん",
-   "en": "",
+   "en": "Hey, hey, Rabitan.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:2",
    "speaker": "rabitan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:3",
    "speaker": "kumatan",
    "jp": "りそうの　こいびとって[n]どんなヒト？",
-   "en": "",
+   "en": "What's your ideal[n]sweetheart like?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:4",
    "speaker": "rabitan",
    "jp": "そうですわね～",
-   "en": "",
+   "en": "Let me see~",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:5",
    "speaker": "rabitan",
    "jp": "大きくてたよりがいがあって",
-   "en": "",
+   "en": "Someone big, someone[n]I can rely upon...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:6",
    "speaker": "rabitan",
    "jp": "それでいて毛なみが良い方が…",
-   "en": "",
+   "en": "and yet with a truly[n]splendid coat of fur...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:7",
    "speaker": "kumatan",
    "jp": "じゅるり",
-   "en": "",
+   "en": "Slurp.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:8",
    "speaker": "rabitan",
    "jp": "…なんですの？",
-   "en": "",
+   "en": "...What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_e01:9",
    "speaker": "kumatan",
    "jp": "な　なんでもないよ",
-   "en": "",
+   "en": "N-nothing at all.",
    "box": "bubble"
   }
  ]

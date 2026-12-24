@@ -4,70 +4,70 @@
    "id": "eve_neko_d03:0",
    "kind": "title",
    "jp": "草食ねこくん",
-   "en": "",
+   "en": "Herbivore Neko-kun",
    "box": "title"
   },
   {
    "id": "eve_neko_d03:1",
    "speaker": "nekokun",
    "jp": "もぐもぐ",
-   "en": "",
+   "en": "Munch munch",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:2",
    "speaker": "kumatan",
    "jp": "ねこくん　なにたべてるの？",
-   "en": "",
+   "en": "What are you eating,[n]Neko-kun?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:3",
    "speaker": "nekokun",
    "jp": "もぐもぐ",
-   "en": "",
+   "en": "Munch munch",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:4",
    "speaker": "kumatan",
    "jp": "くさっておいしいの？",
-   "en": "",
+   "en": "Is grass yummy?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:5",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:6",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:7",
    "speaker": "nekokun",
    "jp": "げえほっ！！",
-   "en": "",
+   "en": "Bleeegh!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:8",
    "speaker": "kumatan",
    "jp": "ぎゃあああああああ！！",
-   "en": "",
+   "en": "Gyaaaaaaaaah!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_d03:9",
    "speaker": "nekokun",
    "jp": "やっと出たぜ…[n]毛玉がよ",
-   "en": "",
+   "en": "Finally got it out...[n]Dang hairball.",
    "box": "bubble"
   }
  ]

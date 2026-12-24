@@ -4,105 +4,105 @@
    "id": "eve_magu_a23:0",
    "kind": "title",
    "jp": "血液型",
-   "en": "",
+   "en": "Blood Types",
    "box": "title"
   },
   {
    "id": "eve_magu_a23:1",
    "speaker": "maguro",
    "jp": "まぐろうです",
-   "en": "",
+   "en": "It's Maguro.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:2",
    "speaker": "maguro",
    "jp": "そうそう　この前[n]テレビで知ったのですが",
-   "en": "",
+   "en": "So, like, I learned this[n]on TV the other day.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:3",
    "speaker": "maguro",
    "jp": "ネコの血液型って[n]ほとんどがＡ型だそうですね",
-   "en": "",
+   "en": "Almost all cats[n]have type A blood.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:4",
    "speaker": "maguro",
    "jp": "ちなみに　Ｏ型はないそうですよ",
-   "en": "",
+   "en": "And there's no type O[n]at all, ya know.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:5",
    "speaker": "maguro",
    "jp": "ウサギもＯ型がなく[n]ウシはほぼＢ型だけですね",
-   "en": "",
+   "en": "Rabbits have no type O either,[n]and cows are mostly type B.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:6",
    "speaker": "maguro",
    "jp": "日本ザルはＡ型がないとか",
-   "en": "",
+   "en": "And Japanese monkeys[n]have, like, no type A.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:7",
    "speaker": "maguro",
    "jp": "クマとトラは…",
-   "en": "",
+   "en": "As for bears and tigers...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:8",
    "speaker": "maguro",
    "jp": "ちょっとわからないですね～",
-   "en": "",
+   "en": "I, uhh, don't really know~",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:9",
    "speaker": "maguro",
    "jp": "魚…ですか？",
-   "en": "",
+   "en": "Fish, you say?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:10",
    "speaker": "maguro",
    "jp": "Ａ型しかいないようですね",
-   "en": "",
+   "en": "Looks like they've[n]only got type A.",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:11",
    "speaker": "maguro",
    "jp": "ぼく？",
-   "en": "",
+   "en": "Me?",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:12",
    "speaker": "maguro",
    "jp": "Ａ型ですが…",
-   "en": "",
+   "en": "I'm type A, but...",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:13",
    "speaker": "maguro",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_magu_a23:14",
    "speaker": "maguro",
    "jp": "それがどうかしましたか？",
-   "en": "",
+   "en": "What about it?",
    "box": "bubble"
   }
  ]

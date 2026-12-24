@@ -4,140 +4,140 @@
    "id": "eve_ushi_j02:0",
    "kind": "title",
    "jp": "ごめんなさい！",
-   "en": "",
+   "en": "I'm Sorry!",
    "box": "title"
   },
   {
    "id": "eve_ushi_j02:1",
    "speaker": "kumatan",
    "jp": "おねーさん！",
-   "en": "",
+   "en": "Big Siiis!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:2",
    "speaker": "ushi",
    "jp": "あら　すごくうれしそ～ね～♪",
-   "en": "",
+   "en": "Oh, you look[n]so very happy~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:3",
    "speaker": "ushi",
    "jp": "いいことあったの～？",
-   "en": "",
+   "en": "Did something[n]nice happen~?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:4",
    "speaker": "kumatan",
    "jp": "そうじゃないけど～",
-   "en": "",
+   "en": "Not really~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:5",
    "speaker": "kumatan",
    "jp": "さいきん[n]ジュージツしているんだ～",
-   "en": "",
+   "en": "Life's just been[n]so full lately~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:6",
    "speaker": "ushi",
    "jp": "あらあら　絶好調？",
-   "en": "",
+   "en": "My, my, on top[n]of the world?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:7",
    "speaker": "kumatan",
    "jp": "たのしいよ",
-   "en": "",
+   "en": "Kumatan's having fun.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:8",
    "speaker": "kumatan",
    "jp": "おねえさんは？",
-   "en": "",
+   "en": "How about you, Big Sis?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:9",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:10",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:11",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:12",
    "speaker": "kumatan",
    "jp": "く…くま？",
-   "en": "",
+   "en": "K...kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:13",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:14",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:15",
    "speaker": "ushi",
    "jp": "ちっ！",
-   "en": "",
+   "en": "Tch!",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:16",
    "speaker": "kumatan",
    "jp": "？？？？",
-   "en": "",
+   "en": "????",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:17",
    "speaker": "ushi",
    "jp": "たのしいわよ～♪",
-   "en": "",
+   "en": "I'm having fun too~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:18",
    "speaker": "kumatan",
    "jp": "ほ…ホント？",
-   "en": "",
+   "en": "R...really?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_j02:19",
    "speaker": "kumatan",
    "jp": "なんか[n]そんなカオじゃなかったけど？",
-   "en": "",
+   "en": "That's not what[n]your face said...",
    "box": "bubble"
   }
  ]

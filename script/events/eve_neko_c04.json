@@ -4,175 +4,175 @@
    "id": "eve_neko_c04:0",
    "kind": "title",
    "jp": "生きるチカラ",
-   "en": "",
+   "en": "Survival Skills",
    "box": "title"
   },
   {
    "id": "eve_neko_c04:1",
    "speaker": "kumatan",
    "jp": "ん？　ねこくんニオうよ？",
-   "en": "",
+   "en": "Hm? Neko-kun, you smell.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:2",
    "speaker": "nekokun",
    "jp": "にゃにゃ？",
-   "en": "",
+   "en": "Nya-nya?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:3",
    "speaker": "nekokun",
    "jp": "ああ　このニオイか？",
-   "en": "",
+   "en": "Oh, ya mean this smell?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:4",
    "speaker": "kumatan",
    "jp": "ナマぐざい～",
-   "en": "",
+   "en": "So fishy~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:5",
    "speaker": "nekokun",
    "jp": "にゃはは♪",
-   "en": "",
+   "en": "Nyahaha♪",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:6",
    "speaker": "nekokun",
    "jp": "これはサンマのニオイだぜ！",
-   "en": "",
+   "en": "That there's the smell[n]of saury!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:7",
    "speaker": "kumatan",
    "jp": "おさかな？",
-   "en": "",
+   "en": "Like the fish?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:8",
    "speaker": "nekokun",
    "jp": "ほかに[n]なんのサンマがあるってんだよ…",
-   "en": "",
+   "en": "What other kinda saury[n]would it be...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:9",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:10",
    "speaker": "kumatan",
    "jp": "ねこくんは[n]さかなつかまえるんだ～",
-   "en": "",
+   "en": "So you catch fish,[n]Neko-kun~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:11",
    "speaker": "nekokun",
    "jp": "そんなわけニャイだろ",
-   "en": "",
+   "en": "Nya way I'd do that.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:12",
    "speaker": "nekokun",
    "jp": "しっけいしてきたのさ！",
-   "en": "",
+   "en": "I helped myself to it!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:13",
    "speaker": "kumatan",
    "jp": "しっけい？",
-   "en": "",
+   "en": "Helped yourself?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:14",
    "speaker": "nekokun",
    "jp": "きんじょの[n]イソノさんちの台所から",
-   "en": "",
+   "en": "From the kitchen at[n]the Isonos' place nearby.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:15",
    "speaker": "nekokun",
    "jp": "チョチョイとにゃ",
-   "en": "",
+   "en": "Quick as a flash, nya.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:16",
    "speaker": "kumatan",
    "jp": "わ！！",
-   "en": "",
+   "en": "Wah!!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:17",
    "speaker": "kumatan",
    "jp": "いけないことだよ！",
-   "en": "",
+   "en": "But that's bad!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:18",
    "speaker": "nekokun",
    "jp": "いけないだろうがナンだろうが…",
-   "en": "",
+   "en": "Bad or not, who cares...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:19",
    "speaker": "nekokun",
    "jp": "生きるためには[n]ヒツヨウなこともあるぜ！",
-   "en": "",
+   "en": "sometimes ya gotta do it[n]to survive!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:20",
    "speaker": "kumatan",
    "jp": "たしかに…",
-   "en": "",
+   "en": "That's true...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:21",
    "speaker": "kumatan",
    "jp": "いきるためには[n]キレイゴトはいえないかも…",
-   "en": "",
+   "en": "You can't always be good[n]if you want to survive...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:22",
    "speaker": "nekokun",
    "jp": "もしものときは　オレに言えよ",
-   "en": "",
+   "en": "If ya ever need it,[n]just say the word.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:23",
    "speaker": "nekokun",
    "jp": "生きるすべを[n]デンジュしてやるぜ！",
-   "en": "",
+   "en": "I'll teach ya[n]the art of survival!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_c04:24",
    "speaker": "kumatan",
    "jp": "クマとしてみちを[n]ふみはずしたらね…",
-   "en": "",
+   "en": "If Kumatan ever strays[n]from the path of the bear...",
    "box": "bubble"
   }
  ]

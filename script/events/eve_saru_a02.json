@@ -4,196 +4,196 @@
    "id": "eve_saru_a02:0",
    "kind": "title",
    "jp": "フシンシャ発見",
-   "en": "",
+   "en": "Shady Type Spotted",
    "box": "title"
   },
   {
    "id": "eve_saru_a02:1",
    "speaker": "saruji",
    "jp": "おお　くまたん！！",
-   "en": "",
+   "en": "Ohh, Kumatan, lass!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:2",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": "",
+   "en": "Sarujii...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:3",
    "speaker": "kumatan",
    "jp": "ひまそうだねぇ～",
-   "en": "",
+   "en": "You sure look bored~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:4",
    "speaker": "saruji",
    "jp": "ひまじゃないぞい！",
-   "en": "",
+   "en": "Bored? Not I, lass!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:5",
    "speaker": "saruji",
    "jp": "園内をみまわっておるのじゃよ",
-   "en": "",
+   "en": "I'm out patrollin'[n]the zoo, I tell ye.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:6",
    "speaker": "kumatan",
    "jp": "なんで～？",
-   "en": "",
+   "en": "How come~?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:7",
    "speaker": "saruji",
    "jp": "な　なんでって…",
-   "en": "",
+   "en": "H-How come, ye ask...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:8",
    "speaker": "saruji",
    "jp": "フシンシャが　いたら[n]キケンじゃろ？",
-   "en": "",
+   "en": "It'd be dangerous if some[n]shady type got in, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:9",
    "speaker": "kumatan",
    "jp": "たしかに…",
-   "en": "",
+   "en": "Yeah, it sure would...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:10",
    "speaker": "saruji",
    "jp": "ワシをそんな目でみるな～",
-   "en": "",
+   "en": "Don't ye look at me[n]with those eyes, lass!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:11",
    "speaker": "kumatan",
    "jp": "じじーっ",
-   "en": "",
+   "en": "Staaaare... Geeeezer...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:12",
    "speaker": "saruji",
    "jp": "うぐぐ…悲しいのぉ",
-   "en": "",
+   "en": "Urgh...[n]Ye wound me, lass...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:13",
    "speaker": "saruji",
    "jp": "生き物が　生きていけば",
-   "en": "",
+   "en": "As long as creatures[n]live their lives,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:14",
    "speaker": "saruji",
    "jp": "かならず[n]ゴカイは生まれるモノじゃ",
-   "en": "",
+   "en": "misunderstandin's[n]are bound to be born.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:15",
    "speaker": "kumatan",
    "jp": "さるじぃ…",
-   "en": "",
+   "en": "Sarujii...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:16",
    "speaker": "saruji",
    "jp": "しかし　ワシはへこたれんよ",
-   "en": "",
+   "en": "But I'll not lose heart,[n]by gum.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:17",
    "speaker": "saruji",
    "jp": "ゴカイをといてこそ",
-   "en": "",
+   "en": "For it's only when they're[n]cleared up, I tell ye,",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:18",
    "speaker": "saruji",
    "jp": "シンライが[n]生まれるのじゃからの…",
-   "en": "",
+   "en": "that trust[n]can be born...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:19",
    "speaker": "kumatan",
    "jp": "はい　これ",
-   "en": "",
+   "en": "Here, this is yours.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:20",
    "speaker": "saruji",
    "jp": "おお！！",
-   "en": "",
+   "en": "Ohh!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:21",
    "speaker": "saruji",
    "jp": "失くしたと思った[n]ワシの　ヒゾウコレクション！！",
-   "en": "",
+   "en": "My treasured collection![n]I thought I'd lost it!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:22",
    "speaker": "saruji",
    "jp": "どこでひろ…った…",
-   "en": "",
+   "en": "Where did ye... find...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:23",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kumaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:24",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉっ…",
-   "en": "",
+   "en": "Hohoho...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:25",
    "speaker": "saruji",
    "jp": "さらばじゃ！",
-   "en": "",
+   "en": "Fare ye well!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:26",
    "speaker": "kumatan",
    "jp": "あ！！",
-   "en": "",
+   "en": "Ah!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_a02:27",
    "speaker": "kumatan",
    "jp": "にげた…",
-   "en": "",
+   "en": "He ran away...",
    "box": "bubble"
   }
  ]

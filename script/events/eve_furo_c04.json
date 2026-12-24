@@ -4,77 +4,77 @@
    "id": "eve_furo_c04:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_c04:1",
    "speaker": "tora",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "Whew...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:2",
    "speaker": "tora",
    "jp": "ねてしまいそうやなぁ",
-   "en": "",
+   "en": "I could fall asleep[n]right here, hon~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:4",
    "speaker": "tora",
    "jp": "ん…",
-   "en": "",
+   "en": "Hm...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:5",
    "speaker": "tora",
    "jp": "そうや　くまたん",
-   "en": "",
+   "en": "Say, Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:6",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": "",
+   "en": "What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:7",
    "speaker": "tora",
    "jp": "いまのショーのことやけどな…",
-   "en": "",
+   "en": "'Bout that show[n]you're doin' now...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:8",
    "speaker": "kumatan",
    "jp": "どきどき…",
-   "en": "",
+   "en": "Ba-dump, ba-dump...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:9",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:10",
    "speaker": "tora",
    "jp": "ん～となぁ",
-   "en": "",
+   "en": "Weeell now...",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "tora",
    "kind": "variant 1",
    "jp": "ぜんぜんいけるで[n]がんばりや！",
-   "en": "",
+   "en": "It's still goin' strong![n]Go get 'em, darlin'!",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "tora",
    "kind": "variant 2",
    "jp": "うん…[n]まだまだ大丈夫ちゃうか？",
-   "en": "",
+   "en": "Yep... I reckon it's got[n]plenty of life left in it.",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "tora",
    "kind": "variant 3",
    "jp": "まぁ…[n]あきられてはいないよーやな～",
-   "en": "",
+   "en": "Well... Don't look like[n]they're sick of it yet~",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "tora",
    "kind": "variant 4",
    "jp": "そろそろ…[n]ちゃうもんに変えたらどうや？",
-   "en": "",
+   "en": "Ain't it about time...[n]you switched to a new one?",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "tora",
    "kind": "variant 5",
    "jp": "言うのもなんやけど…[n]メッチャあきられてんで！",
-   "en": "",
+   "en": "Hate to say it, hon, but...[n]they're plumb sick of it!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": "",
+   "en": "Thank you! Kumatan'll[n]keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:18",
    "speaker": "tora",
    "jp": "あはは…",
-   "en": "",
+   "en": "Ahaha...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:19",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:20",
    "speaker": "tora",
    "jp": "そろそろ　でるわ…",
-   "en": "",
+   "en": "Reckon it's 'bout time[n]we got out...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_c04:21",
    "speaker": "kumatan",
    "jp": "そうだね～",
-   "en": "",
+   "en": "Yeah, let's~",
    "box": "bubble"
   }
  ]

@@ -4,14 +4,14 @@
    "id": "eve_sumo_a28:0",
    "speaker": "sumomo",
    "jp": "いらっしゃい",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a28:1",
    "speaker": "sumomo",
    "jp": "ごめん[n]今いそがしいから[n]あとでね",
-   "en": "",
+   "en": "Sorry, I'm busy[n]right now.[n]Later, okay?",
    "box": "shop"
   }
  ]

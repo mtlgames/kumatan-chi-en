@@ -4,28 +4,28 @@
    "id": "eve_sumo_a65:0",
    "speaker": "sumomo",
    "jp": "いらっしゃいませ",
-   "en": "",
+   "en": "Welcome!",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a65:1",
    "speaker": "sumomo",
    "jp": "おいしい[n]牛乳はいかが？",
-   "en": "",
+   "en": "How about some[n]delicious milk?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a65:2",
    "speaker": "sumomo",
    "jp": "ここの牛乳は[n]園内の牧場で[n]とれたものだから",
-   "en": "",
+   "en": "Our milk comes from[n]the pasture right[n]here in the zoo.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a65:3",
    "speaker": "sumomo",
    "jp": "とっても新鮮なの",
-   "en": "",
+   "en": "So it's really[n]fresh.",
    "box": "shop"
   }
  ]

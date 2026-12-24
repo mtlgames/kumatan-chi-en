@@ -4,105 +4,105 @@
    "id": "eve_neko_f03:0",
    "kind": "title",
    "jp": "失礼にゃ！",
-   "en": "",
+   "en": "How Rude, Nya!",
    "box": "title"
   },
   {
    "id": "eve_neko_f03:1",
    "speaker": "kumatan",
    "jp": "くまたんはね～",
-   "en": "",
+   "en": "You know, Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:2",
    "speaker": "kumatan",
    "jp": "クロネコさんも[n]ミケネコさんもスキくま～",
-   "en": "",
+   "en": "likes black cats[n]and calico cats, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:3",
    "speaker": "nekokun",
    "jp": "なんだよ　やぶからぼうに…",
-   "en": "",
+   "en": "Where'd that[n]come from...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:4",
    "speaker": "kumatan",
    "jp": "ミケさんって[n]ほとんど　メスなんだってね～",
-   "en": "",
+   "en": "They say calicos[n]are almost all girls~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:5",
    "speaker": "nekokun",
    "jp": "そうなのか？",
-   "en": "",
+   "en": "That so?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:6",
    "speaker": "kumatan",
    "jp": "オスでミケだと[n]コウフクをよぶってきいたよ？",
-   "en": "",
+   "en": "And a boy calico's[n]supposed to be good luck.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:7",
    "speaker": "nekokun",
    "jp": "へえー",
-   "en": "",
+   "en": "Huhhh.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:8",
    "speaker": "nekokun",
    "jp": "そうなんだ",
-   "en": "",
+   "en": "Ya don't say.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:9",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:10",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:11",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:12",
    "speaker": "nekokun",
    "jp": "…なんだよ",
-   "en": "",
+   "en": "...What?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:13",
    "speaker": "kumatan",
    "jp": "クロネコは　まえをよこぎると[n]フコウをヨブんだっけ？",
-   "en": "",
+   "en": "Isn't it bad luck if a black[n]cat crosses your path?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_f03:14",
    "speaker": "nekokun",
    "jp": "うるせえっ！！",
-   "en": "",
+   "en": "Shut your trap!!",
    "box": "bubble"
   }
  ]

@@ -4,84 +4,84 @@
    "id": "eve_ushi_i03:0",
    "kind": "title",
    "jp": "気にしないらしい",
-   "en": "",
+   "en": "She Doesn't Mind",
    "box": "title"
   },
   {
    "id": "eve_ushi_i03:1",
    "speaker": "kumatan",
    "jp": "おねえさんは[n]テレビとか　みたりするの？",
-   "en": "",
+   "en": "Big Sis, do you ever[n]watch TV?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:2",
    "speaker": "ushi",
    "jp": "見るわよ～",
-   "en": "",
+   "en": "I do~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:3",
    "speaker": "kumatan",
    "jp": "どんな　ばんぐみがすきですか？",
-   "en": "",
+   "en": "What kind of shows[n]do you like?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:4",
    "speaker": "ushi",
    "jp": "うた…かな？",
-   "en": "",
+   "en": "Music... I suppose?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:5",
    "speaker": "ushi",
    "jp": "モームスとかカワイイわよね～",
-   "en": "",
+   "en": "Moo-Musu and such[n]are so cute, aren't they~",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:6",
    "speaker": "kumatan",
    "jp": "モーモームスメですか？",
-   "en": "",
+   "en": "You mean[n]Moo-Moo Musume?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:7",
    "speaker": "ushi",
    "jp": "そうそう",
-   "en": "",
+   "en": "Yes, yes.",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:8",
    "speaker": "ushi",
    "jp": "彼女たちからは[n]元気もらうわ～♪",
-   "en": "",
+   "en": "Those girls always[n]perk me right up~♪",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:9",
    "speaker": "kumatan",
    "jp": "ヤキニクソングばかりですけど？",
-   "en": "",
+   "en": "But all their songs[n]are about grilled beef?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:10",
    "speaker": "ushi",
    "jp": "それがどうしたの？",
-   "en": "",
+   "en": "What about it?",
    "box": "bubble"
   },
   {
    "id": "eve_ushi_i03:11",
    "speaker": "kumatan",
    "jp": "なんでもないです…",
-   "en": "",
+   "en": "Oh, nothing...",
    "box": "bubble"
   }
  ]

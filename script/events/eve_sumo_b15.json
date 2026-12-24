@@ -4,28 +4,28 @@
    "id": "eve_sumo_b15:0",
    "speaker": "sumomo",
    "jp": "そうそう知ってる？",
-   "en": "",
+   "en": "Oh, did you know?",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b15:1",
    "speaker": "sumomo",
    "jp": "たまに[n]うさぎ小屋から",
-   "en": "",
+   "en": "Sometimes, from[n]the rabbit hutch...",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b15:2",
    "speaker": "sumomo",
    "jp": "呪文みたいなのが[n]聞こえてくるよね",
-   "en": "",
+   "en": "...you can hear[n]something like[n]a magic chant.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_b15:3",
    "speaker": "sumomo",
    "jp": "へんなウワサが[n]たたなきゃイイけど",
-   "en": "",
+   "en": "I hope it doesn't[n]start any strange[n]rumors.",
    "box": "shop"
   }
  ]

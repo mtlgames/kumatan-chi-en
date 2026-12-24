@@ -4,140 +4,140 @@
    "id": "eve_tora_e01:0",
    "kind": "title",
    "jp": "ダイエットくま！",
-   "en": "",
+   "en": "Diet Time, Kuma!",
    "box": "title"
   },
   {
    "id": "eve_tora_e01:1",
    "speaker": "tora",
    "jp": "おっす　くまたん！",
-   "en": "",
+   "en": "Howdy, Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:2",
    "speaker": "kumatan",
    "jp": "おねえさん…",
-   "en": "",
+   "en": "Big Sis...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:3",
    "speaker": "tora",
    "jp": "どないしたんや",
-   "en": "",
+   "en": "What's the matter, hon?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:4",
    "speaker": "tora",
    "jp": "しけた顔して！",
-   "en": "",
+   "en": "That's one gloomy face!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:5",
    "speaker": "kumatan",
    "jp": "じつは",
-   "en": "",
+   "en": "Well, you see...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:6",
    "speaker": "tora",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:7",
    "speaker": "kumatan",
    "jp": "たいじゅうが　ふえた～",
-   "en": "",
+   "en": "Kumatan gained weight~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:8",
    "speaker": "tora",
    "jp": "はぁ？",
-   "en": "",
+   "en": "Huh?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:9",
    "speaker": "kumatan",
    "jp": "ふとったくま…",
-   "en": "",
+   "en": "Kumatan got fat, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:10",
    "speaker": "tora",
    "jp": "あ…ああ　だいじょうぶや",
-   "en": "",
+   "en": "Oh... Oh, that?[n]You'll be fine, darlin'.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:11",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:12",
    "speaker": "tora",
    "jp": "くまたんは若いから",
-   "en": "",
+   "en": "You're young, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:13",
    "speaker": "tora",
    "jp": "ちょっと運動すれば　やせるで",
-   "en": "",
+   "en": "A lil' exercise[n]and it'll melt right off.",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:14",
    "speaker": "kumatan",
    "jp": "ホント？",
-   "en": "",
+   "en": "Really?",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:15",
    "speaker": "tora",
    "jp": "ウソはいわへん！",
-   "en": "",
+   "en": "I don't tell no lies!",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:16",
    "speaker": "kumatan",
    "jp": "よかった～",
-   "en": "",
+   "en": "Thank goodness~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:17",
    "speaker": "kumatan",
    "jp": "あんしんしたら　おなかすいた～",
-   "en": "",
+   "en": "What a relief! Now[n]Kumatan's hungry~",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:18",
    "speaker": "kumatan",
    "jp": "かくしておいた[n]ハチミツたべよっと♪",
-   "en": "",
+   "en": "Time to eat the honey[n]Kumatan hid away♪",
    "box": "bubble"
   },
   {
    "id": "eve_tora_e01:19",
    "speaker": "tora",
    "jp": "それが　原因とちゃうんか？",
-   "en": "",
+   "en": "Ain't that what's[n]causin' it, hon?",
    "box": "bubble"
   }
  ]

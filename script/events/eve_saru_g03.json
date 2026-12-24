@@ -4,77 +4,77 @@
    "id": "eve_saru_g03:0",
    "kind": "title",
    "jp": "さるじいのなやみ",
-   "en": "",
+   "en": "Sarujii's Worry",
    "box": "title"
   },
   {
    "id": "eve_saru_g03:1",
    "speaker": "saruji",
    "jp": "くまたんや",
-   "en": "",
+   "en": "Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:2",
    "speaker": "saruji",
    "jp": "教えて欲しいことがあるんじゃ",
-   "en": "",
+   "en": "There's somethin'[n]I want ye to tell me.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:3",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:4",
    "speaker": "kumatan",
    "jp": "どうせ[n]たいしたなやみじゃなんでしょ？",
-   "en": "",
+   "en": "It's not a real worry[n]anyway, is it?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:5",
    "speaker": "saruji",
    "jp": "な　何を言う！",
-   "en": "",
+   "en": "W-What're ye sayin', lass!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:6",
    "speaker": "saruji",
    "jp": "人生最大の難問じゃ！！",
-   "en": "",
+   "en": "It's the hardest riddle[n]of my whole life!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:7",
    "speaker": "kumatan",
    "jp": "きくだけは[n]きいてあげるけど…",
-   "en": "",
+   "en": "Well, Kumatan'll listen,[n]at least...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:8",
    "speaker": "saruji",
    "jp": "プリンに　ショウユ　をかけたら",
-   "en": "",
+   "en": "If ye pour soy sauce[n]on custard puddin',",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:9",
    "speaker": "saruji",
    "jp": "ウニの味になるって[n]本当なのかの？",
-   "en": "",
+   "en": "is it true that it tastes[n]like sea urchin, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_g03:10",
    "speaker": "kumatan",
    "jp": "ジブンでためせばいいじゃん！",
-   "en": "",
+   "en": "Go try it yourself!",
    "box": "bubble"
   }
  ]

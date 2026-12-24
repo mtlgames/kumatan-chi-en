@@ -4,91 +4,91 @@
    "id": "eve_prol_a02:0",
    "kind": "title",
    "jp": "くまたんと園長さん",
-   "en": "",
+   "en": "Meet the Director",
    "box": "title"
   },
   {
    "id": "eve_prol_a02:1",
    "speaker": "kumatan",
    "jp": "はじめまして[n]くまたんです！",
-   "en": "",
+   "en": "Nice to meet you![n]I'm Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:2",
    "speaker": "encho",
    "jp": "くまたんや[n]長旅大変じゃったのう",
-   "en": "",
+   "en": "Kumatan, my dear, it was[n]a long trip, wasn't it?",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:3",
    "speaker": "encho",
    "jp": "ここがにぎわい動物園",
-   "en": "",
+   "en": "This is the Nigiwai Zoo.",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:4",
    "speaker": "encho",
    "jp": "わしは[n]にぎわい動物園の園長じゃ",
-   "en": "",
+   "en": "And I'm the director of[n]the Nigiwai Zoo, you see.",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:5",
    "speaker": "encho",
    "jp": "他の動物達とも[n]仲良くしてやっておくれ",
-   "en": "",
+   "en": "Do be good friends with[n]the other animals, won't you?",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:6",
    "speaker": "kumatan",
    "jp": "はーい！",
-   "en": "",
+   "en": "Okaaay!",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:7",
    "speaker": "encho",
    "jp": "そして　あっちにいるのが",
-   "en": "",
+   "en": "And over there we have",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:8",
    "speaker": "encho",
    "jp": "新しい飼育員の[n]%1さんじゃ",
-   "en": "",
+   "en": "your new keeper,[n]%1-san.",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:9",
    "speaker": "encho",
    "jp": "くまたんのお世話[n]よろしく頼んだぞ",
-   "en": "",
+   "en": "I'm counting on you to take[n]good care of Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:10",
    "speaker": "kumatan",
    "jp": "はじめまして[n]くまたんです！",
-   "en": "",
+   "en": "Nice to meet you![n]I'm Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:11",
    "speaker": "kumatan",
    "jp": "しいくいんの[n]%1さん",
-   "en": "",
+   "en": "%1-san,[n]the new keeper,",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:12",
    "speaker": "kumatan",
    "jp": "しばらくのあいだ[n]よろしくおねがいします！",
-   "en": "",
+   "en": "please take good care of[n]Kumatan for a while!",
    "box": "bubble"
   }
  ]

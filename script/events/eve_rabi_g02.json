@@ -4,91 +4,91 @@
    "id": "eve_rabi_g02:0",
    "kind": "title",
    "jp": "悩めるオトメ２",
-   "en": "",
+   "en": "A Maiden's Woes 2",
    "box": "title"
   },
   {
    "id": "eve_rabi_g02:1",
    "speaker": "rabitan",
    "jp": "ぶつぶつぶつ",
-   "en": "",
+   "en": "Mutter, mutter...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:2",
    "speaker": "kumatan",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:3",
    "speaker": "rabitan",
    "jp": "２０グラム[n]２０グラム太ってしまった…",
-   "en": "",
+   "en": "20 grams...[n]I have gained 20 grams...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:5",
    "speaker": "rabitan",
    "jp": "今日からニンジンは[n]今までの半分にして",
-   "en": "",
+   "en": "From today, I must eat[n]only half as many carrots",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:6",
    "speaker": "rabitan",
    "jp": "はっぱをメインに食べなくちゃ",
-   "en": "",
+   "en": "and live mainly[n]on the leaves.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:7",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:8",
    "speaker": "rabitan",
    "jp": "ニンゲンのダイエット商品は",
-   "en": "",
+   "en": "Those diet products[n]that humans use...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:9",
    "speaker": "rabitan",
    "jp": "うさぎにもきくのかしら",
-   "en": "",
+   "en": "Do they work on rabbits[n]too, I wonder?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:10",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:11",
    "speaker": "rabitan",
    "jp": "ごきげんよう[n]くまたん…",
-   "en": "",
+   "en": "Good day to you,[n]Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_g02:12",
    "speaker": "kumatan",
    "jp": "く　くま～",
-   "en": "",
+   "en": "K-kuma~",
    "box": "bubble"
   }
  ]

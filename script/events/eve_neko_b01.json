@@ -4,154 +4,154 @@
    "id": "eve_neko_b01:0",
    "kind": "title",
    "jp": "生きる気力がないです",
-   "en": "",
+   "en": "No Will to Live",
    "box": "title"
   },
   {
    "id": "eve_neko_b01:1",
    "speaker": "kumatan",
    "jp": "はあ…",
-   "en": "",
+   "en": "Haah...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:2",
    "speaker": "nekokun",
    "jp": "にゃにゃっ？",
-   "en": "",
+   "en": "Nya-nya?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:3",
    "speaker": "nekokun",
    "jp": "なにしてんだよ？",
-   "en": "",
+   "en": "What're ya up to?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:4",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:5",
    "speaker": "kumatan",
    "jp": "ナニもしてないよ～",
-   "en": "",
+   "en": "Not doing anything at all~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:6",
    "speaker": "nekokun",
    "jp": "おいおい…",
-   "en": "",
+   "en": "Oh, come on...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:7",
    "speaker": "nekokun",
    "jp": "それじゃ　お客来ないだろ",
-   "en": "",
+   "en": "Nobody's gonna come[n]see ya like that.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:8",
    "speaker": "kumatan",
    "jp": "メンドウくま～",
-   "en": "",
+   "en": "Can't be bothered, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:9",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:10",
    "speaker": "nekokun",
    "jp": "まあ[n]そうなる気分はわかるけどな",
-   "en": "",
+   "en": "Well, I get[n]why ya feel that way.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:11",
    "speaker": "nekokun",
    "jp": "くさんなよ！",
-   "en": "",
+   "en": "But quit mopin'!",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:12",
    "speaker": "kumatan",
    "jp": "だって～　ひどいクマ～",
-   "en": "",
+   "en": "But it's so mean, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:13",
    "speaker": "kumatan",
    "jp": "ここのヒト[n]おせわするきあるの？",
-   "en": "",
+   "en": "Does the human here even[n]want to look after Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:14",
    "speaker": "nekokun",
    "jp": "ニャー",
-   "en": "",
+   "en": "Nyaa.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:15",
    "speaker": "nekokun",
    "jp": "だから　たまに[n]食べ物分けてやってんじゃん",
-   "en": "",
+   "en": "That's why I share[n]my grub with ya, ain't it?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:16",
    "speaker": "kumatan",
    "jp": "みんながいなきゃ",
-   "en": "",
+   "en": "Without all of you,",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:17",
    "speaker": "kumatan",
    "jp": "くまたん　うえちゃうかも…",
-   "en": "",
+   "en": "Kumatan might starve...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:18",
    "speaker": "nekokun",
    "jp": "気合いれろよ…",
-   "en": "",
+   "en": "Show some spirit...",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:19",
    "speaker": "nekokun",
    "jp": "また　さしいれしてやるからさ！",
-   "en": "",
+   "en": "I'll bring ya[n]more snacks, okay?",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:20",
    "speaker": "kumatan",
    "jp": "クマー",
-   "en": "",
+   "en": "Kumaaa.",
    "box": "bubble"
   },
   {
    "id": "eve_neko_b01:21",
    "speaker": "nekokun",
    "jp": "どうにかならんのかな…",
-   "en": "",
+   "en": "Ain't there somethin'[n]to be done here...?",
    "box": "bubble"
   }
  ]

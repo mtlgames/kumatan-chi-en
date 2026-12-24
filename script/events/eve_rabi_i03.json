@@ -4,98 +4,98 @@
    "id": "eve_rabi_i03:0",
    "kind": "title",
    "jp": "らびたんのギモン",
-   "en": "",
+   "en": "Rabitan Wonders",
    "box": "title"
   },
   {
    "id": "eve_rabi_i03:1",
    "speaker": "rabitan",
    "jp": "お聞きしたいことがありますわ",
-   "en": "",
+   "en": "There is something[n]I wish to ask you.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:2",
    "speaker": "kumatan",
    "jp": "な～に？",
-   "en": "",
+   "en": "Whaaat?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:3",
    "speaker": "rabitan",
    "jp": "パンダのウ○コは[n]レモンのカオリがするって",
-   "en": "",
+   "en": "They say that panda p○○p[n]smells of lemons.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:4",
    "speaker": "rabitan",
    "jp": "ホントですの？",
-   "en": "",
+   "en": "Is that really true?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:5",
    "speaker": "kumatan",
    "jp": "いきなり　シモネタくま…",
-   "en": "",
+   "en": "Potty talk, out of[n]nowhere, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:6",
    "speaker": "kumatan",
    "jp": "それに[n]なんでくまたんにきくの？",
-   "en": "",
+   "en": "And why are you[n]asking Kumatan?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:7",
    "speaker": "rabitan",
    "jp": "パンダはクマなのでしょう？",
-   "en": "",
+   "en": "Pandas are bears,[n]are they not?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:8",
    "speaker": "kumatan",
    "jp": "クマだけど…",
-   "en": "",
+   "en": "They're bears, but...",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:9",
    "speaker": "rabitan",
    "jp": "じゃあ[n]わかりますわよね！！",
-   "en": "",
+   "en": "Then surely[n]you must know!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:10",
    "speaker": "kumatan",
    "jp": "…くまたんのトイレかいでみる？",
-   "en": "",
+   "en": "...Wanna go sniff[n]Kumatan's toilet?",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:11",
    "speaker": "rabitan",
    "jp": "それはおことわりしますわ",
-   "en": "",
+   "en": "That I must decline.",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:12",
    "speaker": "rabitan",
    "jp": "くまたんは[n]パンダじゃありませんもの！！",
-   "en": "",
+   "en": "After all, Kumatan,[n]you are not a panda!!",
    "box": "bubble"
   },
   {
    "id": "eve_rabi_i03:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   }
  ]

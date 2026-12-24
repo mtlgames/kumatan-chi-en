@@ -4,14 +4,14 @@
    "id": "eve_sumo_a31:0",
    "speaker": "sumomo",
    "jp": "さる山の近くに[n]パンツがおちてたの",
-   "en": "",
+   "en": "I found some[n]panties lying near[n]the monkey hill.",
    "box": "shop"
   },
   {
    "id": "eve_sumo_a31:1",
    "speaker": "sumomo",
    "jp": "どうしてだろうね",
-   "en": "",
+   "en": "I wonder how they[n]got there.",
    "box": "shop"
   }
  ]

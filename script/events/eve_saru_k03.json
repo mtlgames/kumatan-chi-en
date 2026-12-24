@@ -4,98 +4,98 @@
    "id": "eve_saru_k03:0",
    "kind": "title",
    "jp": "消えたタオル１",
-   "en": "",
+   "en": "The Missing Towel 1",
    "box": "title"
   },
   {
    "id": "eve_saru_k03:1",
    "speaker": "saruji",
    "jp": "ふふふふふじゃ…",
-   "en": "",
+   "en": "Heh heh heh heh, I say...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:2",
    "speaker": "kumatan",
    "jp": "さるじぃ　どうしたの？",
-   "en": "",
+   "en": "What's up, Sarujii?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:3",
    "speaker": "saruji",
    "jp": "よくぞ聞いたくまたん",
-   "en": "",
+   "en": "I'm glad ye asked,[n]Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:4",
    "speaker": "saruji",
    "jp": "ついに…ついにワシは[n]やりとげたのじゃ！",
-   "en": "",
+   "en": "At last... At long last,[n]I've done it!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:5",
    "speaker": "kumatan",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:6",
    "speaker": "saruji",
    "jp": "うしさんの貴重なモノを[n]手に入れたのじゃよ！",
-   "en": "",
+   "en": "I've got my hands on[n]a treasure of Ushi-san's!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:7",
    "speaker": "kumatan",
    "jp": "なんだか　しらないけど…",
-   "en": "",
+   "en": "Kumatan doesn't really[n]know what it is, but...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:8",
    "speaker": "kumatan",
    "jp": "それはかえさなくちゃ[n]ダメなんじゃないの？",
-   "en": "",
+   "en": "don't you have to[n]give it back?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:9",
    "speaker": "saruji",
    "jp": "くまたんよ[n]すでにコイツは　わしのモノじゃ",
-   "en": "",
+   "en": "Kumatan, lass,[n]it's already mine.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:10",
    "speaker": "saruji",
    "jp": "誰にも手出しはさせんぞい！！",
-   "en": "",
+   "en": "And nobody's layin'[n]a finger on it, by gum!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:11",
    "speaker": "kumatan",
    "jp": "でもね　さ…",
-   "en": "",
+   "en": "But, you know, Sa...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:12",
    "speaker": "saruji",
    "jp": "さらばじゃ！！！",
-   "en": "",
+   "en": "Fare ye well!!!",
    "box": "bubble"
   },
   {
    "id": "eve_saru_k03:13",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   }
  ]

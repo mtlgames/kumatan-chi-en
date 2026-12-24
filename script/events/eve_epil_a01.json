@@ -4,364 +4,364 @@
    "id": "eve_epil_a01:0",
    "kind": "title",
    "jp": "おわかれの日",
-   "en": "",
+   "en": "Farewell Day",
    "box": "title"
   },
   {
    "id": "eve_epil_a01:1",
    "speaker": "encho",
    "jp": "くまたんや…",
-   "en": "",
+   "en": "Kumatan, my dear...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:2",
    "speaker": "encho",
    "jp": "きょうが　なんの日か[n]おぼえておるかの？",
-   "en": "",
+   "en": "Do you remember[n]what day it is today?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:3",
    "speaker": "kumatan",
    "jp": "おぼえているよ",
-   "en": "",
+   "en": "Kumatan remembers.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:4",
    "speaker": "kumatan",
    "jp": "おんぼろどうぶつえんに[n]かえるひだよね",
-   "en": "",
+   "en": "It's the day Kumatan goes[n]home to the Onboro Zoo.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:5",
    "speaker": "encho",
    "jp": "うむ　そうじゃよ",
-   "en": "",
+   "en": "Hmm, yes. That's right.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:6",
    "speaker": "encho",
    "jp": "昨日　まぐろうくんから[n]カイソウが終わったという",
-   "en": "",
+   "en": "Yesterday Maguro-kun let me[n]know that the renovation",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:7",
    "speaker": "encho",
    "jp": "レンラクがあってのぅ",
-   "en": "",
+   "en": "is finished, you see.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:8",
    "speaker": "encho",
    "jp": "むかえの車がきておるのじゃ",
-   "en": "",
+   "en": "The car is here for you.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:9",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:10",
    "speaker": "encho",
    "jp": "準備はできておるのかいの？",
-   "en": "",
+   "en": "Are you all ready to go?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:11",
    "speaker": "kumatan",
    "jp": "…うん",
-   "en": "",
+   "en": "...Yeah.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:12",
    "speaker": "encho",
    "jp": "そうか…",
-   "en": "",
+   "en": "I see...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:13",
    "speaker": "encho",
    "jp": "じゃあ　みんなにお別れを[n]言ってくるがええよ",
-   "en": "",
+   "en": "Then go and say goodbye[n]to everyone, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:14",
    "speaker": "kumatan",
    "jp": "そうするくま…",
-   "en": "",
+   "en": "Kumatan will, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:15",
    "speaker": "kumatan",
    "jp": "らびたん…",
-   "en": "",
+   "en": "Rabitan...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:16",
    "speaker": "rabitan",
    "jp": "あら　くまたん[n]どうなさったの？",
-   "en": "",
+   "en": "Why, Kumatan![n]Whatever is the matter?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:17",
    "speaker": "kumatan",
    "jp": "じつは…[n]きょうでおわかれなんだくま",
-   "en": "",
+   "en": "Um... Today's the day[n]we say goodbye, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:18",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:19",
    "speaker": "rabitan",
    "jp": "お…[n]おほほほほ",
-   "en": "",
+   "en": "O...[n]Ohohoho!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:20",
    "speaker": "rabitan",
    "jp": "そうですの…[n]あれから二週間ですのね",
-   "en": "",
+   "en": "Is that so... Then it has[n]been two weeks already.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:21",
    "speaker": "kumatan",
    "jp": "らびたん[n]いままでホントウに…",
-   "en": "",
+   "en": "Rabitan, thank you[n]so much for...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:22",
    "speaker": "rabitan",
    "jp": "・・・・・・[n]おいきなさい",
-   "en": "",
+   "en": "......[n]Do be on your way.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:23",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:24",
    "speaker": "rabitan",
    "jp": "お礼なんていりませんわ",
-   "en": "",
+   "en": "I have no need of thanks.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:25",
    "speaker": "kumatan",
    "jp": "らびたん…",
-   "en": "",
+   "en": "Rabitan...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:26",
    "speaker": "rabitan",
    "jp": "さようならは　いいませんわよ",
-   "en": "",
+   "en": "And I shall not[n]say goodbye.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:27",
    "speaker": "rabitan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:28",
    "speaker": "rabitan",
    "jp": "いってらっしゃいですわ",
-   "en": "",
+   "en": "I shall say,[n]\"Come home soon, my dear.\"",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:29",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:30",
    "speaker": "kumatan",
    "jp": "…そうだね",
-   "en": "",
+   "en": "...You're right.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:31",
    "speaker": "kumatan",
    "jp": "いってくるくま！",
-   "en": "",
+   "en": "Kumatan'll be back, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:32",
    "speaker": "rabitan",
    "jp": "…くまたん",
-   "en": "",
+   "en": "...Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:33",
    "speaker": "kumatan",
    "jp": "おねえさん",
-   "en": "",
+   "en": "Big Sis...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:34",
    "speaker": "tora",
    "jp": "くまたん…聞いたで！",
-   "en": "",
+   "en": "Kumatan...[n]I done heard the news!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:35",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": "",
+   "en": "Kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:36",
    "speaker": "tora",
    "jp": "よかったな～くまたん！！",
-   "en": "",
+   "en": "Ain't that just grand,[n]Kumatan!!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:37",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:38",
    "speaker": "tora",
    "jp": "帰るばしょがあるっつ～のは[n]ええこっちゃ！",
-   "en": "",
+   "en": "Havin' a place to go home to[n]is a mighty fine thing!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:39",
    "speaker": "kumatan",
    "jp": "…そうくまね",
-   "en": "",
+   "en": "...Guess so, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:40",
    "speaker": "tora",
    "jp": "なんやなんや[n]しけた顔しとんなぁ",
-   "en": "",
+   "en": "Now, now, what's with[n]the long face, hon?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:41",
    "speaker": "tora",
    "jp": "あかんで　くまたん",
-   "en": "",
+   "en": "Now, that just ain't gonna[n]do, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:42",
    "speaker": "tora",
    "jp": "笑うかどには福きたるや！",
-   "en": "",
+   "en": "Good luck comes to them[n]that laughs, darlin'!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:43",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:44",
    "speaker": "kumatan",
    "jp": "そうくまね！",
-   "en": "",
+   "en": "You're right, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:45",
    "speaker": "kumatan",
    "jp": "ありがとう　おねえさん！",
-   "en": "",
+   "en": "Thank you, Big Sis!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:46",
    "speaker": "kumatan",
    "jp": "さようなら！",
-   "en": "",
+   "en": "Goodbye!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:47",
    "speaker": "tora",
    "jp": "あははは♪[n]ほなな　くまたん",
-   "en": "",
+   "en": "Ahahaha♪[n]So long, Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:48",
    "speaker": "tora",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:49",
    "speaker": "tora",
    "jp": "ぐしゅん",
-   "en": "",
+   "en": "*Sniffle*",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:50",
    "speaker": "tora",
    "jp": "うわ～ん",
-   "en": "",
+   "en": "Waaaah!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:51",
    "speaker": "kumatan",
    "jp": "あれ？[n]ねこくんいないや",
-   "en": "",
+   "en": "Huh?[n]Neko-kun's not here.",
    "box": "bubble"
   },
   {
@@ -369,1099 +369,1099 @@
    "speaker": "nekokun",
    "kind": "narration",
    "jp": "よんだか？",
-   "en": "",
+   "en": "Ya called?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:53",
    "speaker": "kumatan",
    "jp": "よかった…[n]もうあえないかとおもったクマ",
-   "en": "",
+   "en": "Phew... Kumatan thought we'd[n]never meet again, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:54",
    "speaker": "nekokun",
    "jp": "あえない？",
-   "en": "",
+   "en": "Never meet again?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:55",
    "speaker": "kumatan",
    "jp": "そうくま",
-   "en": "",
+   "en": "That's right, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:56",
    "speaker": "kumatan",
    "jp": "くまたん…[n]まえのどうぶつえんに",
-   "en": "",
+   "en": "Kumatan has to go back...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:57",
    "speaker": "kumatan",
    "jp": "かえることになったくま",
-   "en": "",
+   "en": "to the zoo from before, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:58",
    "speaker": "nekokun",
    "jp": "へぇ…[n]いつ？",
-   "en": "",
+   "en": "Huh...[n]When?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:59",
    "speaker": "kumatan",
    "jp": "きょうくま",
-   "en": "",
+   "en": "Today, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:60",
    "speaker": "nekokun",
    "jp": "にゃるほど…[n]そいつは急だにゃ",
-   "en": "",
+   "en": "I see, nya...[n]That's pretty sudden, nya.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:61",
    "speaker": "kumatan",
    "jp": "いやぁ～　さいしょから[n]きまっていたんだけど",
-   "en": "",
+   "en": "Weeell, it was decided[n]right from the start,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:62",
    "speaker": "kumatan",
    "jp": "みんなにいうの[n]わすれてたクマ～",
-   "en": "",
+   "en": "but Kumatan forgot[n]to tell everybody, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:63",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:64",
    "speaker": "nekokun",
    "jp": "お前らしいにゃ…",
-   "en": "",
+   "en": "That's just like ya, nya...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:65",
    "speaker": "kumatan",
    "jp": "えへへ♪",
-   "en": "",
+   "en": "Ehehe♪",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:66",
    "speaker": "nekokun",
    "jp": "よし！",
-   "en": "",
+   "en": "All right!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:67",
    "speaker": "nekokun",
    "jp": "さいごにオレから[n]チョーゼツいいことばを…",
-   "en": "",
+   "en": "Then here's some super-duper[n]fine partin' words from me...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:68",
    "speaker": "kumatan",
    "jp": "あ　それはエンリョするくま",
-   "en": "",
+   "en": "Oh, Kumatan'll pass on that,[n]kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:69",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:70",
    "speaker": "nekokun",
    "jp": "にゃんだとー！",
-   "en": "",
+   "en": "Meow whaaat!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:71",
    "speaker": "kumatan",
    "jp": "きっとクドイくま…",
-   "en": "",
+   "en": "They'd go on forever, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:72",
    "speaker": "nekokun",
    "jp": "しゃー！！",
-   "en": "",
+   "en": "Hisssss!!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:73",
    "speaker": "kumatan",
    "jp": "あはは♪じゃあね　ねこくん[n]げんきでね～",
-   "en": "",
+   "en": "Ahaha♪ Bye-bye, Neko-kun![n]Take care~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:74",
    "speaker": "nekokun",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:75",
    "speaker": "nekokun",
    "jp": "げんきでな[n]しんゆう…",
-   "en": "",
+   "en": "Take care of yerself...[n]best buddy.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:76",
    "speaker": "kumatan",
    "jp": "おねえさん！",
-   "en": "",
+   "en": "Big Sis!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:77",
    "speaker": "ushi",
    "jp": "あらぁ～[n]くまたん",
-   "en": "",
+   "en": "Oh myyy~[n]Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:78",
    "speaker": "ushi",
    "jp": "そんなに急いでどうしたの？",
-   "en": "",
+   "en": "Oh, what's the big hurryyy?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:79",
    "speaker": "kumatan",
    "jp": "じつは…くまたん",
-   "en": "",
+   "en": "Um... Kumatan's...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:80",
    "speaker": "kumatan",
    "jp": "おんぼろどうぶつえんに[n]きょう　かえるクマ",
-   "en": "",
+   "en": "going home to[n]the Onboro Zoo today, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:81",
    "speaker": "ushi",
    "jp": "あらあら…",
-   "en": "",
+   "en": "Oh my, oh my...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:82",
    "speaker": "ushi",
    "jp": "それはさみしくなるわ～",
-   "en": "",
+   "en": "It'll be so lonely heeere~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:83",
    "speaker": "kumatan",
    "jp": "おねえさん…",
-   "en": "",
+   "en": "Big Sis...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:84",
    "speaker": "kumatan",
    "jp": "かなしんでくれるクマ？",
-   "en": "",
+   "en": "Are you sad[n]Kumatan's going, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:85",
    "speaker": "ushi",
    "jp": "クスン　かなしいわ…",
-   "en": "",
+   "en": "*Sniff* So very saaad...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:86",
    "speaker": "kumatan",
    "jp": "ほんとに？",
-   "en": "",
+   "en": "Really?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:87",
    "speaker": "ushi",
    "jp": "本当よ…",
-   "en": "",
+   "en": "Reallyyy...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:88",
    "speaker": "kumatan",
    "jp": "ホントのホントに…",
-   "en": "",
+   "en": "Really and truly...?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:89",
    "speaker": "ushi",
    "jp": "本当の本当よ",
-   "en": "",
+   "en": "Really and trulyyy.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:90",
    "speaker": "kumatan",
    "jp": "ホントのホントのホントのホ…",
-   "en": "",
+   "en": "Really and truly and really[n]and truly and rea...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:91",
    "speaker": "ushi",
    "jp": "おんどれ…",
-   "en": "",
+   "en": "Why, you little punk...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:92",
    "speaker": "ushi",
    "jp": "わしが喜んどるっちゅーんかい",
-   "en": "",
+   "en": "You sayin' I'm damn glad[n]to see you go?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:93",
    "speaker": "kumatan",
    "jp": "あわわ…[n]そんなこといっていないくま",
-   "en": "",
+   "en": "Eep... Kumatan never[n]said that, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:94",
    "speaker": "kumatan",
    "jp": "それじゃ　おせわになりました！",
-   "en": "",
+   "en": "W-Well, thank you[n]for everything!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:95",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:96",
    "speaker": "ushi",
    "jp": "くまたん…幸せにね",
-   "en": "",
+   "en": "Kumatan... Be happy, dear.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:97",
    "speaker": "kumatan",
    "jp": "さるじぃ～",
-   "en": "",
+   "en": "Sarujiiii~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:98",
    "speaker": "saruji",
    "jp": "おお～くまたん！",
-   "en": "",
+   "en": "Ohh, Kumatan, lass!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:99",
    "speaker": "kumatan",
    "jp": "おわかれくま…",
-   "en": "",
+   "en": "It's goodbye, kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:100",
    "speaker": "saruji",
    "jp": "うきっ！",
-   "en": "",
+   "en": "Ook!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:101",
    "speaker": "saruji",
    "jp": "なんでじゃ！",
-   "en": "",
+   "en": "But why, lass!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:102",
    "speaker": "kumatan",
    "jp": "じつは…",
-   "en": "",
+   "en": "Um...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:103",
    "speaker": "saruji",
    "jp": "まつんじゃい！",
-   "en": "",
+   "en": "Hold it right there!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:104",
    "speaker": "saruji",
    "jp": "う～む…",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:105",
    "speaker": "saruji",
    "jp": "はっ[n]わかったぞい！",
-   "en": "",
+   "en": "Aha![n]I've got it, by gum!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:106",
    "speaker": "saruji",
    "jp": "きのうの夜　ぎゅうしゃに近づ…",
-   "en": "",
+   "en": "It's 'cause last night I went[n]sneakin' up to the cow ba—",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:107",
    "speaker": "kumatan",
    "jp": "じぃ～",
-   "en": "",
+   "en": "*Staaare*",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:108",
    "speaker": "saruji",
    "jp": "ち　ちがうのかの！？",
-   "en": "",
+   "en": "Th-That ain't it!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:109",
    "speaker": "saruji",
    "jp": "う～む…",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:110",
    "speaker": "saruji",
    "jp": "はっ[n]わかったぞい！",
-   "en": "",
+   "en": "Aha![n]I've got it, by gum!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:111",
    "speaker": "saruji",
    "jp": "おとといの夜　すももさ…",
-   "en": "",
+   "en": "It's 'cause two nights ago[n]Sumomo-sa—",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:112",
    "speaker": "kumatan",
    "jp": "じぃ～",
-   "en": "",
+   "en": "*Staaare*",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:113",
    "speaker": "saruji",
    "jp": "ち　ちがうのかの！？",
-   "en": "",
+   "en": "Th-That ain't it!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:114",
    "speaker": "saruji",
    "jp": "う～む…",
-   "en": "",
+   "en": "Hmmm...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:115",
    "speaker": "saruji",
    "jp": "はっ[n]わかったぞい！",
-   "en": "",
+   "en": "Aha![n]I've got it, by gum!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:116",
    "speaker": "kumatan",
    "jp": "もういいよ",
-   "en": "",
+   "en": "That's enough.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:117",
    "speaker": "kumatan",
    "jp": "くまたん…",
-   "en": "",
+   "en": "Kumatan's...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:118",
    "speaker": "kumatan",
    "jp": "おんぼろどうぶつえんに[n]かえるんだ",
-   "en": "",
+   "en": "going home to[n]the Onboro Zoo.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:119",
    "speaker": "saruji",
    "jp": "うきっ！？",
-   "en": "",
+   "en": "Ook!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:120",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:121",
    "speaker": "saruji",
    "jp": "そうじゃったのか[n]わしゃてっきり…",
-   "en": "",
+   "en": "So that's what it was...[n]And here I thought...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:122",
    "speaker": "kumatan",
    "jp": "てっきり？",
-   "en": "",
+   "en": "Thought what?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:123",
    "speaker": "saruji",
    "jp": "ごほん…",
-   "en": "",
+   "en": "Ahem...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:124",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:125",
    "speaker": "kumatan",
    "jp": "まあ　いわなくても[n]わかるけどね…",
-   "en": "",
+   "en": "Well, Kumatan knows[n]without being told...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:126",
    "speaker": "saruji",
    "jp": "ふぉっふぉっふぉ",
-   "en": "",
+   "en": "Hohoho!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:127",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:128",
    "speaker": "saruji",
    "jp": "さみしくなるのぅ",
-   "en": "",
+   "en": "It'll be lonely without ye.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:129",
    "speaker": "kumatan",
    "jp": "そうだね",
-   "en": "",
+   "en": "Yeah.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:130",
    "speaker": "saruji",
    "jp": "くまたんや",
-   "en": "",
+   "en": "Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:131",
    "speaker": "kumatan",
    "jp": "なに？",
-   "en": "",
+   "en": "What?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:132",
    "speaker": "saruji",
    "jp": "大きくなったら[n]またくるがいいぞい",
-   "en": "",
+   "en": "When ye're all grown up,[n]come and see me again, eh?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:133",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:134",
    "speaker": "kumatan",
    "jp": "さるじぃがいったら[n]なんかスケベっぽいくま",
-   "en": "",
+   "en": "From Sarujii, that sounds[n]kinda pervy, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:135",
    "speaker": "saruji",
    "jp": "ななな[n]なにを言っておるんじゃ！",
-   "en": "",
+   "en": "Wh-Wh-What[n]are ye sayin', lass!?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:136",
    "speaker": "kumatan",
    "jp": "えへ♪[n]じゃあね",
-   "en": "",
+   "en": "Ehe♪[n]Bye-bye!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:137",
    "speaker": "saruji",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:138",
    "speaker": "saruji",
    "jp": "くまたんや…[n]いつでもきていいんじゃぞい",
-   "en": "",
+   "en": "Kumatan, lass... Ye can[n]come back any time, ye hear?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:139",
    "speaker": "encho",
    "jp": "おお　くまたん",
-   "en": "",
+   "en": "Ah, Kumatan.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:140",
    "speaker": "encho",
    "jp": "みんなへのお別れはすんだかの？",
-   "en": "",
+   "en": "Have you said goodbye[n]to everyone?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:141",
    "speaker": "kumatan",
    "jp": "うん",
-   "en": "",
+   "en": "Yeah.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:142",
    "speaker": "kumatan",
    "jp": "あとは…",
-   "en": "",
+   "en": "There's just...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:143",
    "speaker": "encho",
    "jp": "そうじゃな",
-   "en": "",
+   "en": "Yes, indeed.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:144",
    "speaker": "encho",
    "jp": "おまえさんは　この２週間[n]しっかりお世話したようじゃの",
-   "en": "",
+   "en": "You've taken good care of her[n]these two weeks, I see.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:145",
    "speaker": "encho",
    "jp": "くまたんから[n]お別れのアイサツじゃ",
-   "en": "",
+   "en": "Now Kumatan would like[n]to say goodbye to you.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:146",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:147",
    "speaker": "kumatan",
    "jp": "%1さん",
-   "en": "",
+   "en": "%1-san...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:148",
    "speaker": "kumatan",
    "jp": "この　にしゅうかん[n]おせわになったクマ",
-   "en": "",
+   "en": "Thank you for taking care of[n]Kumatan for two weeks, kuma.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:149",
    "speaker": "kumatan",
    "jp": "くまたんは[n]とってもたのしかったよ",
-   "en": "",
+   "en": "Kumatan had[n]so, so much fun.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:150",
    "speaker": "kumatan",
    "jp": "みんな　とてもよくしてくれて",
-   "en": "",
+   "en": "Everybody was so nice.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:151",
    "speaker": "kumatan",
    "jp": "ユメのような　マイニチでした",
-   "en": "",
+   "en": "Every day was like a dream.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:152",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:153",
    "speaker": "kumatan",
    "jp": "くまたん…[n]まぐろうさんにあいたいけど",
-   "en": "",
+   "en": "Kumatan...[n]wants to see Maguro-san,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:154",
    "speaker": "kumatan",
    "jp": "みんなと　わかれたくない…",
-   "en": "",
+   "en": "but doesn't want[n]to leave everybody...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:155",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:156",
    "speaker": "kumatan",
    "jp": "くま…",
-   "en": "",
+   "en": "Kuma...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:157",
    "speaker": "kumatan",
    "jp": "くま～～～",
-   "en": "",
+   "en": "Kumaaaaaa~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:158",
    "speaker": "encho",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:159",
    "speaker": "encho",
    "jp": "では　くまたん…",
-   "en": "",
+   "en": "Well then, Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:160",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:161",
    "speaker": "encho",
    "jp": "うちの子になるかいの？",
-   "en": "",
+   "en": "Would you like to be[n]one of our own?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:162",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:163",
    "speaker": "kumatan",
    "jp": "くま？",
-   "en": "",
+   "en": "Kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:164",
    "speaker": "encho",
    "jp": "うむ…",
-   "en": "",
+   "en": "Hmm, yes...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:165",
    "speaker": "encho",
    "jp": "じつは　まぐろうくんから",
-   "en": "",
+   "en": "You see, Maguro-kun[n]asked me to tell you",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:166",
    "speaker": "encho",
    "jp": "くまたんが帰りたくなさそう[n]だったら　ココにいたらエエと",
-   "en": "",
+   "en": "that if you'd rather[n]not go home,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:167",
    "speaker": "encho",
    "jp": "伝えてほしいと言われての…",
-   "en": "",
+   "en": "you're welcome[n]to stay here...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:168",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:169",
    "speaker": "encho",
    "jp": "ほかの動物たちも[n]よろこぶじゃろうし",
-   "en": "",
+   "en": "The other animals[n]would be delighted,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:170",
    "speaker": "encho",
    "jp": "ワシとしては[n]カンゲイなんじゃけどな",
-   "en": "",
+   "en": "and I'd be very glad[n]to have you myself.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:171",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:172",
    "speaker": "kumatan",
    "jp": "…でも　まぐろうさんに…",
-   "en": "",
+   "en": "...But Maguro-san...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:173",
    "speaker": "kumatan",
    "jp": "まぐろうさんに　あえないのは[n]かなしいくま！",
-   "en": "",
+   "en": "Kumatan would be so sad[n]without Maguro-san, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:174",
    "speaker": "encho",
    "jp": "それは大丈夫じゃ…",
-   "en": "",
+   "en": "No need to worry[n]about that...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:175",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:176",
    "speaker": "kumatan",
    "jp": "そうくま？",
-   "en": "",
+   "en": "Really, kuma?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:177",
    "speaker": "encho",
    "jp": "思い出すんじゃ",
-   "en": "",
+   "en": "Think back, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:178",
    "speaker": "encho",
    "jp": "なんどもショーを[n]見に来ておったぞい",
-   "en": "",
+   "en": "He came to see your shows[n]time and time again.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:179",
    "speaker": "kumatan",
    "jp": "まぐろうさん…",
-   "en": "",
+   "en": "Maguro-san...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:180",
    "speaker": "encho",
    "jp": "まあ　うちのすもも君に[n]気があるらしいから",
-   "en": "",
+   "en": "Well, I did hear he's sweet[n]on our Sumomo-kun,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:181",
    "speaker": "encho",
    "jp": "来ておるとのジョウホウも[n]あるがの…",
-   "en": "",
+   "en": "and that she's the reason[n]he comes, but...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:182",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:183",
    "speaker": "kumatan",
    "jp": "くまたん　ついでかよ…",
-   "en": "",
+   "en": "So Kumatan's just a side dish...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:184",
    "speaker": "encho",
    "jp": "そんなことないぞい",
-   "en": "",
+   "en": "Now, now, that's not so.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:185",
    "speaker": "encho",
    "jp": "まぐろうくんは[n]くまたんのことを",
-   "en": "",
+   "en": "Maguro-kun[n]does think of you,",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:186",
    "speaker": "encho",
    "jp": "しっかり考えておるようじゃぞ",
-   "en": "",
+   "en": "and very carefully too,[n]it seems to me.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:187",
    "speaker": "kumatan",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:188",
    "speaker": "encho",
    "jp": "どうじゃ？",
-   "en": "",
+   "en": "What do you say?",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:189",
    "speaker": "kumatan",
    "jp": "おんぼろどうぶつえんと",
-   "en": "",
+   "en": "Saying goodbye to[n]the Onboro Zoo",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:190",
    "speaker": "kumatan",
    "jp": "おわかれはさみしいけど",
-   "en": "",
+   "en": "makes Kumatan sad, but...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:191",
    "speaker": "kumatan",
    "jp": "まぐろうさん　たまに",
-   "en": "",
+   "en": "if Maguro-san[n]comes to visit",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:192",
    "speaker": "kumatan",
    "jp": "あそびにきてくれるんだったら",
-   "en": "",
+   "en": "every once in a while...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:193",
    "speaker": "encho",
    "jp": "きまりじゃな",
-   "en": "",
+   "en": "Then it's settled.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:194",
    "speaker": "encho",
    "jp": "まぐろうくんには[n]あとでワシから伝えておこう",
-   "en": "",
+   "en": "I'll let Maguro-kun[n]know later on.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:195",
    "speaker": "kumatan",
    "jp": "くま！",
-   "en": "",
+   "en": "Kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:196",
    "speaker": "encho",
    "jp": "とにかくくまたん",
-   "en": "",
+   "en": "In any case, Kumatan...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:197",
    "speaker": "encho",
    "jp": "あらためて…",
-   "en": "",
+   "en": "Let me say it once more...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:198",
    "speaker": "encho",
    "jp": "にぎわいどうぶつえんに[n]ようこそじゃ",
-   "en": "",
+   "en": "Welcome to[n]the Nigiwai Zoo, my dear.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:199",
    "speaker": "kumatan",
    "jp": "ありがとうくま～",
-   "en": "",
+   "en": "Thank you, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:200",
    "speaker": "kumatan",
    "jp": "よろしくくま～",
-   "en": "",
+   "en": "Nice to be here, kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:201",
    "speaker": "encho",
    "jp": "うむ %1くん",
-   "en": "",
+   "en": "Now then, %1-kun.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:202",
    "speaker": "encho",
    "jp": "そういうわけじゃ",
-   "en": "",
+   "en": "That's how it is, you see.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:203",
    "speaker": "encho",
    "jp": "これからもひきつづき",
-   "en": "",
+   "en": "I hope you'll go on taking",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:204",
    "speaker": "encho",
    "jp": "くまたんをよろしくたのむぞ",
-   "en": "",
+   "en": "good care of Kumatan for us.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:205",
    "speaker": "kumatan",
    "jp": "えへへ",
-   "en": "",
+   "en": "Ehehe.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:206",
    "speaker": "kumatan",
    "jp": "%1さん",
-   "en": "",
+   "en": "%1-san...",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:207",
    "speaker": "kumatan",
    "jp": "またおせわになります",
-   "en": "",
+   "en": "Kumatan's in your care again.",
    "box": "bubble"
   },
   {
    "id": "eve_epil_a01:208",
    "speaker": "kumatan",
    "jp": "これからもよろしくね",
-   "en": "",
+   "en": "Let's stay together, okay?",
    "box": "bubble"
   }
  ]

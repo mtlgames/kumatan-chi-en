@@ -9,6 +9,7 @@ script/banner.json          the title in the DS menu; id banner
 An entry has id, jp, en ("" until translated), box (where it is drawn: docs/boxes.tsv has the limits) and, where the
 game tells, speaker and kind. [n] is a line break and %1 the player's name. kind "piece": joined with a number or a name
 in the game; "not text": digits and blanks the code uses, never to be changed. The ids also work in tools/view.py, except the banner's."""
+import functools
 import json
 import sys
 from pathlib import Path
@@ -199,6 +200,7 @@ def merge(new, old):
     return new
 
 
+@functools.lru_cache
 def boxes():
     """{box name: {px, lines, centre}} from docs/boxes.tsv: line_max is px, the note starts with "lines=N" and, for a
     text the game does not centre itself but the Japanese does by hand, "centre"."""

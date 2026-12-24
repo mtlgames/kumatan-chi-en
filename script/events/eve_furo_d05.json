@@ -4,77 +4,77 @@
    "id": "eve_furo_d05:0",
    "kind": "title",
    "jp": "温泉イベント",
-   "en": "",
+   "en": "Hot Spring Event",
    "box": "title"
   },
   {
    "id": "eve_furo_d05:1",
    "speaker": "ushi",
    "jp": "モー",
-   "en": "",
+   "en": "Moo~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:2",
    "speaker": "ushi",
    "jp": "ねちゃいそう～",
-   "en": "",
+   "en": "I'm falling asleeep~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:3",
    "speaker": "kumatan",
    "jp": "くま～",
-   "en": "",
+   "en": "Kuma~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:4",
    "speaker": "ushi",
    "jp": "あら～",
-   "en": "",
+   "en": "Oh myyy~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:5",
    "speaker": "ushi",
    "jp": "忘れてた♪",
-   "en": "",
+   "en": "I almost forgooot♪",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:6",
    "speaker": "kumatan",
    "jp": "なんですか？",
-   "en": "",
+   "en": "What is it?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:7",
    "speaker": "ushi",
    "jp": "くまたんの[n]こうふく度についてなの～",
-   "en": "",
+   "en": "It's about your happiness[n]level, Kumatan~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:8",
    "speaker": "kumatan",
    "jp": "え…",
-   "en": "",
+   "en": "Oh...",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:9",
    "speaker": "kumatan",
    "jp": "ドキドキ",
-   "en": "",
+   "en": "Ba-dump, ba-dump.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:10",
    "speaker": "ushi",
    "jp": "え～っと～♪",
-   "en": "",
+   "en": "Let me seeee~♪",
    "box": "bubble"
   },
   {
@@ -82,7 +82,7 @@
    "speaker": "ushi",
    "kind": "variant 1",
    "jp": "チッ[n]シャクにさわる…",
-   "en": "",
+   "en": "Tch.[n]That ticks me off...",
    "box": "bubble"
   },
   {
@@ -90,7 +90,7 @@
    "speaker": "ushi",
    "kind": "variant 2",
    "jp": "あら～[n]気分よさそうねえ　うふ♪",
-   "en": "",
+   "en": "Oh myyy~ You seem to be in[n]such a good mood~ Teehee♪",
    "box": "bubble"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "ushi",
    "kind": "variant 3",
    "jp": "よくもないけど～[n]わるくもないわね～",
-   "en": "",
+   "en": "It's not gooood~[n]But it's not baaad either~",
    "box": "bubble"
   },
   {
@@ -106,7 +106,7 @@
    "speaker": "ushi",
    "kind": "variant 4",
    "jp": "ちょっと落ちぎみ[n]みたいね～",
-   "en": "",
+   "en": "You seem to be sinking[n]just a liiittle~",
    "box": "bubble"
   },
   {
@@ -114,49 +114,49 @@
    "speaker": "ushi",
    "kind": "variant 5",
    "jp": "さんざんみたいね～[n]うふふ　なんとかなるわよ",
-   "en": "",
+   "en": "It looks simply aaawful~[n]Teehee, it'll work ouuut.",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:16",
    "speaker": "kumatan",
    "jp": "ん～[n]なるほど～",
-   "en": "",
+   "en": "Mmm~[n]I see~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:17",
    "speaker": "kumatan",
    "jp": "ありがとう[n]さんこうにするくま！",
-   "en": "",
+   "en": "Thank you! Kumatan'll[n]keep that in mind, kuma!",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:18",
    "speaker": "ushi",
    "jp": "うふ♪[n]さんこうになった？",
-   "en": "",
+   "en": "Teehee♪[n]Was that any help?",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:19",
    "speaker": "ushi",
    "jp": "・・・・・・",
-   "en": "",
+   "en": "......",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:20",
    "speaker": "ushi",
    "jp": "そろそろ　でるわね～",
-   "en": "",
+   "en": "I'd better get out soooon~",
    "box": "bubble"
   },
   {
    "id": "eve_furo_d05:21",
    "speaker": "kumatan",
    "jp": "くまたんも～",
-   "en": "",
+   "en": "Kumatan toooo~",
    "box": "bubble"
   }
  ]

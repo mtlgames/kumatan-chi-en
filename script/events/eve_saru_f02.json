@@ -4,84 +4,84 @@
    "id": "eve_saru_f02:0",
    "kind": "title",
    "jp": "じまんの孫じゃよ",
-   "en": "",
+   "en": "My Pride and Joy",
    "box": "title"
   },
   {
    "id": "eve_saru_f02:1",
    "speaker": "saruji",
    "jp": "おお　くまたん",
-   "en": "",
+   "en": "Ohh, Kumatan, lass.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:2",
    "speaker": "kumatan",
    "jp": "あ　さるじぃだ～",
-   "en": "",
+   "en": "Oh, it's Sarujii~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:3",
    "speaker": "kumatan",
    "jp": "どうしたの？[n]すごくうれしそうだね",
-   "en": "",
+   "en": "What is it?[n]You look really happy.",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:4",
    "speaker": "saruji",
    "jp": "実は…",
-   "en": "",
+   "en": "Well, ye see...",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:5",
    "speaker": "saruji",
    "jp": "孫が生まれての～",
-   "en": "",
+   "en": "I've got a new grandson~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:6",
    "speaker": "kumatan",
    "jp": "まご？",
-   "en": "",
+   "en": "A grandson?",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:7",
    "speaker": "saruji",
    "jp": "そうなんじゃ[n]むちゃ　かわいいんじゃよ～",
-   "en": "",
+   "en": "Aye, that I do! He's cute[n]as a button, I tell ye~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:8",
    "speaker": "kumatan",
    "jp": "へえ～",
-   "en": "",
+   "en": "Wooow~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:9",
    "speaker": "saruji",
    "jp": "かしこそうで[n]男前なんじゃよ～",
-   "en": "",
+   "en": "He looks clever,[n]and handsome to boot~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:10",
    "speaker": "kumatan",
    "jp": "よかったね～[n]さるじぃにぜんぜんになくて～",
-   "en": "",
+   "en": "What a relief~ He's[n]nothing like Sarujii~",
    "box": "bubble"
   },
   {
    "id": "eve_saru_f02:11",
    "speaker": "saruji",
    "jp": "く…[n]くまたん…",
-   "en": "",
+   "en": "K...[n]Kumatan...",
    "box": "bubble"
   }
  ]
