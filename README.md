@@ -21,7 +21,8 @@ helps most.
 | Title logo くまたんち | Left in Japanese: there is no official English logo |
 | Voices and songs | Left in Japanese (sound) |
 
-Known issues: the readings of a few names in the credits are guesses. Tested in DeSmuME from a cold boot, not on a real DS.
+Known issues: the readings of a few names in the credits are guesses. Tested in DeSmuME from a cold boot, not on a real DS; the
+14 days of the game were played scene by scene, not in one run.
 Progress and open points: `docs/status.md`.
 
 ## What's here

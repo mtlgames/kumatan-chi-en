@@ -136,7 +136,9 @@ local scenes = {
   flow_new_edit = { state = 4, route = join(W(200), OK, T(64, 128, 40), T(160, 48, 40), T(208, 128, 40), T(208, 128, 60), OK,  -- a day of two digits
     T(64, 48, 60), T(188, 48, 60), W(60), T(192, 164, 200)), proof = {} },
   flow_furniture = { state = 7, pokes = FULL, route = join(W(200), T(70, 64), TAPS(7, 50, 164)), proof = {} },
-  flow_toys = { state = 7, pokes = FULL, route = join(W(200), T(70, 96), TAPS(7, 50, 164)), proof = {} },
+  flow_bed = { state = 7, pokes = FULL, route = join(W(200), T(70, 64), DOWN, DOWN, DOWN, DOWN, DOWN, DOWN, DOWN, DOWN, DOWN, W(60),
+    OK, OK, W(100)), proof = {} },  -- the bed in use can't be removed
+  flow_toys = { state = 7,pokes = FULL, route = join(W(200), T(70, 96), TAPS(7, 50, 164)), proof = {} },
   flow_food = { state = 7, pokes = FULL, route = join(W(200), T(70, 128), TAPS(7, 50, 164)), proof = {} },
   flow_reform = { state = 7, pokes = FULL, route = join(W(200), T(176, 64), DOWN, TAPS(7, 50, 164)), proof = {} },
   flow_music = { state = 7, pokes = FULL, route = join(W(200), T(176, 96), TAPS(6, 50, 164)), proof = {} },

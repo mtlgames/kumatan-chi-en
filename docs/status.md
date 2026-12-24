@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. The release is next (phase 8, QA in the emulator, done 2026-12-24). The build is English throughout:
-  text, menus, scenery signs, textures and the opening movie's credits.
+- **Phase:** 9. Release: the zip of version 1.0 is built and checked (2026-12-24), not published. All phases are done.
+- **Next:** the owner publishes `release/Kumatanchi_EN_v1.0.zip` when they want to (`release/` is not in git: the release
+  command below makes it again). After that only player reports (GitHub issues) are left.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
     boot route to the save-file screen, container identity test (`tests/test_build.py`).
@@ -37,18 +38,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     shows every text in a window of its kind (`tools/view.py`): 549 sheets, each with a reviewer's `ok`, all 11,996 texts
     seen. Found and fixed: invisible labels in photo mode, a second 熊注意 sign, "Unable to Continue" cut off, letters
     left under the maker's logo, labels off centre, tight letters. One command for all of it: `tools/qa_check.py`.
+  - Phase 9: `tools/release.py --version 1.0 --force` builds, runs every gate side by side, makes the patch, applies it to a
+    clean dump, compares, checks it for original data and zips it with `docs/patch/README.md`. `tools/play_events.py` plays
+    all 422 event scripts to their last line. Seven agent playtesters played every group of chapters; their 27 notes are
+    fixed or ruled in `docs/bugs.md`, none was a crash or a blocker. Fixed for them: cursor of the name field, birthday
+    fields, the note after a photo, OK instead of Yes under statements, two icon badges, some wordings.
+- **What the checks do not cover:** nobody played the 14 real days in one run, the scenes were entered one by one; no real DS.
 - **After any change of code, font, pictures or text:** `tools/qa_check.py --todo`, then `vqa.py` from the skill on
   `work/qa/chunks/` (verdicts into `work/qa/verdicts/`, brief `docs/visual-qa-brief.md`, `--batch 6 --jobs 6`, no `--jp`: the
   sheets hold both games), then `tools/qa_check.py`. A tour takes 10 to 20 minutes on a new build, 90 seconds on the same;
   sheets whose pixels did not change keep their verdict.
 - **After any change of text:** put it in with `tools/batches.py fix`, then `tools/batches.py chapters`, `qa_gate.py init`
   on them, `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report, into a new folder per round
-  (next: `work/qa/story/verdicts/r11/NAME.tsv`; why: `docs/skill-gotchas.md`), else `text_check.py` and the release fail.
+  (next: `work/qa/story/verdicts/r12/NAME.tsv`; why: `docs/skill-gotchas.md`), else `text_check.py` and the release fail.
   Never write a verdict by hand. Each round finds new matters of taste: fix what is wrong, turn the rest down with a reason.
-- **For phase 9:** `tools/release.py` is still to be added (from the skill's `assets/release.py`); let it run
-  `tools/insert_check.py`, `tools/box_check.py` and `tools/qa_check.py`. `docs/text_unshown.tsv` is empty on purpose. The
-  agent playtest of every chapter on the release candidate has not begun. Notes of taste from story rounds r9 and r10
-  that were turned down are in `work/qa/story/reports/`; none is an error.
+- **A new version:** make the change and its reviews as above, then `tools/release.py --version 1.1`. `docs/text_unshown.tsv`
+  is empty on purpose. Notes of taste from story rounds r9 to r11 that were turned down are in `work/qa/story/reports*/`;
+  none is an error. A build at another path, for a try beside running emulators: `tools/build.py build/test.nds`.
 - **Speed:** other projects' emulators share this machine, ten at a time; `emu.py` then waits for a free place (its log says
   so). `box_check.py` takes about a minute when it is idle, over twenty when it is full; that is no hang.
   Now and then an emulator crashes while closing (exit 3221226505, its log already says `SCENE_OK`): run that scene again.

@@ -35,8 +35,11 @@ An `issue` is any of:
 A defect that repeats is an `issue` on every sheet it shows on: "looks systematic" or "minor" is no reason for `ok`.
 
 Not a defect, `ok`:
-- a text still typing out (the rows of a list type side by side: then all stop after the same number of letters), a page
+- a text still typing out (the rows of a list type side by side: then all stop after the same number of letters; "16 Takehito Harad" in
+  `flow_picture_21` is caught scrolling by, its last letter follows within 20 frames), a page
   still turning (the pale page with the zigzag edge or the small logo), a window opening;
+- a window closing: for one frame a speech bubble's text stands without its bubble, or a banner that has shrunk to a dot
+  stands over windows already empty. The original does both, frame for frame, only the two sheets stop at other frames;
 - the news line under the STATUS table without text: it is empty for a moment between any two lines, and the two builds
   are not at the same line. A speech bubble without text beside the TOUCH! sign is the same moment between two texts;
 - another colour of the sky, the map or the light than the original's: it follows the console's clock;
@@ -45,10 +48,12 @@ Not a defect, `ok`:
 - what stays Japanese on purpose: the logo くまたんち on the title and in the corner of menus, the kana pages of the name
   keyboard and its あ key, the shaved-ice flag 氷 in a gallery picture, the credits inside the opening movie on the upper
   screen (English captions stand on the lower one), unreadable squiggles on books and labels;
-- the game's own English art: STATUS, SHOPPING, INTERIOR, REFORM, ATHLETIC, KUMA-TAN, NEKO...;
+- the game's own English art: STATUS, SHOPPING, INTERIOR, KUMA-TAN, NEKO... (its REFORM and ATHLETIC are REMODEL and PLAY in ours);
 - the player's name WWWWWW or full-width WWWWWW: a test of the widest name; the money 999999 and days with other numbers;
 - a banner such as "Placed!" that covers the text below it for a moment. "Sold!" hides its question wholly: the English
   lines are centred, the original's stick out on the left;
+- "It was a little / adventure, kuma♪" in `text/thoughts_047`: measured, both lines start in the same pixel column; the thin
+  I beside the round a only looks shifted at sheet scale;
 - the font's small k: its arm is short and its foot long, wherever it stands;
 - Kumatan's manner of speaking: "Kumatan" for "I", "kuma" at the end of a line, stretched words with ~;
 - wordings settled in the story review: "Neko-tan" beside "Neko-kun" (the original changes too), "By the sheashore" (a

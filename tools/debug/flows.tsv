@@ -10,6 +10,7 @@ flow_new_game	4000	texts	arm9:0208E18C arm9:0208E1F0 arm9:0208D610 eve_prol_a01:
 flow_new_edit	2500	-	arm9:020B3E94 arm9:020AD07C
 flow_photo	1400	-	-
 flow_furniture	2500	-	arm9:0208D5CC arm9:0208D120
+flow_bed	2000	-	arm9:020B46BC
 flow_toys	2500	-	arm9:0208D4BC arm9:0208D0C0
 flow_food	2500	-	arm9:0208D544
 flow_reform	2500	-	arm9:0208D6DC

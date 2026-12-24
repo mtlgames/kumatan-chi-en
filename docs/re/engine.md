@@ -54,6 +54,9 @@ limits come from the original too: all its texts fit them but one name that the 
 - **Name field and birthday:** the original counts 13 px a character. The hook `name_cursor` at 0x02057E30 puts the cursor
   under the letter by the real widths; `number_field` (0x0205A3E8 month, 0x0205A420 day) puts blanks before one or two
   digits, so both stand in the middle.
+- **Buttons of a popup:** its object holds the number of its buttons at +0xC0 and their pictures at +0x88 and +0x8C, as
+  numbers in the order of `gfx/labels.tsv` (4 Back, 6 OK, 21 Yes, 22 No). The original closed two statements with はい; both
+  have OK now (0x0205E060, 0x02061E54).
 - **Narrow pairs:** `KERN` puts one blank pixel into "I-", "-I" and "'!"; `APART` moves ♪ two pixels and ○ one to the
   right; 0 and 1 are our own glyphs (`fonts/signs.txt`), as the font's 0 is its O and its 1 has no room behind it.
 - **Numbers in menus** are sprites, one a character: string at 0x020510A0, laid out by 0x02050F98 (alignment at +0x1C:

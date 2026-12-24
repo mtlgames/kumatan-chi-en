@@ -254,6 +254,14 @@ number_copy:
     add sp, sp, #16
     pop {r4, pc}
 
+; r0 = the first button of the save window r4: 6 OK if it is the only one (+C0), else 21 Yes
+save_button:
+    ldr r0, [r4, #0xC0]
+    cmp r0, #1
+    moveq r0, #6
+    movne r0, #21
+    bx lr
+
 ; the cursor of the name field: r2 = its x under letter r1 (from 0) of the text at sp+8, a string object that holds its bytes
 ; itself (+1) or, with bit 0 set, an address (+8). The game counts 13 px a letter; this takes their widths, text in the middle.
 name_cursor:
@@ -464,7 +472,11 @@ HOOKS = [
     (0x0205A3E8, None, "number_field"),
     (0x0205A3F4, 0xE3A02002, 0xE3A02001),
     (0x0205A420, None, "number_field"),
-    (0x020445D0, None, "caption"),        # in the loop that plays the opening movie
+    # A statement with one button is closed with OK, not Yes: "Your game will be saved.", "That furniture can't be removed."
+    (0x0205E060, 0xE3A00015, "save_button"),  # mov r0, #21
+    (0x02061E54, 0xE3A02015, 0xE3A02006),  # mov r2, #21 -> #6
+    (0x02061E64, 0xE2422016, 0xE2422007),  # sub r2, r2, #22 -> #7: -1 as before, no second button
+    (0x020445D0, None, "caption"),       # in the loop that plays the opening movie
     # The name keyboard opens on its letters, the cursor on A, not on the hiragana. Its constructor clears three words
     # in a loop; written out, that leaves room to set the page (+68) and the cursor's row (+96) to 1.
     (0x02057FF4, 0xE2840088, 0xE5842088),  # add r0, r4, #0x88 -> str r2, [r4, #0x88]

@@ -37,6 +37,7 @@ prepared scenes. All 422 event scripts are played to their last line by `tools/p
 - [x] step 0042 - "Place it here?", but no spot was chosen. **Fixed:** "Place this furniture?", and the same for playthings and food (arm9:0208D5CC, 0208D4BC, 0208D544).
 - [x] step 0044-0046 - a removed item "will be taken off the list", but it stays there as owned. **Fixed:** "will be put away" (arm9:0208E254, 0208D958). For practice props the list is real, so that text stays.
 - [x] step 0053 - Remodel asks "Make this change?", its button says "Place". **No change:** the original asks 変更します over the button 設置 too, and walls are changed, not placed.
+- [x] step 0060 - "That furniture can't be removed." is closed with "Yes". **Fixed:** the button is OK now, also under "Your game will be saved." (the last hooks but one of `HOOKS` in `tools/engine.py`).
 - [x] step 0054 - the tag "In use" reads as one word. **Fixed:** a wider blank in all tags (`tag` in `tools/redraw.py`).
 
 ## Practice, shows, thoughts, photos (`work/pt/thoughts`)
