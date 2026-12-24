@@ -35,3 +35,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - SKILL.md §Ground rules: `python - </dev/null` with a heredoc elsewhere opens the REPL and hangs on Windows; use `-c` or a file.
 - emulator-qa.md §Running: `emu.py` waits silently for a free slot when other projects run ten emulators; its log says so. Look there before thinking the game hangs.
 - emulator-qa.md §Running: `desmume-headless` can crash on closing (exit 3221226505, "script returned but is still running registered functions") after the scene passed; seen once in 71 scenes on a full machine. Run that scene again; `scene_states.py` has no option for one scene, so give it a list with one line.
+- graphics.md §Survey: "every file of a Done row differs" passes when a file holds several labels and one is still Japanese (大 and 小 on a keyboard page). For a row with several labels, test each one's sprite, and list in the row what stays.
+- translation.md §Glossary: give a term every kana spelling the script uses (サル山 / さる山), else the lint misses the other one.
+- translation.md §Review: `qa_gate.py` dates a verdict file by path and content, so a second `ok` with the same words over the old file keeps the old date and reads as NO VERDICT. Write each round into its own folder under `verdicts/`.

@@ -26,16 +26,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6: all texts translated and reviewed: 45 batch reviews, then the story review of 12 chapters in three rounds. Its
     important points are fixed; the last wording of chapters 02, 10 and 11 (a few lines) had no further reading. The
     pictures are redrawn by the build (`tools/redraw.py`, `signs.py`, `textures.py`; survey: `docs/re/graphics.md`), the
-    movie has captions (`tools/captions.py`). Proof of all of it: `tools/text_check.py`.
+    movie has captions (`tools/captions.py`). Proof of all of it: `tools/text_check.py`. An independent review found two
+    important points, both fixed: 大 and 小 on the letter pages of the keyboard are A and a, and さる山 is Monkey Mountain
+    everywhere.
 - **Next, phase 7:**
-  - `docs/polish.md`: 97 minor notes of the story review. Tick each: done, or turned down and why. Fixes go in with
-    `tools/batches.py fix`; afterwards make the chapters again (`tools/batches.py chapters`), run `qa_gate.py init` on them
-    and give the changed ones a new verdict, else `text_check.py` and the release fail.
+  - `docs/polish.md`: 102 open minor notes from the story review and the review of phase 6. Tick each: done, or turned down
+    and why. Fixes go in with `tools/batches.py fix`; afterwards make the chapters again (`tools/batches.py chapters`), run
+    `qa_gate.py init` on them, then `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report
+    into a new folder per round (`work/qa/story/verdicts/r5/NAME.tsv`; why: last line of `docs/skill-gotchas.md`), else `text_check.py` and the release fail. Never write a verdict by hand: the `fixed` of 02, 10 and 11 (`*_r3.tsv`)
+    was, so give those three to the reviewer again in any case.
   - The name keyboard opens on the hiragana page; make it open on the letters (`docs/re/engine.md`).
   - `romdiff.py`: no writes outside the allowed ranges. A `check` for phase 7 in `docs/status.json`.
 - **For later phases:**
-  - Phase 8, not in the scene list yet: the birthday and hand steps after the options, loading a save, the result screens
-    of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
+  - Phase 8, not in the scene list yet: the two letter pages of the name keyboard (scene `name`, then touch 30,87 for `A/1`
+    and 54,87 for `a`), the birthday and hand steps after the options, loading a save, the result screens of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
     "Shutter Chance"), the shop and practice buttons in all sizes, the signs in all four times of day. On the options page the green cursor frames
     only the middle of "Bottom": the field is three cells wide now, the cursor still one.
 - **Speed:** other projects' emulators share this machine, ten at a time; `emu.py` then waits for a free place (its log says

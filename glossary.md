@@ -80,7 +80,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | さらばじゃ | Fare ye well | | Sarujii's goodbye: "Fare ye well!" | |
 | ごきげんよう | Good day to you | | the refined-lady greeting | |
 | ツンデレ | tsundere | | | |
-| サル山 | Monkey Mountain | | the sign on it says MONKEYS | |
+| サル山 / さる山 / さるやま | Monkey Mountain | | the sign on it says MONKEYS | |
 | まぐろうくん | Maguro-kun | | | |
 | すももさん | Sumomo-san | | | |
 

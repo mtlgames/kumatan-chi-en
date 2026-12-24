@@ -38,7 +38,7 @@ Minor notes of the story pass, for phase 7. Tick a line when it is done or turne
 - [ ] `arm9:02092994` - harmonica: easy instrument, surprisingly deep - The "* Music, difficulty" note runs on from the sentence. The other trick props, and the Japanese here, give it its own line. - `Easy to pick up, but it has[n]surprising depth.[n]* Music, difficulty: low`
 - [ ] `arm9:020B0360` - すごいかモー - this is the reaction to a perfect Power trick, and "Moo-ybe that's amazing" sounds doubtful just before "You've mastered it perfectly". The style sheet's other device fits better - `I moo-st say, amaaazing~`
 - [ ] `arm9:020AFFF0` - すごいかモー - same line and same problem; the praise should be clear so that Kumatan's slip afterwards lands - `I moo-st say, amaaazing~`
-- [ ] `arm9:020B0710` and the 17 other がんばれよな！ openers in Neko-kun's Music and Power sets (same EN) - "ya hear!" is Tora's folksy register, not a street cat's, and it opens 18 sessions - `Give it yer best, got it?`
+- [x] `arm9:020B0710` and the 17 other がんばれよな！ openers in Neko-kun's Music and Power sets (same EN) - "ya hear!" is Tora's folksy register, not a street cat's, and it opens 18 sessions - turned down: story round 3 already made it `Ya better give it[n]all ya got!`, which `arm9:020B0730` answers ("ya gave it all ya got!"); "yer" is Sarujii's form
 - [ ] `arm9:020B1460` - ぜんぜんダメだな！ - neutral for Neko-kun - `Man, that was no good[n]at all!`
 - [ ] `arm9:020AFC10` - カンペキや！ - neutral for Tora; her other かんぺきや lines have "darlin'" - `Just perfect, hon!`
 - [ ] `arm9:020B251C`, `arm9:020B2534` - 最高やで！くまたん！！ - her や is dropped, while さいこーやで in the Music set has "dang best" - `You're the dang greatest,[n]Kumatan!!`
@@ -99,3 +99,12 @@ Minor notes of the story pass, for phase 7. Tick a line when it is done or turne
 - [ ] `arm9:020B6554` - 園長 (voice cast) - "Director: Chao Sasaki" is followed soon after by "Director: Shigatake" (ディレクター, `arm9:020B659C`). The same label covers a character and a staff job, so it reads as two directors - `Zoo Director: Chao Sasaki[n][n]`
 - [ ] `arm9:020B6928` - 作・編曲 for the opening theme - this has "Music & Arrangement", but the same credit for the ending theme (`arm9:020B6964`) has "Music/Arranging". The longer name there needs the short form, so change this one - `Music/Arranging: Kimihiro Abe[n]Mixing: Masaaki Kaneko[n]`
 - [ ] `arm9:020B632C` - マニピュレート - "Manipulation" alone means nothing to an English reader; the credit is for synth and sequencer work - `Synth Programming: Masaaki Kaneko[n][n]`
+
+From the review of phase 6:
+
+- [ ] `gfx/labels.tsv` cell 103 (まぁまぁ) - "It's okay" is what Kumatan feels about the keeper, beside "Loves you", "Likes you", "Dislikes you"; "it" refers to nothing - `You're okay`
+- [ ] `eve_prol_a02:1` and `arm9:0209A648` - Kumatan says "I", which D9 rules out - `Nice to meet you![n]This is Kumatan!` and `Is Kumatan...[n]pretty, kuma?`; if "I'm Kumatan" is meant as an exception, write that in `docs/style-reference.md`
+- [ ] `gui_cell_parts01.NCGR` cell 5 - the status portrait says "KUMA-TAN", the game's own English, but the glossary lists "Kuma-tan" as a spelling to avoid - redraw it as KUMATAN, or record in D13 that it stays
+- [ ] `gui_01.ftx`, album screen - the legend "(X) button:Keep" has no space after the colon - leave a gap, or drop the colon
+- [ ] `eve_sumo_b18:3` - くまたんのファッションにも - The sentence is split so that the next bubble holds only "...as well, okay?", which reads as a leftover. Change this line together with `b18:4`. - `Kumatan's fashion[n]matters too...`
+- [ ] `eve_sumo_b18:4` - 気を使ってあげてね - Second half of the fix above. - `...so keep it[n]in mind, okay?`

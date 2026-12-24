@@ -46,6 +46,25 @@ def test_every_row_of_the_survey_is_redrawn():
     assert [n for n in new if n.endswith(".ftx") and len(new[n]) != len(files[n])] == []
 
 
+@needs_rom
+def test_keyboard_changes_only_the_case_keys():
+    """A and a stand on the letter pages (cells 2 and 3) in place of 大 and 小; the kana pages stay as they are."""
+    rom = ndspy.rom.NintendoDSRom(build.ROM.read_bytes())
+    files = {Path(path).name.lower(): data for _, path, data in parts.files(rom)}
+    new = {**files, **{name: part.save() for name, part in redraw.labels(files).items()}}
+    was, now = (redraw.Bank(f, "gui_cell_panel01") for f in (files, new))
+    for cell, want in enumerate([set(), set(), {115}, {115}]):
+        assert len(was.cells[cell]) == len(now.cells[cell])
+        pairs = list(zip(was.cells[cell], now.cells[cell]))
+        assert all(a.attrs() == b.attrs() for a, b in pairs)
+        assert {a.tile for a, b in pairs if (was.art(a) != now.art(b)).any()} == want
+    keys = now.art(next(s for s in now.cells[2] if s.tile == 115))
+    for top, letter in ((0, "A"), (16, "a")):
+        ink = keys[top:top + 15, :15] == 5
+        mask = redraw.letters(letter, bold=True)
+        assert (ink[ink.any(axis=1)][:, ink.any(axis=0)] == mask[mask.any(axis=1)]).all()
+
+
 def test_captions_follow_each_other_and_fit():
     at = 0x02200000
     raw = captions.block(at)

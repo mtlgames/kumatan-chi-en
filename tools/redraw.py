@@ -390,6 +390,23 @@ def book(menus):
     menus.put(cover, art)
 
 
+def case_keys(panel):
+    """大 and 小 on the letter pages of the name keyboard, two keys in one sprite of 16x32: A and a. The kana pages have
+    another sprite in its place."""
+    keys = next(s for s in panel.cells[2] if s.tile == 115)
+    if any(s.tile == keys.tile for c in (0, 1) for s in panel.cells[c]):
+        raise ValueError("the keyboard's case keys are not as expected")
+    art = panel.art(keys)
+    for top, text in ((0, "A"), (16, "a")):
+        key = art[top:top + 15, :15]  # inside the dark edge at the right and the bottom
+        key[key == 5] = 7
+        mask = letters(text, bold=True)
+        mask = mask[mask.any(axis=1)]
+        y, x = (15 - mask.shape[0]) // 2, (15 - mask.shape[1]) // 2
+        key[y:y + mask.shape[0], x:x + mask.shape[1]][mask] = 5
+    panel.put(keys, art)
+
+
 def options(panel):
     """The names under the boxes of the profile and option pages; the day comes after the month, so only a stroke parts
     them."""
@@ -422,6 +439,7 @@ def labels(files):
     yen(parts)
     small_logo(parts, files)
     book(banks["mainmenu01"])
+    case_keys(banks["panel01"])
     options(banks["panel01"])
     out = {}
     for b in banks.values():
