@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate is next (phase 5, engine and marker build, done 2026-12-24). No text is in English yet: the build
-  is the Japanese text on the English engine.
+- **Phase:** 7. Insert, fit, check is next (phase 6, translation, done 2026-12-24). The build is English throughout: text,
+  menus, scenery signs, textures and the opening movie's credits.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
     boot route to the save-file screen, container identity test (`tests/test_build.py`).
@@ -23,22 +23,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
     text buffers, room for longer arm9 text, faster typing, default name Keeper. Every entry in `script/` names its `box`;
     `docs/boxes.tsv` has the limits, measured in the game by `tools/box_check.py` (marker build, all scenes, one shot of
     each box in `work/qa/shots/`). `tools/marker.py` makes test builds, `--set ID=TEXT` tries single lines.
-- **Size of the job:** 7016 script strings, 4980 in arm9 and the DS menu title (about 8340 different texts, 127,000
-  characters), about 30 groups of graphics text.
-- **Next, phase 6:**
-  - `tools/batches.py` still has the skill's sample ADAPTER: set `NEWLINE = "[n]"`, `%1` and `%s` as codes, and use
-    `script.misfits(docs)` for the fit (pixels, lines, bytes; `docs/boxes.tsv`).
-  - Rules for the translators' brief: most bubbles take 2 lines of 195 px (about 28 letters), Sumomo's in the shop 3 of 117,
-    a list row 130 px (about 18 letters). No blanks to centre a text: the build does it. Allowed signs beyond ASCII:
-    `— … é ♥ ♪ ■ × ○` (`■` draws a paw); `[` and `]` only in `[n]`. At most one `%1` in a text; it counts as 78 px.
-  - Entries of `kind` "piece" are joined with a number or name in the game (news line, photo price); "not text" ones stay
-    as they are. Credits: each text is two lines of the roll and keeps its closing `[n]`.
-  - The opening movie has Japanese captions inside the video (`docs/re/graphics.md`).
+  - Phase 6: all texts translated and reviewed: 45 batch reviews, then the story review of 12 chapters in three rounds. Its
+    important points are fixed; the last wording of chapters 02, 10 and 11 (a few lines) had no further reading. The
+    pictures are redrawn by the build (`tools/redraw.py`, `signs.py`, `textures.py`; survey: `docs/re/graphics.md`), the
+    movie has captions (`tools/captions.py`). Proof of all of it: `tools/text_check.py`.
+- **Next, phase 7:**
+  - `docs/polish.md`: 97 minor notes of the story review. Tick each: done, or turned down and why. Fixes go in with
+    `tools/batches.py fix`; afterwards make the chapters again (`tools/batches.py chapters`), run `qa_gate.py init` on them
+    and give the changed ones a new verdict, else `text_check.py` and the release fail.
+  - The name keyboard opens on the hiragana page; make it open on the letters (`docs/re/engine.md`).
+  - `romdiff.py`: no writes outside the allowed ranges. A `check` for phase 7 in `docs/status.json`.
 - **For later phases:**
-  - Phase 7: the name keyboard opens on the hiragana page; make it open on the letters (`docs/re/engine.md`).
   - Phase 8, not in the scene list yet: the birthday and hand steps after the options, loading a save, the result screens
-    of lesson and show.
-- **Speed:** other projects' emulators share this machine. `box_check.py` takes about a minute when it is idle, up to six
-  when it is busy; that is no hang.
+    of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
+    "Shutter Chance"), the shop and practice buttons in all sizes, the signs in all four times of day. On the options page the green cursor frames
+    only the middle of "Bottom": the field is three cells wide now, the cursor still one.
+- **Speed:** other projects' emulators share this machine, ten at a time; `emu.py` then waits for a free place (its log says
+  so). `box_check.py` takes about a minute when it is idle, over twenty when it is full; that is no hang.
+  Now and then an emulator crashes while closing (exit 3221226505, its log already says `SCENE_OK`): run that scene again.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing that stops the work. Some names in the credits have no known reading in Latin letters;
+  these are guesses, to be corrected in `script/arm9/credits.json` and `gfx/captions.tsv` if anyone knows better: 留桜良姫
+  "Raki Ruo", 紫季伊冬那 "Itona Shiki", 坂上なち "Nachi Sakagami", 菅野拾弐 "Juni Kanno", ボマーン "Bomaan",
+  スタジオバスマウス "Studio Bus Mouse", セルダンデザイン "Seldan Design".

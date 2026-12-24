@@ -290,7 +290,17 @@ caption_hide:
     str r2, [r1]
     ldr r2, [pc, #COLORS2]
     str r2, [r1, #4]
-    ldr r1, [pc, #OAM]
+    mov r1, #0x7000000   ; the board in the extras is made of sprites too: put the game's front ones a step behind
+    add r1, r1, #0x400
+    mov r3, #120
+caption_back:
+    ldrh r2, [r1, #4]
+    tst r2, #0xC00
+    orreq r2, r2, #0x400
+    strh r2, [r1, #4]
+    add r1, r1, #8
+    subs r3, r3, #1
+    bne caption_back
 caption_show:
     ldr r2, [r6], #4
     str r2, [r1], #4

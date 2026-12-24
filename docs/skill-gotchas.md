@@ -34,3 +34,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md §Formats: Vanillaware's FMBS cut-outs (`.mbs` beside `.ftx`): layout in `tools/mbs.py`.
 - SKILL.md §Ground rules: `python - </dev/null` with a heredoc elsewhere opens the REPL and hangs on Windows; use `-c` or a file.
 - emulator-qa.md §Running: `emu.py` waits silently for a free slot when other projects run ten emulators; its log says so. Look there before thinking the game hangs.
+- emulator-qa.md §Running: `desmume-headless` can crash on closing (exit 3221226505, "script returned but is still running registered functions") after the scene passed; seen once in 71 scenes on a full machine. Run that scene again; `scene_states.py` has no option for one scene, so give it a list with one line.

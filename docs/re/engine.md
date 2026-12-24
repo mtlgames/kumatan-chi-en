@@ -40,6 +40,9 @@ Every real build has it; the identity tests build without it. The `HOOKS` list n
 - **Pixels instead of bytes:** the shouts of the audience, the news line and all centred windows go by the measured width.
 - **One-character fields** (drama screen, sex) are three cells wide, for "Top" or "Boy".
 - **Typing** shows 2 characters every 3 frames, not 1, as English lines have more characters.
+- **Movie captions:** a hook in the movie player's loop (0x020445D0) shows English credits on the bottom screen as sprites
+  120-127, by the movie's clock; the game's own front sprites go one priority back for it, as the board in the extras is
+  made of sprites. Text, times and pictures: `tools/captions.py`; the player: graphics.md, Opening movie.
 - **Default name:** `Keeper` (しいくいん has 5 characters, and the code pushed exactly 5).
 
 Box limits in pixels and lines: `docs/boxes.tsv`; which text goes in which box: `tools/script.py` (`BOX_OF_*`). The
