@@ -49,6 +49,7 @@ the emulator. The redraws are made at each build by `tools/redraw.py` (menus), `
 | profile | `gui_cell_parts01.NCGR` | 名前, 性別, 利き手, たん生日, 称号 | profile (cell 7) | Done |
 | status | `gui_cell_parts01.NCGR` | 今の気分, 空腹度, 飼育員さん | status (cell 5) | Done |
 | done | `gui_cell_parts01.NCGR` | 購入 売却 設置 撤去 交換 変更 消去 セーブ 登録 外 + しました | result banners (cells 22-71, 5 sizes each) | Done |
+| icon-badges | `gui_cell_parts01.NCGR` | ATHLETIC, REFORM (the game's own English) | icons of the lists (cells 13, 14) | Done: PLAY, REMODEL |
 | tags | `gui_cell_parts01.NCGR` | 売り切れ, 設置中, 使用中, コンプリート！, フリープレイ！, おけいこ, くまたんショー, キープ, 貧乏, 洋風, 和風, ファンシー, 高級, 民族, 未来, 所持数 | item tags (cells 72-89) | Done |
 | moods | `gui_cell_parts01.NCGR` | うれしい, たのしい, かなしい, やるきなし, いかり, びみょう, いっぱい, まんぞく, ふつう, すいた…, はらぺこ, とてもすき, すき, まぁまぁ, きらい, だいきらい, なまいき, どんぞこ | status values (cells 90-107) | Done |
 | units | `gui_cell_parts01.NCGR` | 円 | price (cell 119) | Done: YEN |

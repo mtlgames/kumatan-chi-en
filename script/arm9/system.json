@@ -401,7 +401,7 @@
   {
    "id": "arm9:0208E254",
    "jp": "　　　　■家具の撤去　■　　　　[n]　　　　選択された家具を　　　　[n]　　　　リストから外します　　　",
-   "en": "■ Remove Furniture ■[n]The chosen furniture will be[n]taken off the list.",
+   "en": "■ Remove Furniture ■[n]The chosen furniture[n]will be put away.",
    "box": "sign"
   },
   {
@@ -413,7 +413,7 @@
   {
    "id": "arm9:0208D5CC",
    "jp": "　　　　■家具の設置　■　　　　[n]　設置します　よろしいですか？　",
-   "en": "■ Place Furniture ■[n]Place it here?",
+   "en": "■ Place Furniture ■[n]Place this furniture?",
    "box": "sign"
   },
   {
@@ -443,7 +443,7 @@
   {
    "id": "arm9:0208D958",
    "jp": "　　　　■遊具の撤去　■　　　　[n]　　　　選択された遊具を　　　　[n]　　　　リストから外します　　　",
-   "en": "■ Remove a Plaything ■[n]The chosen plaything will be[n]taken off the list.",
+   "en": "■ Remove a Plaything ■[n]The chosen plaything[n]will be put away.",
    "box": "sign"
   },
   {
@@ -455,7 +455,7 @@
   {
    "id": "arm9:0208D4BC",
    "jp": "　　　　■遊具の設置　■　　　　[n]　設置します　よろしいですか？　",
-   "en": "■ Place a Plaything ■[n]Place it here?",
+   "en": "■ Place a Plaything ■[n]Place this plaything?",
    "box": "sign"
   },
   {
@@ -479,7 +479,7 @@
   {
    "id": "arm9:0208D544",
    "jp": "　　　　■食べ物の設置■　　　　[n]　設置します　よろしいですか？　",
-   "en": "■ Place Food ■[n]Place it here?",
+   "en": "■ Place Food ■[n]Place this food?",
    "box": "sign"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "arm9:0208D100",
    "jp": "　　データをセーブします　　　",
-   "en": "Saving your game.",
+   "en": "Your game will be saved.",
    "box": "popup"
   }
  ]

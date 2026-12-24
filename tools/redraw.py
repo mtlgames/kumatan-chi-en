@@ -239,7 +239,7 @@ def tag(bank, cell, text):
     frame, inside = art[0, 32], np.bincount(art.ravel()).argmax()
     clean = tag_shape(bank)
     art = np.choose(clean, (0, frame, inside)).astype(np.uint8)
-    mask = letters(text, blank=2)
+    mask = letters(text, blank=4)
     long = mask.shape[1] > 56  # its first letter would touch the round corner of the frame
     x, y = (64 - mask.shape[1]) // 2 + long, 3 + long
     ink = {82: 2, 83: 5, 85: 4, 87: 11}.get(cell, frame)
@@ -359,6 +359,33 @@ def yen(parts):
     parts.cells[119] = [new]
 
 
+BADGE_LETTERS = {  # five rows each, like the game's own
+    "R": "##.|#.#|##.|#.#|#.#", "E": "###|#..|###|#..|###", "M": "#####|#.#.#|#.#.#|#.#.#|#.#.#", "O": "###|#.#|#.#|#.#|###",
+    "D": "##.|#.#|#.#|#.#|##.", "L": "#..|#..|#..|#..|###", "P": "####|#..#|####|#...|#...", "A": "####|#..#|####|#..#|#..#",
+    "Y": "#.#|#.#|###|.#.|.#."}
+
+
+def badges(parts):
+    """The words on two icons of the lists, the game's own English, in the words of our menus: ATHLETIC, REFORM."""
+    for cell, text in ((13, "PLAY"), (14, "REMODEL")):
+        icon = parts.cells[cell][0]
+        art = parts.art(icon)
+        old = art[23:30]
+        if (old == 5).sum() < 60 or (old == 6).sum() < 90:
+            raise ValueError(f"icon {cell} has no badge")
+        old[:, 1:] = 3
+        old[0:6:2, 3:] = 4  # the stripes of the paper, as beside the shorter badges
+        word = np.zeros((5, 0), bool)
+        for ch in text:
+            glyph = np.array([[c == "#" for c in row] for row in BADGE_LETTERS[ch].split("|")])
+            word = np.hstack([word, np.zeros((5, 1), bool), glyph])
+        left = 1 if word.shape[1] > 28 else 17 - word.shape[1] // 2
+        bar = old[:, left:left + word.shape[1] + 1]
+        bar[:] = 6
+        bar[1:6, :-1][word] = 5
+        parts.put(icon, art)
+
+
 def small_logo(parts, files):
     """The pale logo in the corner of the menu boards, in two sprites."""
     from picture import nearest, rgb
@@ -440,6 +467,7 @@ def labels(files):
     header(parts)
     sold_out(parts)
     yen(parts)
+    badges(parts)
     small_logo(parts, files)
     book(banks["mainmenu01"])
     case_keys(banks["panel01"])

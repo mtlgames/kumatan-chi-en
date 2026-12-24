@@ -13,12 +13,16 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and events | Not started |
-| Menus and system messages | Not started |
-| Title screen and graphics with text | Not started |
-| Credits | Not started |
+| Story: all 422 scenes, prologue and endings | Translated |
+| Menus, items, shop, tutorials, news, practice and shows | Translated |
+| Buttons, banners and signs drawn as pictures | Translated (redrawn) |
+| Name entry | Translated; opens on the English letters |
+| Credits, in the staff roll and in the opening movie | Translated (the movie's as captions on the lower screen) |
+| Title logo くまたんち | Left in Japanese: there is no official English logo |
+| Voices and songs | Left in Japanese (sound) |
 
-Work in progress; no release yet. See `docs/status.md`.
+Known issues: the readings of a few names in the credits are guesses. Tested in DeSmuME from a cold boot, not on a real DS.
+Progress and open points: `docs/status.md`.
 
 ## What's here
 
@@ -43,7 +47,8 @@ git clone https://github.com/mtlgames/kumatan-chi-en
 cd kumatan-chi-en
 pip install -r requirements.txt
 # copy your dump to: rom/Kumatan Chi (Japan).nds
-#   (67108864 bytes, SHA-1 e4679dafc91bd33bd9fd00fec410d041c3f50b9c; the build refuses any other dump, see rom.sha1)
+#   (67,108,864 bytes, CRC32 33009B55, MD5 4d4acc0d01451f565d54caa27f8bbf67,
+#   SHA-1 e4679dafc91bd33bd9fd00fec410d041c3f50b9c; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/kumatan-chi_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```

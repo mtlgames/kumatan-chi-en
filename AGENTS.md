@@ -15,7 +15,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - QA:       `python -X utf8 tools/qa_check.py` (phase 8's gate: build, tour, reviews, coverage, centring; `--todo` lists the sheets to review); `tools/tour.py [NAME..]` plays scenes and the flows of `tools/debug/flows.tsv` into `work/qa/tour/`
 - Text:     `python -X utf8 tools/batches.py fix FILE.tsv` puts English into `script/` (id, tab, text; checked first); `tools/text_check.py` proves text, story review and pictures complete; `tools/insert_check.py` that plus all tests and `docs/polish.md`; `tools/review.py` runs reviews, `tools/findings.py` turns reports into fixes
 - Pictures: `python -X utf8 tools/redraw.py work/gfx/redraw` (menus, wording in `gfx/labels.tsv`), `tools/signs.py` (scenery), `tools/textures.py`, `tools/captions.py` (movie, `gfx/captions.tsv`); the build runs them all
-- Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
+- Events:   `python -X utf8 tools/play_events.py [NAME|FAMILY..]` (plays all 422 event scripts to their end; `--shots` keeps a picture of every line)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (every gate, patch, re-apply, audit, `release/*.zip` with `docs/patch/README.md`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

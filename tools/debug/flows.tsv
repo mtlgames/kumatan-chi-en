@@ -8,6 +8,7 @@ news_1	9000	news=1 scene=touch	arm9:020B4734 arm9:020B4880 arm9:020B4A2C
 news_2	9000	news=2 scene=touch	arm9:020B4C04 arm9:020B4DA0 arm9:020B5080
 flow_new_game	4000	texts	arm9:0208E18C arm9:0208E1F0 arm9:0208D610 eve_prol_a01:1
 flow_new_edit	2500	-	arm9:020B3E94 arm9:020AD07C
+flow_photo	1400	-	-
 flow_furniture	2500	-	arm9:0208D5CC arm9:0208D120
 flow_toys	2500	-	arm9:0208D4BC arm9:0208D0C0
 flow_food	2500	-	arm9:0208D544

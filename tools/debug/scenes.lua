@@ -80,6 +80,7 @@ local scenes = {
   -- the room with the redrawn pieces: toilet door WC, TV, crate of ORANGES (the shabby table), and the bear with its sign
   flow_room = { state = 6, pokes = save(SEEN, ITEMS, { { S + 0x83, 1, 1 }, { S + 0x8A, 1, 0 }, { S + 0x92, 1, 5 } }), proof = {},
     route = join(W(400), T(236, 22, 200), { { 300, "left" }, { 60, "-" }, { 300, "right" }, { 60, "-" }, { 300, "right" }, { 60, "-" }, { 300, "right" }, { 60, "-" } }) },
+  flow_photo = { state = 6, pokes = FULL, route = join(PHOTO, W(400)), proof = {} },  -- with the note on the photo's quality
   -- items
   item = { state = 7, pokes = FULL, route = W(120), proof = { state = 7, step = "0", class = 0x20B51E0 } },
   item_furniture = { state = 7, pokes = FULL, route = join(W(200), T(70, 64)), proof = { state = 7, step = "1", class = LIST } },
@@ -132,7 +133,7 @@ local scenes = {
   gallery_picture = { state = 15, pokes = DONE, route = join(W(200), ROW3, OK, OK), proof = { state = 15, class = EXTRAS, cstep = "6.7" } },
   -- flows for tools/tour.py, played on past the screen they start from (tools/debug/flows.tsv)
   flow_new_game = { state = 4, route = join(W(200), OK, OK, OK, TAPS(14, 128, 100)), proof = {} },
-  flow_new_edit = { state = 4, route = join(W(200), OK, T(64, 128, 40), T(160, 48, 40), T(208, 48, 40), T(208, 48, 40), OK,
+  flow_new_edit = { state = 4, route = join(W(200), OK, T(64, 128, 40), T(160, 48, 40), T(208, 128, 40), T(208, 128, 60), OK,  -- a day of two digits
     T(64, 48, 60), T(188, 48, 60), W(60), T(192, 164, 200)), proof = {} },
   flow_furniture = { state = 7, pokes = FULL, route = join(W(200), T(70, 64), TAPS(7, 50, 164)), proof = {} },
   flow_toys = { state = 7, pokes = FULL, route = join(W(200), T(70, 96), TAPS(7, 50, 164)), proof = {} },

@@ -229,6 +229,91 @@ sign_width:
     addne r1, r1, #8
     bx lr
 
+; setText for a number of one or two full-width digits in a field of 26 px: blanks of 9 or 6 px before it (codes 01-04)
+number_field:
+    push {r4, lr}
+    sub sp, sp, #16
+    mov r4, #0
+    str r4, [sp]
+    ldrb r4, [r1, #2]
+    cmp r4, #0
+    mov r4, #4
+    movne r4, #3
+    strb r4, [sp, #4]
+    mov r4, #1
+    movne r4, #2
+    strb r4, [sp, #5]
+    add ip, sp, #6
+number_copy:
+    ldrb r4, [r1], #1
+    strb r4, [ip], #1
+    cmp r4, #0
+    bne number_copy
+    add r1, sp, #4
+    bl #SET_TEXT
+    add sp, sp, #16
+    pop {r4, pc}
+
+; the cursor of the name field: r2 = its x under letter r1 (from 0) of the text at sp+8, a string object that holds its bytes
+; itself (+1) or, with bit 0 set, an address (+8). The game counts 13 px a letter; this takes their widths, text in the middle.
+name_cursor:
+    push {r4, r5, r6, r7, lr}
+    mov r6, r1
+    ldrb r0, [sp, #28]
+    tst r0, #1
+    ldrne r5, [sp, #36]
+    addeq r5, sp, #29
+    mov r0, #7
+    bl name_width
+    mov r2, #128
+    cmp r0, #0
+    beq name_cursor_end
+    rsb r7, r0, #0x100
+    mov r0, r6
+    bl name_width
+    mov r4, r0
+    add r7, r7, r0
+    add r0, r6, #1
+    bl name_width
+    cmp r0, r4
+    addeq r0, r4, #12
+    add r7, r7, r0
+    asr r2, r7, #1
+name_cursor_end:
+    pop {r4, r5, r6, r7, pc}
+; r0 = the width of the first r0 letters (2 bytes each, 7 at most) of the text r5
+name_width:
+    push {r4, lr}
+    sub sp, sp, #24
+    add r1, sp, #4
+    mov r2, r5
+    lsl r0, r0, #1
+name_copy:
+    mov ip, #0
+    cmp r0, #0
+    ldrbne ip, [r2], #1
+    strb ip, [r1], #1
+    sub r0, r0, #1
+    cmp ip, #0
+    bne name_copy
+    ldrb r0, [sp, #4]
+    cmp r0, #0
+    beq name_width_end
+    ldr r1, [pc, #GAME]
+    ldr r1, [r1, #0x10]
+    ldr r1, [r1, #0xC4]
+    str r1, [sp]
+    ldr r4, [pc, #WINDOW]
+    mov r0, r4
+    add r1, r4, #0xEE
+    add r2, r4, #0xEF
+    add r3, sp, #4
+    bl #MEASURE
+    ldrb r0, [r4, #0xEE]
+name_width_end:
+    add sp, sp, #24
+    pop {r4, pc}
+
 ; the name the name screen starts with, into its list r0 of 16-bit characters (+4 how many, +8 room): 6, not 5
 default_name:
     push {r4, r5, r6, lr}
@@ -373,6 +458,12 @@ HOOKS = [
     (0x02053B90, 0xE3A00030, 0xE3A00022),  # its x: 48 -> 34
     (0x02051000, 0xE2811008, "sign_width"),
     (0x02058EC0, None, "default_name"),   # bl 02058B0C, five pushes for しいくいん
+    (0x02057E30, 0xE0222091, "name_cursor"),  # mla r2, r1, r0, r2: 13 px a letter
+    # Month and day of the birthday: in the middle of their fields, not filled up with a full-width blank to two digits.
+    (0x0205A3BC, 0xE3A02002, 0xE3A02001),  # digits, mov r2, #2 -> #1
+    (0x0205A3E8, None, "number_field"),
+    (0x0205A3F4, 0xE3A02002, 0xE3A02001),
+    (0x0205A420, None, "number_field"),
     (0x020445D0, None, "caption"),        # in the loop that plays the opening movie
     # The name keyboard opens on its letters, the cursor on A, not on the hiragana. Its constructor clears three words
     # in a loop; written out, that leaves room to set the page (+68) and the cursor's row (+96) to 1.
@@ -385,9 +476,9 @@ HOOKS = [
     (0x0205802C, 0xE5C41096, 0xE5C43096),  # strb r1 -> r3, [r4, #0x96]
 ]
 STRCPY, DIVIDE, MEASURE, STRLEN, OPEN = 0x02010F60, 0x020160BC, 0x02028A74, 0x02010F44, 0x02029104
-SNPRINTF, PUSH, MOVIE_STEP = 0x02010D7C, 0x020591E8, 0x020428D4
+SNPRINTF, PUSH, MOVIE_STEP, SET_TEXT = 0x02010D7C, 0x020591E8, 0x020428D4, 0x02027B88
 CALLS = {0x02058EC0: 0x02058B0C, 0x020281B0: STRCPY, 0x02028BC4: DIVIDE, 0x0204D4F4: STRLEN, 0x0205E958: SNPRINTF,
-         0x02053FA8: OPEN, 0x02059E34: OPEN, 0x020445D0: MOVIE_STEP}  # the calls the hooks replace
+         0x02053FA8: OPEN, 0x02059E34: OPEN, 0x020445D0: MOVIE_STEP, 0x0205A3E8: SET_TEXT, 0x0205A420: SET_TEXT}  # the calls the hooks replace
 CAPTION_TILES, (CAPTION_COLORS0, CAPTION_COLORS2) = captions.VRAM, captions.colors()
 WINDOW_AT = NEW - 0x20    # a window object to measure with: only its +D8 to +EF are used, zeros in the block
 LONGEST_NAME = ("あ" * 6).encode("cp932")     # the name screen takes 6 characters, 13 px at most each
@@ -405,7 +496,7 @@ def code():
     ks = keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM)
     lines = [ln for ln in (ln.split(";")[0].strip() for ln in ASM.splitlines()) if ln]
     fixed = {n: globals()[n] for n in ("STRCPY", "DIVIDE", "MEASURE", "OPEN", "SNPRINTF", "PUSH", "WINDOW_AT", "NEW",
-                                       "ARENA_LO", "MOVIE_STEP", "CAPTION_TILES", "CAPTION_COLORS0", "CAPTION_COLORS2")}
+                                       "ARENA_LO", "MOVIE_STEP", "SET_TEXT", "CAPTION_TILES", "CAPTION_COLORS0", "CAPTION_COLORS2")}
     labels, at = {}, CODE
     for ln in lines:
         if ln.endswith(":"):

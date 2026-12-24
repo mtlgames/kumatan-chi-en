@@ -53,4 +53,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Contact sheets: of several similar frames keep the one with the most ink, not the first: lists type all rows side by side, and a reviewer takes the half-typed one for cut names.
 - emulator-qa.md §String viewer: refilling an open window adds the centring to its old start each time, so the texts sink from shot to shot. Reset the start (here +E9) before every text.
 - emulator-qa.md §Debug tool: the first touch on the title may only end its animation. Wait for the title's state and touch twice; a fixed frame count misses on a busy machine.
+- emulator-qa.md §Making long tours faster: hundreds of short scenes spend most of their time booting. Save a state at frame 1, load the debug scripts anew for each scene and play twenty after one boot (`tools/debug/play_events.lua`): 422 event scripts in 10 minutes on a full machine, instead of about an hour.
+- emulator-qa.md §Text coverage: a string viewer proves the text, not the scene. Play every event script to its end with a touch for each text, and compare the texts shown with the script's (`tools/play_events.py`).
+- assets/release.py: runs its steps one after the other; ours takes a dict of commands and runs them side by side.
+- emulator-qa.md §Agent playtest: playtesters started side by side share one scratchpad, and three of ours wrote a helper `p.sh` there; one call went out with another tester's taps. Tell each to keep its scripts in its own session folder.
 - Edit/Write also trim a trailing blank at the end of an edit string: end it inside the line.

@@ -14,7 +14,7 @@ tag	76	使用中	In use
 tag	77	コンプリート！	Complete!
 tag	78	フリープレイ！	Free play!
 tag	79	おけいこ	Practice
-tag	80	くまたんショー	Kumatan Show
+tag	80	くまたんショー	Show
 tag	81	キープ	Keep
 tag	82	貧乏	Shabby
 tag	83	洋風	Western
@@ -45,7 +45,7 @@ value	107	どんぞこ	Rock Bottom
 button	135	買う	Buy
 button	144	写真を売る	Sell photos
 button	153	話をする	Talk
-button	162	やめる	Quit
+button	162	やめる	Leave
 button	171	戻る	Back
 button	180	キャンセル	Cancel
 button	189	決定	OK

@@ -33,7 +33,7 @@ one per bubble, and never so many that the joke is hard to read.
 | nekokun | オレ様の愛を[n]少しだけ分けてやる！ | Fine, yours truly'll spare ya[n]a little of his love! |
 | nekokun | にゃるほど…[n]そいつは急だにゃ | I see, nya...[n]That's pretty sudden, nya. |
 | tora | 笑うかどには福きたるや！ | Good luck comes to them[n]that laughs, darlin'! |
-| tora | なんでやねん！！！！ | Why in the world!?!? |
+| tora | なんでやねん！！！！ | As if!!!! |
 | ushi | あら　はじめましてかモ～ | Oh myyy, I don't believe[n]we've moo-t~ |
 | ushi | …どっちでもいいじゃねーか | ...Who gives a damn[n]which it is. |
 | saruji | ワシをそんな目でみるな～ | Don't ye look at me[n]with those eyes, lass! |

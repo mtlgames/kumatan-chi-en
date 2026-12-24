@@ -51,6 +51,9 @@ limits come from the original too: all its texts fit them but one name that the 
 - **Name keyboard:** opens on the capital letters, the cursor on A. The object made at 0x02057FC4 holds the page at +68
   (0 kana, 1 letters), the page's second form at +6C (katakana) and +70 (small letters), the cursor's column and row at
   +95 and +96. Keys: table at 0x0208A558, 0x348 bytes a page, 0xA8 a row, 12 a key.
+- **Name field and birthday:** the original counts 13 px a character. The hook `name_cursor` at 0x02057E30 puts the cursor
+  under the letter by the real widths; `number_field` (0x0205A3E8 month, 0x0205A420 day) puts blanks before one or two
+  digits, so both stand in the middle.
 - **Narrow pairs:** `KERN` puts one blank pixel into "I-", "-I" and "'!"; `APART` moves ♪ two pixels and ○ one to the
   right; 0 and 1 are our own glyphs (`fonts/signs.txt`), as the font's 0 is its O and its 1 has no room behind it.
 - **Numbers in menus** are sprites, one a character: string at 0x020510A0, laid out by 0x02050F98 (alignment at +0x1C:
