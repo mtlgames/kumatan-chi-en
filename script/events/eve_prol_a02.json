@@ -11,7 +11,7 @@
    "id": "eve_prol_a02:1",
    "speaker": "kumatan",
    "jp": "はじめまして[n]くまたんです！",
-   "en": "Nice to meet you![n]I'm Kumatan!",
+   "en": "Nice to meet you![n]This is Kumatan!",
    "box": "bubble"
   },
   {
@@ -74,14 +74,14 @@
    "id": "eve_prol_a02:10",
    "speaker": "kumatan",
    "jp": "はじめまして[n]くまたんです！",
-   "en": "Nice to meet you![n]I'm Kumatan!",
+   "en": "Nice to meet you![n]This is Kumatan!",
    "box": "bubble"
   },
   {
    "id": "eve_prol_a02:11",
    "speaker": "kumatan",
    "jp": "しいくいんの[n]%1さん",
-   "en": "%1-san,[n]the new keeper,",
+   "en": "Keeper[n]%1-san,",
    "box": "bubble"
   },
   {

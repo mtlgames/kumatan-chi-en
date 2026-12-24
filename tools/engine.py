@@ -360,6 +360,15 @@ HOOKS = [
     (0x02059E34, None, "field3"),
     (0x02058EC0, None, "default_name"),   # bl 02058B0C, five pushes for しいくいん
     (0x020445D0, None, "caption"),        # in the loop that plays the opening movie
+    # The name keyboard opens on its letters, the cursor on A, not on the hiragana. Its constructor clears three words
+    # in a loop; written out, that leaves room to set the page (+68) and the cursor's row (+96) to 1.
+    (0x02057FF4, 0xE2840088, 0xE5842088),  # add r0, r4, #0x88 -> str r2, [r4, #0x88]
+    (0x02057FFC, 0xE7801102, 0xE584208C),  # str r1, [r0, r2, lsl #2] -> str r2, [r4, #0x8C]
+    (0x02058000, 0xE2822001, 0xE5842090),  # add r2, r2, #1 -> str r2, [r4, #0x90]
+    (0x02058004, 0xE3520003, 0xE3A03001),  # cmp r2, #3 -> mov r3, #1
+    (0x02058008, 0x3AFFFFFB, 0xE1A00000),  # blo -> nop
+    (0x0205800C, 0xE5841068, 0xE5843068),  # str r1 -> r3, [r4, #0x68]
+    (0x0205802C, 0xE5C41096, 0xE5C43096),  # strb r1 -> r3, [r4, #0x96]
 ]
 STRCPY, DIVIDE, MEASURE, STRLEN, OPEN = 0x02010F60, 0x020160BC, 0x02028A74, 0x02010F44, 0x02029104
 SNPRINTF, PUSH, MOVIE_STEP = 0x02010D7C, 0x020591E8, 0x020428D4

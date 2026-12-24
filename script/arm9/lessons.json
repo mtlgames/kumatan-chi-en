@@ -690,7 +690,7 @@
    "id": "arm9:020B0620",
    "speaker": "rabitan",
    "jp": "すごいですわ…",
-   "en": "Amazing...",
+   "en": "Simply amazing...",
    "box": "bubble"
   },
   {
@@ -1215,7 +1215,7 @@
    "id": "arm9:020B303C",
    "speaker": "rabitan",
    "jp": "次のステップを[n]めざされたら？",
-   "en": "Might you try for[n]the next step?",
+   "en": "Perhaps you might aim[n]for the next step?",
    "box": "bubble"
   },
   {
@@ -1250,14 +1250,14 @@
    "id": "arm9:020AF0CC",
    "speaker": "rabitan",
    "jp": "かんせい…",
-   "en": "Complete...",
+   "en": "Finished...",
    "box": "bubble"
   },
   {
    "id": "arm9:020B2648",
    "speaker": "rabitan",
    "jp": "それは　かんせいですの？",
-   "en": "Do you call that complete?",
+   "en": "Do you call that finished?",
    "box": "bubble"
   },
   {
@@ -1292,7 +1292,7 @@
    "id": "arm9:020B1320",
    "speaker": "rabitan",
    "jp": "かんせいですのね？",
-   "en": "So it is complete, then?",
+   "en": "So it is finished, then?",
    "box": "bubble"
   },
   {
@@ -1376,14 +1376,14 @@
    "id": "arm9:020B2664",
    "speaker": "rabitan",
    "jp": "せいちょうしているとか…",
-   "en": "Perhaps you are improving...",
+   "en": "Whether you are improving...",
    "box": "bubble"
   },
   {
    "id": "arm9:020B182C",
    "speaker": "rabitan",
    "jp": "どうでもいいですわ…",
-   "en": "but it hardly matters...",
+   "en": "hardly matters to me...",
    "box": "bubble"
   },
   {
@@ -1628,7 +1628,7 @@
    "id": "arm9:020AFC10",
    "speaker": "tora",
    "jp": "カンペキや！",
-   "en": "Just perfect!",
+   "en": "Just perfect, hon!",
    "box": "bubble"
   },
   {
@@ -2034,7 +2034,7 @@
    "id": "arm9:020B251C",
    "speaker": "tora",
    "jp": "最高やで！[n]くまたん！！",
-   "en": "You're the greatest,[n]Kumatan!!",
+   "en": "You're the dang greatest,[n]Kumatan!!",
    "box": "bubble"
   },
   {
@@ -2202,7 +2202,7 @@
    "id": "arm9:020B2534",
    "speaker": "tora",
    "jp": "最高やで！[n]くまたん！！",
-   "en": "You're the greatest,[n]Kumatan!!",
+   "en": "You're the dang greatest,[n]Kumatan!!",
    "box": "bubble"
   },
   {
@@ -2307,7 +2307,7 @@
    "id": "arm9:020AF2C4",
    "speaker": "tora",
    "jp": "がんばり！",
-   "en": "Hang in there!",
+   "en": "Keep at it, hon!",
    "box": "bubble"
   },
   {
@@ -2349,7 +2349,7 @@
    "id": "arm9:020B3450",
    "speaker": "tora",
    "jp": "でも　まだまだ[n]芸の道はながいで～",
-   "en": "But the road of tricks[n]is a long one, darlin'~",
+   "en": "But masterin' tricks is[n]a looong road, darlin'~",
    "box": "bubble"
   },
   {
@@ -3315,7 +3315,7 @@
    "id": "arm9:020B1154",
    "speaker": "ushi",
    "jp": "ひくいと思うわ～",
-   "en": "I'd call that a bit looow~",
+   "en": "that was a bit below paaar~",
    "box": "bubble"
   },
   {
@@ -3434,7 +3434,7 @@
    "id": "arm9:020B1168",
    "speaker": "ushi",
    "jp": "まだまだだけど…",
-   "en": "You're not there yet...",
+   "en": "You're not there yeeet...",
    "box": "bubble"
   },
   {
@@ -3546,7 +3546,7 @@
    "id": "arm9:020B0360",
    "speaker": "ushi",
    "jp": "すごいかモー",
-   "en": "Moo-ybe that's amazing~",
+   "en": "I moo-st say, amaaazing~",
    "box": "bubble"
   },
   {
@@ -3714,7 +3714,7 @@
    "id": "arm9:020AFFF0",
    "speaker": "ushi",
    "jp": "すごいかモー",
-   "en": "Moo-ybe that's amazing~",
+   "en": "I moo-st say, amaaazing~",
    "box": "bubble"
   },
   {
@@ -3924,7 +3924,7 @@
    "id": "arm9:020B2904",
    "speaker": "ushi",
    "jp": "まあ　スゴイわ[n]くまたん…",
-   "en": "My, that's amazing...[n]Kumatan...",
+   "en": "Oh myyy, that's amaaazing...[n]Kumatan...",
    "box": "bubble"
   },
   {
@@ -4113,7 +4113,7 @@
    "id": "arm9:020B2114",
    "speaker": "ushi",
    "jp": "ちょうしにのりすぎた？",
-   "en": "Did you get carried away?",
+   "en": "Did you get carried awaaay?",
    "box": "bubble"
   },
   {
@@ -4358,7 +4358,7 @@
    "id": "arm9:020B218C",
    "speaker": "ushi",
    "jp": "しっぱいしちゃったの？",
-   "en": "Oh, did you slip up?",
+   "en": "Oh myyy, did you slip up?",
    "box": "bubble"
   },
   {
@@ -4694,7 +4694,7 @@
    "id": "arm9:020B0D20",
    "speaker": "nekokun",
    "jp": "かんぺきだぜ！",
-   "en": "Ya nailed it, bear cub!",
+   "en": "Ain't no maybe, it's perfect!",
    "box": "bubble"
   },
   {
@@ -4736,7 +4736,7 @@
    "id": "arm9:020B1460",
    "speaker": "nekokun",
    "jp": "ぜんぜんダメだな！",
-   "en": "That was no good at all!",
+   "en": "Man, that was no good[n]at all!",
    "box": "bubble"
   },
   {
@@ -5331,7 +5331,7 @@
    "id": "arm9:020B01B0",
    "speaker": "nekokun",
    "jp": "がんばれよ！",
-   "en": "Hang in there!",
+   "en": "Keep at it, will ya!",
    "box": "bubble"
   },
   {
@@ -5499,7 +5499,7 @@
    "id": "arm9:020B3B24",
    "speaker": "nekokun",
    "jp": "テクニック系は[n]むいてないんじゃねーの？",
-   "en": "Maybe Technique tricks[n]just ain't yer thing?",
+   "en": "Maybe Technique tricks[n]just ain't your thing?",
    "box": "bubble"
   },
   {
@@ -6675,7 +6675,7 @@
    "id": "arm9:020B1F94",
    "speaker": "saruji",
    "jp": "先が思いやられるのぅ",
-   "en": "I dread what's to come.",
+   "en": "I dread what's to come, lass.",
    "box": "bubble"
   },
   {
@@ -6801,7 +6801,7 @@
    "id": "arm9:020AFA20",
    "speaker": "saruji",
    "jp": "だめかも…",
-   "en": "Might be hopeless...",
+   "en": "Might be hopeless, eh...",
    "box": "bubble"
   },
   {
@@ -7340,7 +7340,7 @@
    "id": "arm9:020AEE78",
    "speaker": "saruji",
    "jp": "うむ…",
-   "en": "Mm-hmm...",
+   "en": "Aye...",
    "box": "bubble"
   },
   {

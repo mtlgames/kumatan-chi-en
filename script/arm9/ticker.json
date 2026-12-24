@@ -307,7 +307,7 @@
   {
    "id": "arm9:020B4B10",
    "jp": "お客さんが飽きてしまったようです",
-   "en": "The audience seems bored of it",
+   "en": "The audience has lost interest",
    "box": "news"
   },
   {
@@ -337,7 +337,7 @@
   {
    "id": "arm9:020B4BA4",
    "jp": "■■",
-   "en": "■■ Days Gone By: ",
+   "en": "■■ Days You Missed: ",
    "box": "news",
    "kind": "piece"
   },
@@ -351,7 +351,7 @@
   {
    "id": "arm9:020B4BC0",
    "jp": "■■あなたが出張中のできごと■■",
-   "en": "■■ While You Were on a Trip ■■",
+   "en": "■■ During Your Business Trip ■■",
    "box": "news"
   },
   {
@@ -457,7 +457,7 @@
   {
    "id": "arm9:020B4D38",
    "jp": "お客さんが飽きてしまったようです",
-   "en": "The audience seems bored of it",
+   "en": "The audience has lost interest",
    "box": "news"
   },
   {

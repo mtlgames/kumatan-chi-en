@@ -38,3 +38,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - graphics.md §Survey: "every file of a Done row differs" passes when a file holds several labels and one is still Japanese (大 and 小 on a keyboard page). For a row with several labels, test each one's sprite, and list in the row what stays.
 - translation.md §Glossary: give a term every kana spelling the script uses (サル山 / さる山), else the lint misses the other one.
 - translation.md §Review: `qa_gate.py` dates a verdict file by path and content, so a second `ok` with the same words over the old file keeps the old date and reads as NO VERDICT. Write each round into its own folder under `verdicts/`.
+- SKILL.md §Ground rules: TSV fix files also lose a blank at the end of a line ("Days You Missed: " came out as "Missed:3"). Lint each text piece that meets a number for its blank.
+- translation.md §Review: a fresh reviewer finds new minor matters of taste in every round, and some undo the last round. Set a rule beforehand: fix what is wrong or named twice, turn the rest down with a reason, and freeze the text.
+- pipeline.md §Checks: on NDS a raw `romdiff.py` of the image says nothing, as files move when one grows. Compare file by file, and use `romdiff.check` on arm9 with ranges taken from the extractor (slots, pointers) and the hook table.
+- platform-nds.md §Engine: a constructor that clears fields in a small loop, written out, leaves words free to set other start values: no hook needed.

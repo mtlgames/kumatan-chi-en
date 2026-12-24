@@ -52,6 +52,10 @@ local scenes = {
   title = { boot = true, route = BOOT, proof = { state = 2, step = "11" } },
   file = { state = 3, route = W(120), proof = { state = 3, class = 0x20ACEA0 } },
   name = { state = 4, route = W(120), proof = { state = 4, step = "0", class = 0x20AEBF0 } },
+  -- the other pages of the keyboard: "KeepAb" on the small letters; the hiragana behind the あ key
+  name_typed = { state = 4, proof = { state = 4, step = "0", class = 0x20AEBF0 },
+    route = join(W(200), T(222, 119, 30), T(222, 119, 30), T(72, 87, 30), T(54, 87, 40), T(84, 87, 40)) },
+  name_kana = { state = 4, route = join(W(200), T(30, 72, 60)), proof = { state = 4, step = "0", class = 0x20AEBF0 } },
   profile = { state = 4, route = join(W(200), OK), proof = { state = 4, step = "1", class = 0x20B3DE0 } },
   options = { state = 4, route = join(W(200), OK, OK), proof = { state = 4, step = "2", class = 0x20ACFB8 } },
   -- the zoo map and the room

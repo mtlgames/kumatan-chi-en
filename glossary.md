@@ -108,11 +108,11 @@ Not enforced by the lint, as the wording bends with the sentence:
   ブロマイド pictures; 登録する set; おひねり tips; 改装 renovation; モッコス人形 mini Mokkos doll; ヒグマ grizzly.
 - Stats: 信頼 trust; 幸福度 happiness; やる気 motivation, on the scale raring to play / fairly motivated / isn't very
   motivated / unmotivated.
-- People: くま公 bear cub (Neko-kun and Tora to Kumatan); セレブ celeb, "posh" for goods; うふふ Teehee (Ushi: Ufufu),
+- People: くま公 bear cub (Neko-kun and Tora to Kumatan); セレブ celeb, "posh" for goods; うふふ Teehee (Ushi: Ufufu, うふ Ufu),
   むふふ Mm-heh-heh; さらばじゃ stays Sarujii's.
 - Running jokes: モーモームスメ Moo-Moo Musume, short モームス Moo-Musu; "Operation Tora Two"; "Ururun Nakano Academy";
   "Princess Can't-Be-Bothered"; "How a Man Lives 1-5"; "A Maiden's Woes 1/2"; "A Rabbit's Case 1/2"; "The Missing Towel
-  1-4"; "Top of the Paupers"; "Everybody's Got Bears"; "The Extra-Spicy Girl"; Captain Space Pirate; Copernickus Syndrome;
+  1-4"; "Top of the Paupers"; "Bears Got Talent"; "The Extra-Spicy Girl"; Captain Space Pirate; Copernickus Syndrome;
   Tigermes, Louis Vuitiger, Unikuma.
 - Lines that quote each other: change them together. arm9:020A3328 + 0209F22C; 020A4B90 + 0209E11C; 0209CDDC + 020A0B38;
   020B0F24 + 020B2680; 020B0710 + 020B0730; eve_furo_f01:5 + f01-f03:6-10; eve_neko_f05:21 + g02:23.

@@ -4,7 +4,7 @@
    "id": "eve_magu_a14:0",
    "kind": "title",
    "jp": "またふられたのか",
-   "en": "Dumped Again?",
+   "en": "Shot Down Again?",
    "box": "title"
   },
   {
@@ -32,7 +32,7 @@
    "id": "eve_magu_a14:4",
    "speaker": "maguro",
    "jp": "また　ふられましたよ！",
-   "en": "I got dumped again, okay!",
+   "en": "I got shot down again, okay!",
    "box": "bubble"
   },
   {
@@ -60,7 +60,7 @@
    "id": "eve_magu_a14:8",
    "speaker": "maguro",
    "jp": "わたしのどこが[n]ダメなんですかね～",
-   "en": "Like, what's so wrong[n]with me~",
+   "en": "Uhh, what's so wrong[n]with me~",
    "box": "bubble"
   },
   {
@@ -88,7 +88,7 @@
    "id": "eve_magu_a14:12",
    "speaker": "maguro",
    "jp": "魚だったら[n]モテモテだったろうに？",
-   "en": "If I were a fish, I'd have,[n]like, tons of girls?",
+   "en": "If I were a fish, the girls[n]would be all over me?",
    "box": "bubble"
   },
   {

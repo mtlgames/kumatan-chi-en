@@ -2,14 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check is next (phase 6, translation, done 2026-12-24). The build is English throughout: text,
-  menus, scenery signs, textures and the opening movie's credits.
+- **Phase:** 8. QA in the emulator is next (phase 7, insert and check, done 2026-12-24). The build is English throughout:
+  text, menus, scenery signs, textures and the opening movie's credits.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
     boot route to the save-file screen, container identity test (`tests/test_build.py`).
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`. Event scripts decoded
     and round-tripped, arm9 strings and tables located, text window and font read, survey of all Japanese graphics.
-  - Phase 2: `tools/debug/warp.lua` enters any scene or event script about 85 frames after power-on. `scenes.tsv` has 71
+  - Phase 2: `tools/debug/warp.lua` enters any scene or event script about 85 frames after power-on. `scenes.tsv` has 73
     scenes with states and proof shots in `work/states/scenes/`; `tools/view.py` shows any string in the game's bubble.
     One command for all: `tools/debug_check.py`. States, screens and the save are described in `docs/re/engine.md`.
     The warp fixes both of the game's random generators, so a scene goes the same way at any time of day.
@@ -29,17 +29,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     movie has captions (`tools/captions.py`). Proof of all of it: `tools/text_check.py`. An independent review found two
     important points, both fixed: 大 and 小 on the letter pages of the keyboard are A and a, and さる山 is Monkey Mountain
     everywhere.
-- **Next, phase 7:**
-  - `docs/polish.md`: 117 open minor notes from the story review and the review of phase 6. Tick each: done, or turned down
-    and why. Fixes go in with `tools/batches.py fix`; afterwards make the chapters again (`tools/batches.py chapters`), run
-    `qa_gate.py init` on them, then `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report
-    into a new folder per round (next: `work/qa/story/verdicts/r6/NAME.tsv`; why: last line of `docs/skill-gotchas.md`),
-    else `text_check.py` and the release fail. Never write a verdict by hand.
-  - The name keyboard opens on the hiragana page; make it open on the letters (`docs/re/engine.md`).
-  - `romdiff.py`: no writes outside the allowed ranges. A `check` for phase 7 in `docs/status.json`.
-- **For later phases:**
-  - Phase 8, not in the scene list yet: the two letter pages of the name keyboard (scene `name`, then touch 30,87 for `A/1`
-    and 54,87 for `a`), the birthday and hand steps after the options, loading a save, the result screens of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
+  - Phase 7: every note in `docs/polish.md` is settled, and all 12 chapters were read again on the final text
+    (`verdicts/r6` to `r8`). The name keyboard opens on the letters. `tests/test_writes.py` proves that the build writes only text,
+    pointers, hooks, the font and the redrawn pictures, and leaves no Japanese where text is read. All in one:
+    `tools/insert_check.py`.
+- **After any change of text:** put it in with `tools/batches.py fix`, then `tools/batches.py chapters`, `qa_gate.py init`
+  on them, `tools/review.py story` on the changed ones and `qa_gate.py verdict` on each report, into a new folder per round
+  (next: `work/qa/story/verdicts/r9/NAME.tsv`; why: `docs/skill-gotchas.md`), else `text_check.py` and the release fail.
+  Never write a verdict by hand. Each round finds new matters of taste: fix what is wrong, turn the rest down with a reason.
+- **For phase 8:**
+  - Not in the scene list yet: the birthday and hand steps after the options, loading a save, the result screens of lesson and show. Look closely at the redrawn pictures: photo and touch mode labels (their legend of buttons, "Film",
     "Shutter Chance"), the shop and practice buttons in all sizes, the signs in all four times of day. On the options page the green cursor frames
     only the middle of "Bottom": the field is three cells wide now, the cursor still one.
 - **Speed:** other projects' emulators share this machine, ten at a time; `emu.py` then waits for a free place (its log says

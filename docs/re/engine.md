@@ -48,8 +48,9 @@ Every real build has it; the identity tests build without it. The `HOOKS` list n
 Box limits in pixels and lines: `docs/boxes.tsv`; which text goes in which box: `tools/script.py` (`BOX_OF_*`). The
 limits come from the original too: all its texts fit them but one name that the original cuts off (arm9:02094D08).
 
-Still Japanese in the code, for phase 7: the name keyboard opens on the hiragana page (`A/1` has the letters; table at
-0x0208A558, 0x348 bytes a page, page number at +0x95 or so of the keyboard object made at 0x02057FC4, **guess**).
+- **Name keyboard:** opens on the capital letters, the cursor on A. The object made at 0x02057FC4 holds the page at +68
+  (0 kana, 1 letters), the page's second form at +6C (katakana) and +70 (small letters), the cursor's column and row at
+  +95 and +96. Keys: table at 0x0208A558, 0x348 bytes a page, 0xA8 a row, 12 a key.
 
 ## Fonts
 

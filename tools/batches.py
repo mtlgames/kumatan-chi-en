@@ -312,6 +312,8 @@ def problems(entry, en, terms):
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     if padded[1].strip(BLANK) != padded[1] and entry.get("kind") != "piece":  # pieces meet a number; the build centres what the Japanese centred by hand
         out.append("blank at the start or end of the English")
+    if entry.get("kind") == "piece" and en.endswith(":"):  # a fix file written without its last blank: "Missed:3"
+        out.append("a number follows: end with a blank")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
