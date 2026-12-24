@@ -4,9 +4,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** all done. Version 1.0 was published on 2026-12-25 (GitHub release `v1.0`), after a play session by the owner
   that filed no reports.
-- **Next:** player reports (GitHub issues). `tools/clean.py --yes` emptied `build/`, most of `work/` and the emulator: run
-  the "Fresh clone" line of `AGENTS.md` and `tools/build.py` first. A play session needs `work/qa/strings.tsv`, which
-  `tools/tour.py` writes.
+- **Next:** player reports (GitHub issues). `tools/clean.py --yes` removed `build/`, most of `work/` and
+  `tools/xdelta3`: fetch xdelta3 again ("Fresh clone" in `AGENTS.md`) and run `tools/build.py` first. A play session needs
+  `work/qa/strings.tsv`, which `tools/tour.py` writes. The owner's save of 2026-12-25: `work/saves/human-20261225.dsv`.
 - **Done:**
   - Phase 0: repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts,
     boot route to the save-file screen, container identity test (`tests/test_build.py`).

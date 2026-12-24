@@ -63,7 +63,7 @@ def candidates(repo):
         if "__pycache__" in dirs:
             picked.append(Path(dirpath, "__pycache__"))
         dirs[:] = [d for d in dirs if d != "__pycache__" and Path(dirpath, d) not in skip]
-    return [p for p in picked if p.exists()
+    return [p for p in dict.fromkeys(picked) if p.exists()  # work/__pycache__ is found twice
             and git(repo, "check-ignore", "-q", str(p)).returncode == 0
             and not git(repo, "ls-files", "--", str(p)).stdout]
 

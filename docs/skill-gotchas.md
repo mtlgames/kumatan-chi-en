@@ -58,3 +58,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - assets/release.py: runs its steps one after the other; ours takes a dict of commands and runs them side by side.
 - emulator-qa.md §Agent playtest: playtesters started side by side share one scratchpad, and three of ours wrote a helper `p.sh` there; one call went out with another tester's taps. Tell each to keep its scripts in its own session folder.
 - Edit/Write also trim a trailing blank at the end of an edit string: end it inside the line.
+- pipeline.md §Publish: the template's `tools/clean.py --yes` listed `work/__pycache__` twice and died on the second one; `dict.fromkeys(picked)` fixes it. It also deletes `work/qa/human/`, with the player's save in `_run/<session>/battery/`: copy that to `work/saves/` first.
+- human-qa.md §Hooks with a converter: a coverage hook that logs `TEXT <frame> ...` for its own tool can't be passed as `--hook`, as humanqa reads the frame as a string key. Log another word (`SHOWN <hex>`, `tools/debug/playlog.lua`).
